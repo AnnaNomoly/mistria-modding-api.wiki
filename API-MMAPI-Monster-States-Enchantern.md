@@ -1,6 +1,6 @@
 # API: MMAPI::Monster::States::Enchantern
 
-Namespace: [[MMAPI::Monster|API-MMAPI-Monster]]
+> [[API Reference|API-Reference]] / [[MMAPI::Monster|API-MMAPI-Monster]]
 
 Represents states for enchantern-category monsters.
 

@@ -1,6 +1,6 @@
 # API: MMAPI::Animal::HasEaten
 
-Namespace: [[MMAPI::Animal|API-MMAPI-Animal]]
+> [[API Reference|API-Reference]] / [[MMAPI::Animal|API-MMAPI-Animal]]
 
 Returns whether an animal has eaten today.
 

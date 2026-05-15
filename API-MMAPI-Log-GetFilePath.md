@@ -1,6 +1,6 @@
 # API: MMAPI::Log::GetFilePath
 
-Namespace: [[MMAPI::Log|API-MMAPI-Log]]
+> [[API Reference|API-Reference]] / [[MMAPI::Log|API-MMAPI-Log]]
 
 Returns the active MMAPI file log path.
 

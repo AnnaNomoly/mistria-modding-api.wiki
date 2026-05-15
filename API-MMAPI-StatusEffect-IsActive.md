@@ -1,6 +1,6 @@
 # API: MMAPI::StatusEffect::IsActive
 
-Namespace: [[MMAPI::StatusEffect|API-MMAPI-StatusEffect]]
+> [[API Reference|API-Reference]] / [[MMAPI::StatusEffect|API-MMAPI-StatusEffect]]
 
 Returns whether Ari currently has a status effect active.
 

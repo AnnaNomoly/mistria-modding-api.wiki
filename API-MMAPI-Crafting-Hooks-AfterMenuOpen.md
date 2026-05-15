@@ -1,6 +1,6 @@
 # API: MMAPI::Crafting::Hooks::AfterMenuOpen
 
-Namespace: [[MMAPI::Crafting|API-MMAPI-Crafting]]
+> [[API Reference|API-Reference]] / [[MMAPI::Crafting|API-MMAPI-Crafting]]
 
 Registers a callback that runs after the game's `initialize@CraftingMenu@CraftingMenu` script, i.e. after the crafting menu opens. The context-tracking dispatcher has already latched the menu's discipline by the time this fires, so callbacks can call `MMAPI::Crafting::TryGetCurrentContext()` from here to branch on discipline.
 

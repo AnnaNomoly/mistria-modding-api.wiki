@@ -1,6 +1,6 @@
 # API: MMAPI::Object::GetCategoryId
 
-Namespace: [[MMAPI::Object|API-MMAPI-Object]]
+> [[API Reference|API-Reference]] / [[MMAPI::Object|API-MMAPI-Object]]
 
 Gets an object category ID from an object prototype, node struct, or live object renderer instance.
 

@@ -1,6 +1,6 @@
 # API: MMAPI::NPC::KnowsGiftPreference
 
-Namespace: [[MMAPI::NPC|API-MMAPI-NPC]]
+> [[API Reference|API-Reference]] / [[MMAPI::NPC|API-MMAPI-NPC]]
 
 Returns true if the live NPC instance knows the given gift preference.
 

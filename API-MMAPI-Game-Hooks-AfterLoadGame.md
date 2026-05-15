@@ -1,6 +1,6 @@
 # API: MMAPI::Game::Hooks::AfterLoadGame
 
-Namespace: [[MMAPI::Game|API-MMAPI-Game]]
+> [[API Reference|API-Reference]] / [[MMAPI::Game|API-MMAPI-Game]]
 
 Registers a callback that runs after the game's `load_game` script.
 

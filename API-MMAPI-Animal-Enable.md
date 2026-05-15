@@ -1,6 +1,6 @@
 # API: MMAPI::Animal::Enable
 
-Namespace: [[MMAPI::Animal|API-MMAPI-Animal]]
+> [[API Reference|API-Reference]] / [[MMAPI::Animal|API-MMAPI-Animal]]
 
 Activates Animal utility functions that directly call game scripts.
 

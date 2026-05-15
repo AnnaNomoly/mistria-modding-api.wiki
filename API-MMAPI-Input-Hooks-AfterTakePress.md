@@ -1,6 +1,6 @@
 # API: MMAPI::Input::Hooks::AfterTakePress
 
-Namespace: [[MMAPI::Input|API-MMAPI-Input]]
+> [[API Reference|API-Reference]] / [[MMAPI::Input|API-MMAPI-Input]]
 
 Registers a callback that runs after the game's `take_press` script. The game has already computed whether the given input was pressed this frame; the callback can read that result and override it (for example, to swallow a press during a mod-controlled state).
 

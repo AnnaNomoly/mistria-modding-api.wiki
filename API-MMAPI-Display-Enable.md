@@ -1,6 +1,6 @@
 # API: MMAPI::Display::Enable
 
-Namespace: [[MMAPI::Display|API-MMAPI-Display]]
+> [[API Reference|API-Reference]] / [[MMAPI::Display|API-MMAPI-Display]]
 
 Activates Display hooks. Installs the `resize_amount@Display@Display`, `vertigo_draw_with_color`, and `play_heal_vfx` script hooks so registered callbacks fire on display resize, screen-space sprite draws, and heal visual effects respectively.
 

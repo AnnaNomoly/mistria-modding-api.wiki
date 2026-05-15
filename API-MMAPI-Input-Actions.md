@@ -1,6 +1,6 @@
 # API: MMAPI::Input::Actions
 
-Namespace: [[MMAPI::Input|API-MMAPI-Input]]
+> [[API Reference|API-Reference]] / [[MMAPI::Input|API-MMAPI-Input]]
 
 Represents the game input action IDs used by MMAPI input hooks.
 

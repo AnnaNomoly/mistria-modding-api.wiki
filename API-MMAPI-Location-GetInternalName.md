@@ -1,6 +1,6 @@
 # API: MMAPI::Location::GetInternalName
 
-Namespace: [[MMAPI::Location|API-MMAPI-Location]]
+> [[API Reference|API-Reference]] / [[MMAPI::Location|API-MMAPI-Location]]
 
 Gets a location's internal name.
 

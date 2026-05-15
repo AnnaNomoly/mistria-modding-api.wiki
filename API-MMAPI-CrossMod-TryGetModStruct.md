@@ -1,6 +1,6 @@
 # API: MMAPI::CrossMod::TryGetModStruct
 
-Namespace: [[MMAPI::CrossMod|API-MMAPI-CrossMod]]
+> [[API Reference|API-Reference]] / [[MMAPI::CrossMod|API-MMAPI-CrossMod]]
 
 Gets another mod's shared cross-mod struct if it exists.
 

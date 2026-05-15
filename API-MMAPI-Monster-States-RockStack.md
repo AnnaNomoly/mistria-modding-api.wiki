@@ -1,6 +1,6 @@
 # API: MMAPI::Monster::States::RockStack
 
-Namespace: [[MMAPI::Monster|API-MMAPI-Monster]]
+> [[API Reference|API-Reference]] / [[MMAPI::Monster|API-MMAPI-Monster]]
 
 Represents states for rock-stack-category monsters.
 

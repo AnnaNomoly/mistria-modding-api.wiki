@@ -1,6 +1,6 @@
 # API: MMAPI::Monster::GetStateId
 
-Namespace: [[MMAPI::Monster|API-MMAPI-Monster]]
+> [[API Reference|API-Reference]] / [[MMAPI::Monster|API-MMAPI-Monster]]
 
 Gets the current FSM state ID from a monster instance.
 

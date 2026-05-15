@@ -1,6 +1,6 @@
 # API: MMAPI::NPC::TryFromInternalName
 
-Namespace: [[MMAPI::NPC|API-MMAPI-NPC]]
+> [[API Reference|API-Reference]] / [[MMAPI::NPC|API-MMAPI-NPC]]
 
 Resolves an NPC ID from its game-internal name.
 

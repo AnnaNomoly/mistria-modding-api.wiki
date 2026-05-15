@@ -1,6 +1,6 @@
 # API: MMAPI::Config::GetConfigPath
 
-Namespace: [[MMAPI::Config|API-MMAPI-Config]]
+> [[API Reference|API-Reference]] / [[MMAPI::Config|API-MMAPI-Config]]
 
 Returns the standard config file path for a mod.
 

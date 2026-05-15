@@ -1,6 +1,6 @@
 # API: MMAPI::Archaeology::Hooks::AfterChooseRandomArtifact
 
-Namespace: [[MMAPI::Archaeology|API-MMAPI-Archaeology]]
+> [[API Reference|API-Reference]] / [[MMAPI::Archaeology|API-MMAPI-Archaeology]]
 
 Registers a callback that runs after the game rolls a random artifact for a dig spot.
 

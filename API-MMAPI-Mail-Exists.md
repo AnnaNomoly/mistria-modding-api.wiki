@@ -1,6 +1,6 @@
 # API: MMAPI::Mail::Exists
 
-Namespace: [[MMAPI::Mail|API-MMAPI-Mail]]
+> [[API Reference|API-Reference]] / [[MMAPI::Mail|API-MMAPI-Mail]]
 
 Checks whether Ari's inbox contains a mail entry.
 

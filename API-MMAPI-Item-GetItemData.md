@@ -1,6 +1,6 @@
 # API: MMAPI::Item::GetItemData
 
-Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+> [[API Reference|API-Reference]] / [[MMAPI::Item|API-MMAPI-Item]]
 
 Gets item definition data from the game's `__item_data` table.
 

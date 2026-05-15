@@ -1,6 +1,6 @@
 # API: MMAPI::Bark::ForEachIcon
 
-Namespace: [[MMAPI::Bark|API-MMAPI-Bark]]
+> [[API Reference|API-Reference]] / [[MMAPI::Bark|API-MMAPI-Bark]]
 
 Invokes a callable with every `MMAPI::Bark::Icons` value, in ascending order.
 

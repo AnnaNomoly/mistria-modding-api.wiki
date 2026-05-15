@@ -1,6 +1,6 @@
 # API: MMAPI::Dungeon::DungeonRoomStartContext
 
-Namespace: [[MMAPI::Dungeon|API-MMAPI-Dungeon]]
+> [[API Reference|API-Reference]] / [[MMAPI::Dungeon|API-MMAPI-Dungeon]]
 
 Context passed to [[MMAPI::Dungeon::Hooks::AfterDungeonRoomStart|API-MMAPI-Dungeon-Hooks-AfterDungeonRoomStart]].
 

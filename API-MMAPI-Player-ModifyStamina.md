@@ -1,6 +1,6 @@
 # API: MMAPI::Player::ModifyStamina
 
-Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+> [[API Reference|API-Reference]] / [[MMAPI::Player|API-MMAPI-Player]]
 
 Adjusts Ari's current stamina by the given signed amount.
 

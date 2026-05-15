@@ -1,6 +1,6 @@
 # API: MMAPI::Object::GetTopLeftPosition
 
-Namespace: [[MMAPI::Object|API-MMAPI-Object]]
+> [[API Reference|API-Reference]] / [[MMAPI::Object|API-MMAPI-Object]]
 
 Gets the top-left tile position for an object or object renderer.
 

@@ -1,6 +1,6 @@
 # API: MMAPI::Cutscene::Enable
 
-Namespace: [[MMAPI::Cutscene|API-MMAPI-Cutscene]]
+> [[API Reference|API-Reference]] / [[MMAPI::Cutscene|API-MMAPI-Cutscene]]
 
 Activates Cutscene utility functions. Installs the `is_running@Mist@Mist` hook so the cached cutscene-running flag is kept up to date (cleared on return-to-title via the setup_main_screen pub/sub).
 

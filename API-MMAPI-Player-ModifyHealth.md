@@ -1,6 +1,6 @@
 # API: MMAPI::Player::ModifyHealth
 
-Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+> [[API Reference|API-Reference]] / [[MMAPI::Player|API-MMAPI-Player]]
 
 Adjusts Ari's current health by the given signed amount.
 

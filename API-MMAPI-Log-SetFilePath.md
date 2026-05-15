@@ -1,6 +1,6 @@
 # API: MMAPI::Log::SetFilePath
 
-Namespace: [[MMAPI::Log|API-MMAPI-Log]]
+> [[API Reference|API-Reference]] / [[MMAPI::Log|API-MMAPI-Log]]
 
 Overrides the MMAPI file log path.
 

@@ -1,6 +1,6 @@
 # API: MMAPI::Player::Hooks::BeforePickNode
 
-Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+> [[API Reference|API-Reference]] / [[MMAPI::Player|API-MMAPI-Player]]
 
 Registers a callback that runs before the game's `pick_node` script, the resource-node interaction routine for pickable nodes (ores, rocks, etc.). Use `ctx.GetDamageModifier()` / `ctx.SetDamageModifier(value)` to inspect or mutate the damage modifier (Arguments[4]). The game applies negative modifiers as the "charged tool damage penalty", set to 0 to clamp.
 

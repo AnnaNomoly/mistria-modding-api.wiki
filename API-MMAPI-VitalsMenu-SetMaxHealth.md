@@ -1,6 +1,6 @@
 # API: MMAPI::VitalsMenu::SetMaxHealth
 
-Namespace: [[MMAPI::VitalsMenu|API-MMAPI-VitalsMenu]]
+> [[API Reference|API-Reference]] / [[MMAPI::VitalsMenu|API-MMAPI-VitalsMenu]]
 
 Updates the HUD health bar's displayed maximum value. **Does not modify Ari's actual max health.** Only the rendered bar's max changes. Typically paired with [[SetHealth|API-MMAPI-VitalsMenu-SetHealth]] so the current-fill stays consistent with the new max.
 

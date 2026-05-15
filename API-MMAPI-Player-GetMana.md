@@ -1,6 +1,6 @@
 # API: MMAPI::Player::GetMana
 
-Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+> [[API Reference|API-Reference]] / [[MMAPI::Player|API-MMAPI-Player]]
 
 Returns Ari's current mana.
 

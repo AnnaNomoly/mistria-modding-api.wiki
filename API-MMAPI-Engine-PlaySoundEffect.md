@@ -1,6 +1,6 @@
 # API: MMAPI::Engine::PlaySoundEffect
 
-Namespace: [[MMAPI::Engine|API-MMAPI-Engine]]
+> [[API Reference|API-Reference]] / [[MMAPI::Engine|API-MMAPI-Engine]]
 
 Plays a game sound effect by asset name.
 

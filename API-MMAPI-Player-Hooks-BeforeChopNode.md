@@ -1,6 +1,6 @@
 # API: MMAPI::Player::Hooks::BeforeChopNode
 
-Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+> [[API Reference|API-Reference]] / [[MMAPI::Player|API-MMAPI-Player]]
 
 Registers a callback that runs before the game's `chop_node` script, the resource-node interaction routine for choppable nodes (trees). Uses the same `NodeInteractionContext` shape as `BeforePickNode`; Arguments[4] is the damage modifier.
 

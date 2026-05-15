@@ -1,6 +1,6 @@
 # API: MMAPI::Skill::Ids
 
-Namespace: [[MMAPI::Skill|API-MMAPI-Skill]]
+> [[API Reference|API-Reference]] / [[MMAPI::Skill|API-MMAPI-Skill]]
 
 Represents the known Fields of Mistria player skills that can be passed to MMAPI skill APIs.
 

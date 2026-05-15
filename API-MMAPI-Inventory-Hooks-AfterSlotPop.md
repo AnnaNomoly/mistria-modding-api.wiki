@@ -1,6 +1,6 @@
 # API: MMAPI::Inventory::Hooks::AfterSlotPop
 
-Namespace: [[MMAPI::Inventory|API-MMAPI-Inventory]]
+> [[API Reference|API-Reference]] / [[MMAPI::Inventory|API-MMAPI-Inventory]]
 
 Registers a callback that runs after the game's `pop@InventorySlot@Inventory` script, the single-item operation typically used for trashing one item or popping the top item off a stack. Read `ctx.GetItemId()` / `ctx.GetItem()` to inspect the popped item. Note: pop fires for any single-item removal, not just trashes. Mods that only care about the trash flow typically gate on `Engine::AudioIsPlaying(<trash sound asset>)` inside the callback, since the trash sound effect plays around the pop.
 

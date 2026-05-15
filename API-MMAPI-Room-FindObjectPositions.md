@@ -1,6 +1,6 @@
 # API: MMAPI::Room::FindObjectPositions
 
-Namespace: [[MMAPI::Room|API-MMAPI-Room]]
+> [[API Reference|API-Reference]] / [[MMAPI::Room|API-MMAPI-Room]]
 
 Finds active room objects by internal object name.
 

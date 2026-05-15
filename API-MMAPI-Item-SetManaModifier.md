@@ -1,6 +1,6 @@
 # API: MMAPI::Item::SetManaModifier
 
-Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+> [[API Reference|API-Reference]] / [[MMAPI::Item|API-MMAPI-Item]]
 
 Sets the mana modifier for an item.
 

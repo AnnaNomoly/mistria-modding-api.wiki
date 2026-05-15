@@ -1,6 +1,6 @@
 # API: MMAPI::Monster::States::Mite
 
-Namespace: [[MMAPI::Monster|API-MMAPI-Monster]]
+> [[API Reference|API-Reference]] / [[MMAPI::Monster|API-MMAPI-Monster]]
 
 Represents states for mite-category monsters.
 

@@ -1,6 +1,6 @@
 # API: MMAPI::Item::GetRenownValue
 
-Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+> [[API Reference|API-Reference]] / [[MMAPI::Item|API-MMAPI-Item]]
 
 Gets an item's renown value.
 

@@ -1,6 +1,6 @@
 # API: MMAPI::Equipment::GetEquippedArmorInternalNames
 
-Namespace: [[MMAPI::Equipment|API-MMAPI-Equipment]]
+> [[API Reference|API-Reference]] / [[MMAPI::Equipment|API-MMAPI-Equipment]]
 
 Gets the internal item names for Ari's equipped armor.
 

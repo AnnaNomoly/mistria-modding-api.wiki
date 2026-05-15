@@ -1,6 +1,6 @@
 # API: MMAPI::Tutorial::Ids
 
-Namespace: [[MMAPI::Tutorial|API-MMAPI-Tutorial]]
+> [[API Reference|API-Reference]] / [[MMAPI::Tutorial|API-MMAPI-Tutorial]]
 
 Represents the known Fields of Mistria tutorial popup IDs.
 

@@ -1,6 +1,6 @@
 # API: MMAPI::Display::Hooks::BeforeVertigoDrawWithColor
 
-Namespace: [[MMAPI::Display|API-MMAPI-Display]]
+> [[API Reference|API-Reference]] / [[MMAPI::Display|API-MMAPI-Display]]
 
 Registers a callback that runs before the game's `vertigo_draw_with_color` script, the screen-space sprite draw routine used for HUD elements and other UI overlays. Use this hook to dynamically substitute sprites being drawn in screen space.
 

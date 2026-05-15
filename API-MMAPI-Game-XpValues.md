@@ -1,6 +1,6 @@
 # API: MMAPI::Game::XpValues
 
-Namespace: [[MMAPI::Game|API-MMAPI-Game]]
+> [[API Reference|API-Reference]] / [[MMAPI::Game|API-MMAPI-Game]]
 
 Represents the known Fields of Mistria XP value keys.
 

@@ -1,6 +1,6 @@
 # API: MMAPI::Animal::Hooks::BeforeHeartPointsChange
 
-Namespace: [[MMAPI::Animal|API-MMAPI-Animal]]
+> [[API Reference|API-Reference]] / [[MMAPI::Animal|API-MMAPI-Animal]]
 
 Registers a callback that runs before the game applies a heart-point delta to an animal.
 

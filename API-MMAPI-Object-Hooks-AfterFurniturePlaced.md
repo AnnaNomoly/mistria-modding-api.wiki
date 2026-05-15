@@ -1,6 +1,6 @@
 # API: MMAPI::Object::Hooks::AfterFurniturePlaced
 
-Namespace: [[MMAPI::Object|API-MMAPI-Object]]
+> [[API Reference|API-Reference]] / [[MMAPI::Object|API-MMAPI-Object]]
 
 Registers a callback that runs after the game writes a placed piece of furniture into its location data (i.e., the player just placed furniture and it has been committed to the location's persistent state). Use `ctx.GetObjectId()` to filter by object type and `ctx.GetTopLeftPosition()` to read where it was placed.
 

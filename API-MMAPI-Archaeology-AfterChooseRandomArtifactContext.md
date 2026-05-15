@@ -1,6 +1,6 @@
 # API: MMAPI::Archaeology::AfterChooseRandomArtifactContext
 
-Namespace: [[MMAPI::Archaeology|API-MMAPI-Archaeology]]
+> [[API Reference|API-Reference]] / [[MMAPI::Archaeology|API-MMAPI-Archaeology]]
 
 Context passed to [[MMAPI::Archaeology::Hooks::AfterChooseRandomArtifact|API-MMAPI-Archaeology-Hooks-AfterChooseRandomArtifact]].
 

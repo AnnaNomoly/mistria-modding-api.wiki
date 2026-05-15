@@ -1,6 +1,6 @@
 # API: MMAPI::Player::CardinalToDegrees
 
-Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+> [[API Reference|API-Reference]] / [[MMAPI::Player|API-MMAPI-Player]]
 
 Converts a cardinal direction to a GameMaker direction angle.
 

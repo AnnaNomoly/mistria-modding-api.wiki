@@ -1,6 +1,6 @@
 # API: MMAPI::Player::Position
 
-Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+> [[API Reference|API-Reference]] / [[MMAPI::Player|API-MMAPI-Player]]
 
 Stores Ari's room position.
 

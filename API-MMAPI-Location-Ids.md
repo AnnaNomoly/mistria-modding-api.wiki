@@ -1,6 +1,6 @@
 # API: MMAPI::Location::Ids
 
-Namespace: [[MMAPI::Location|API-MMAPI-Location]]
+> [[API Reference|API-Reference]] / [[MMAPI::Location|API-MMAPI-Location]]
 
 Represents the known Fields of Mistria locations that can be passed to MMAPI location APIs.
 

@@ -1,6 +1,6 @@
 # API: MMAPI::Player::Hooks::AfterUseActionComplete
 
-Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+> [[API Reference|API-Reference]] / [[MMAPI::Player|API-MMAPI-Player]]
 
 Registers a callback that fires once when Ari's use-item action completes, the rising edge of `state == HoldToUse && state.did_action == true` in Ari's FSM. This is the right signal for "the item-use animation has played to its consume point" (eating, drinking, throwing, etc.). `Item::Hooks::BeforeUseItem` fires at the *start* of the use; this fires at the *end*. Edge-detected: fires at most once per use action, not every frame did_action stays true. Edge state is reset on return to title. Read `ctx.GetItemId()` for the item Ari was using (sourced from the most recent non-undefined held_item observation, survives the consume-then-resolve gap), and `ctx.GetSelf()` for the obj_ari instance.
 

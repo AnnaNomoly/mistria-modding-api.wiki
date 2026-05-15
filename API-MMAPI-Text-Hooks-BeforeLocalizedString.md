@@ -1,6 +1,6 @@
 # API: MMAPI::Text::Hooks::BeforeLocalizedString
 
-Namespace: [[MMAPI::Text|API-MMAPI-Text]]
+> [[API Reference|API-Reference]] / [[MMAPI::Text|API-MMAPI-Text]]
 
 Registers a callback that runs before the game's Localizer resolves a key.
 

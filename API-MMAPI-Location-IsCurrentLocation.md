@@ -1,6 +1,6 @@
 # API: MMAPI::Location::IsCurrentLocation
 
-Namespace: [[MMAPI::Location|API-MMAPI-Location]]
+> [[API Reference|API-Reference]] / [[MMAPI::Location|API-MMAPI-Location]]
 
 Returns whether Ari's current location matches a specific location.
 

@@ -1,6 +1,6 @@
 # API: MMAPI::Calendar::IsDay
 
-Namespace: [[MMAPI::Calendar|API-MMAPI-Calendar]]
+> [[API Reference|API-Reference]] / [[MMAPI::Calendar|API-MMAPI-Calendar]]
 
 Returns whether the current game time is day.
 

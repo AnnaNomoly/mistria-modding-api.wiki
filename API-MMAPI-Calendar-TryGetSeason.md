@@ -1,6 +1,6 @@
 # API: MMAPI::Calendar::TryGetSeason
 
-Namespace: [[MMAPI::Calendar|API-MMAPI-Calendar]]
+> [[API Reference|API-Reference]] / [[MMAPI::Calendar|API-MMAPI-Calendar]]
 
 Gets the current season.
 

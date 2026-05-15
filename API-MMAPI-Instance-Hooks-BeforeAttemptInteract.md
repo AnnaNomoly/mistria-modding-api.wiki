@@ -1,6 +1,6 @@
 # API: MMAPI::Instance::Hooks::BeforeAttemptInteract
 
-Namespace: [[MMAPI::Instance|API-MMAPI-Instance]]
+> [[API Reference|API-Reference]] / [[MMAPI::Instance|API-MMAPI-Instance]]
 
 Registers a callback that runs before the game's `attempt_interact` script, the script that fires when the player attempts to interact with any object derived from `par_interactable` (dragonshrines, dungeon elevators, dungeon ladders, etc.). Lets a mod read which interactable currently has focus and update its own state accordingly.
 

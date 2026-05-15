@@ -1,6 +1,6 @@
 # API: MMAPI::ModSave::Write
 
-Namespace: [[MMAPI::ModSave|API-MMAPI-ModSave]]
+> [[API Reference|API-Reference]] / [[MMAPI::ModSave|API-MMAPI-ModSave]]
 
 Writes this mod's per-save JSON data.
 

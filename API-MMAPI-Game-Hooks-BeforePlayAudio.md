@@ -1,6 +1,6 @@
 # API: MMAPI::Game::Hooks::BeforePlayAudio
 
-Namespace: [[MMAPI::Game|API-MMAPI-Game]]
+> [[API Reference|API-Reference]] / [[MMAPI::Game|API-MMAPI-Game]]
 
 Registers a callback that runs before the game's scene audio player plays a clip.
 

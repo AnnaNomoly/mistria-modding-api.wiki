@@ -1,6 +1,6 @@
 # API: MMAPI::Object::NodeRendererSetSpriteContext
 
-Namespace: [[MMAPI::Object|API-MMAPI-Object]]
+> [[API Reference|API-Reference]] / [[MMAPI::Object|API-MMAPI-Object]]
 
 Context passed to [[MMAPI::Object::Hooks::BeforeNodeRendererSetSprite|API-MMAPI-Object-Hooks-BeforeNodeRendererSetSprite]].
 

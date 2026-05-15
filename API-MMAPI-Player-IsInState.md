@@ -1,6 +1,6 @@
 # API: MMAPI::Player::IsInState
 
-Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+> [[API Reference|API-Reference]] / [[MMAPI::Player|API-MMAPI-Player]]
 
 Returns true if Ari is currently in the given player state.
 

@@ -1,6 +1,6 @@
 # API: MMAPI::StatusEffect::ForEachId
 
-Namespace: [[MMAPI::StatusEffect|API-MMAPI-StatusEffect]]
+> [[API Reference|API-Reference]] / [[MMAPI::StatusEffect|API-MMAPI-StatusEffect]]
 
 Invokes a callable with every `MMAPI::StatusEffect::Ids` value, in ascending order.
 

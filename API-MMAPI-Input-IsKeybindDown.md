@@ -1,6 +1,6 @@
 # API: MMAPI::Input::IsKeybindDown
 
-Namespace: [[MMAPI::Input|API-MMAPI-Input]]
+> [[API Reference|API-Reference]] / [[MMAPI::Input|API-MMAPI-Input]]
 
 Returns whether a parsed keybind is currently held down.
 

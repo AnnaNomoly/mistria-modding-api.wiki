@@ -1,6 +1,6 @@
 # API: MMAPI::Animal::GetXpValue
 
-Namespace: [[MMAPI::Animal|API-MMAPI-Animal]]
+> [[API Reference|API-Reference]] / [[MMAPI::Animal|API-MMAPI-Animal]]
 
 Gets an animal XP value from `global_instance.__animal_xp`.
 

@@ -1,6 +1,6 @@
 # API: MMAPI::Inventory::Hooks::AfterSlotDrain
 
-Namespace: [[MMAPI::Inventory|API-MMAPI-Inventory]]
+> [[API Reference|API-Reference]] / [[MMAPI::Inventory|API-MMAPI-Inventory]]
 
 Registers a callback that runs after the game's `drain@InventorySlot@Inventory` script, the batch operation typically used for trashing a whole stack at once (e.g. via shift-click). Read `ctx.Count()` for the drained item count and use `ctx.ForEachItem([](YYTK::RValue item) { ... })` to inspect each. Note: drain fires for any multi-item removal, not just trashes. Same gating advice as `AfterSlotPop`.
 

@@ -1,6 +1,6 @@
 # API: MMAPI::ModSave::GetPath
 
-Namespace: [[MMAPI::ModSave|API-MMAPI-ModSave]]
+> [[API Reference|API-Reference]] / [[MMAPI::ModSave|API-MMAPI-ModSave]]
 
 Returns the per-save data path for the current mod.
 

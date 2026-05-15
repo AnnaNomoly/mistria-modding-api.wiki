@@ -1,6 +1,6 @@
 # API: MMAPI::Item::ForEachItem
 
-Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+> [[API Reference|API-Reference]] / [[MMAPI::Item|API-MMAPI-Item]]
 
 Invokes a callback for every item ID in `globalInstance.__item_data`.
 

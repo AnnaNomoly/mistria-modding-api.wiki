@@ -1,6 +1,6 @@
 # API: MMAPI::Object::GetNode
 
-Namespace: [[MMAPI::Object|API-MMAPI-Object]]
+> [[API Reference|API-Reference]] / [[MMAPI::Object|API-MMAPI-Object]]
 
 Gets the node struct from a live object renderer instance.
 

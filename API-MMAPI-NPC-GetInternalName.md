@@ -1,6 +1,6 @@
 # API: MMAPI::NPC::GetInternalName
 
-Namespace: [[MMAPI::NPC|API-MMAPI-NPC]]
+> [[API Reference|API-Reference]] / [[MMAPI::NPC|API-MMAPI-NPC]]
 
 Gets an NPC's game-internal name.
 

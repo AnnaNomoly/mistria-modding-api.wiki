@@ -1,6 +1,6 @@
 # API: MMAPI::Engine::AudioIsPlaying
 
-Namespace: [[MMAPI::Engine|API-MMAPI-Engine]]
+> [[API Reference|API-Reference]] / [[MMAPI::Engine|API-MMAPI-Engine]]
 
 Returns true if the given sound effect asset index is currently playing.
 

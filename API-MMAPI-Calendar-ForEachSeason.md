@@ -1,6 +1,6 @@
 # API: MMAPI::Calendar::ForEachSeason
 
-Namespace: [[MMAPI::Calendar|API-MMAPI-Calendar]]
+> [[API Reference|API-Reference]] / [[MMAPI::Calendar|API-MMAPI-Calendar]]
 
 Invokes a callable with every `MMAPI::Calendar::Seasons` value, in ascending order.
 

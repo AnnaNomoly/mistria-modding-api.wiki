@@ -1,6 +1,6 @@
 # API: MMAPI::Location::ForEachId
 
-Namespace: [[MMAPI::Location|API-MMAPI-Location]]
+> [[API Reference|API-Reference]] / [[MMAPI::Location|API-MMAPI-Location]]
 
 Invokes a callable with every `MMAPI::Location::Ids` value, in ascending order.
 

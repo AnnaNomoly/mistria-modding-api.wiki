@@ -1,6 +1,6 @@
 # API: MMAPI::Animal::GetAnimalCount
 
-Namespace: [[MMAPI::Animal|API-MMAPI-Animal]]
+> [[API Reference|API-Reference]] / [[MMAPI::Animal|API-MMAPI-Animal]]
 
 Returns the number of player animals.
 

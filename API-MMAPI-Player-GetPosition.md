@@ -1,6 +1,6 @@
 # API: MMAPI::Player::GetPosition
 
-Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+> [[API Reference|API-Reference]] / [[MMAPI::Player|API-MMAPI-Player]]
 
 Gets Ari's current room position.
 

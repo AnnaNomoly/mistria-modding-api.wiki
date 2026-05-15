@@ -1,6 +1,6 @@
 # API: MMAPI::Tutorial::SetSeen
 
-Namespace: [[MMAPI::Tutorial|API-MMAPI-Tutorial]]
+> [[API Reference|API-Reference]] / [[MMAPI::Tutorial|API-MMAPI-Tutorial]]
 
 Sets whether Ari has seen a tutorial.
 

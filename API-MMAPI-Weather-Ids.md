@@ -1,6 +1,6 @@
 # API: MMAPI::Weather::Ids
 
-Namespace: [[MMAPI::Weather|API-MMAPI-Weather]]
+> [[API Reference|API-Reference]] / [[MMAPI::Weather|API-MMAPI-Weather]]
 
 Represents the known Fields of Mistria weather IDs.
 

@@ -1,6 +1,6 @@
 # API: MMAPI::Item::GetDisplayNameContext
 
-Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+> [[API Reference|API-Reference]] / [[MMAPI::Item|API-MMAPI-Item]]
 
 Context passed to [[MMAPI::Item::Hooks::AfterGetDisplayName|API-MMAPI-Item-Hooks-AfterGetDisplayName]].
 

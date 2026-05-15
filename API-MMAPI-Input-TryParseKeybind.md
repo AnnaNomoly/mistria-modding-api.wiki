@@ -1,6 +1,6 @@
 # API: MMAPI::Input::TryParseKeybind
 
-Namespace: [[MMAPI::Input|API-MMAPI-Input]]
+> [[API Reference|API-Reference]] / [[MMAPI::Input|API-MMAPI-Input]]
 
 Parses a keybind name into a runtime keybind.
 

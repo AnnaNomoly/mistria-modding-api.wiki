@@ -1,6 +1,6 @@
 # API: MMAPI::Crafting::Hooks::BeforePayComponentCosts
 
-Namespace: [[MMAPI::Crafting|API-MMAPI-Crafting]]
+> [[API Reference|API-Reference]] / [[MMAPI::Crafting|API-MMAPI-Crafting]]
 
 Registers a callback that runs before the game's `pay_component_costs` script, the step that deducts crafting materials from inventory. Call `ctx.Cancel()` to skip the deduction (the craft still proceeds, but materials aren't consumed).
 

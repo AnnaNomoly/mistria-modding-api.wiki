@@ -1,6 +1,6 @@
 # API: MMAPI::Engine::GlobalVariableSet
 
-Namespace: [[MMAPI::Engine|API-MMAPI-Engine]]
+> [[API Reference|API-Reference]] / [[MMAPI::Engine|API-MMAPI-Engine]]
 
 Sets a GML global variable to the given value.
 

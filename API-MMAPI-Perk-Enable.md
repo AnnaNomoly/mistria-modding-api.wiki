@@ -1,6 +1,6 @@
 # API: MMAPI::Perk::Enable
 
-Namespace: [[MMAPI::Perk|API-MMAPI-Perk]]
+> [[API Reference|API-Reference]] / [[MMAPI::Perk|API-MMAPI-Perk]]
 
 Enables Perk utility functions.
 

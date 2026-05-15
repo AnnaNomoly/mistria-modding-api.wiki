@@ -1,6 +1,6 @@
 # API: MMAPI::Skill::GainExperience
 
-Namespace: [[MMAPI::Skill|API-MMAPI-Skill]]
+> [[API Reference|API-Reference]] / [[MMAPI::Skill|API-MMAPI-Skill]]
 
 Adds experience to one of Ari's player skills.
 

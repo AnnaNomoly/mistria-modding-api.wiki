@@ -1,6 +1,6 @@
 # API: MMAPI::Game::IsCurrentRoom
 
-Namespace: [[MMAPI::Game|API-MMAPI-Game]]
+> [[API Reference|API-Reference]] / [[MMAPI::Game|API-MMAPI-Game]]
 
 Returns true if the current GM room name exactly matches the provided room name.
 

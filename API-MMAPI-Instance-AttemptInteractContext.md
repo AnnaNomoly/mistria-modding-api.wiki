@@ -1,6 +1,6 @@
 # API: MMAPI::Instance::AttemptInteractContext
 
-Namespace: [[MMAPI::Instance|API-MMAPI-Instance]]
+> [[API Reference|API-Reference]] / [[MMAPI::Instance|API-MMAPI-Instance]]
 
 Context passed to [[MMAPI::Instance::Hooks::BeforeAttemptInteract|API-MMAPI-Instance-Hooks-BeforeAttemptInteract]].
 

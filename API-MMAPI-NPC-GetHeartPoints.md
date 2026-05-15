@@ -1,6 +1,6 @@
 # API: MMAPI::NPC::GetHeartPoints
 
-Namespace: [[MMAPI::NPC|API-MMAPI-NPC]]
+> [[API Reference|API-Reference]] / [[MMAPI::NPC|API-MMAPI-NPC]]
 
 Gets an NPC's heart points.
 

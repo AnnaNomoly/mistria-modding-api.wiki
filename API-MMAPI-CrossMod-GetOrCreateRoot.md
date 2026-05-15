@@ -1,6 +1,6 @@
 # API: MMAPI::CrossMod::GetOrCreateRoot
 
-Namespace: [[MMAPI::CrossMod|API-MMAPI-CrossMod]]
+> [[API Reference|API-Reference]] / [[MMAPI::CrossMod|API-MMAPI-CrossMod]]
 
 Gets the shared cross-mod root struct.
 

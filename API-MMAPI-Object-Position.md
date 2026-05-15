@@ -1,6 +1,6 @@
 # API: MMAPI::Object::Position
 
-Namespace: [[MMAPI::Object|API-MMAPI-Object]]
+> [[API Reference|API-Reference]] / [[MMAPI::Object|API-MMAPI-Object]]
 
 Stores a tile position for an object or furniture node.
 

@@ -1,6 +1,6 @@
 # API: MMAPI::Engine::AssetType
 
-Namespace: [[MMAPI::Engine|API-MMAPI-Engine]]
+> [[API Reference|API-Reference]] / [[MMAPI::Engine|API-MMAPI-Engine]]
 
 Represents the asset type values returned by GameMaker's `asset_get_type` builtin.
 

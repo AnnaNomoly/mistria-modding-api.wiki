@@ -1,6 +1,6 @@
 # API: MMAPI::Engine::DrawSprite
 
-Namespace: [[MMAPI::Engine|API-MMAPI-Engine]]
+> [[API Reference|API-Reference]] / [[MMAPI::Engine|API-MMAPI-Engine]]
 
 Draws a sprite from its asset index.
 

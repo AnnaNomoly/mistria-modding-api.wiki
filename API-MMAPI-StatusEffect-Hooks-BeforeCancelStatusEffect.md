@@ -1,6 +1,6 @@
 # API: MMAPI::StatusEffect::Hooks::BeforeCancelStatusEffect
 
-Namespace: [[MMAPI::StatusEffect|API-MMAPI-StatusEffect]]
+> [[API Reference|API-Reference]] / [[MMAPI::StatusEffect|API-MMAPI-StatusEffect]]
 
 Registers a callback that runs before the game cancels a status effect on Ari.
 

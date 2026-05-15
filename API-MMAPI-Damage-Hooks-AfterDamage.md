@@ -1,6 +1,6 @@
 # API: MMAPI::Damage::Hooks::AfterDamage
 
-Namespace: [[MMAPI::Damage|API-MMAPI-Damage]]
+> [[API Reference|API-Reference]] / [[MMAPI::Damage|API-MMAPI-Damage]]
 
 Registers a callback that runs after the game's damage script. The context exposes the boolean result returned by the script (typically `true` if the hit landed) plus a read-only view of the damage packet at the moment the script saw it, useful for gating downstream side-effects (counter-damage, lifesteal commits, set-bonus accumulators) on the actual outcome.
 

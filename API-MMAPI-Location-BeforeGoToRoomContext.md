@@ -1,6 +1,6 @@
 # API: MMAPI::Location::BeforeGoToRoomContext
 
-Namespace: [[MMAPI::Location|API-MMAPI-Location]]
+> [[API Reference|API-Reference]] / [[MMAPI::Location|API-MMAPI-Location]]
 
 Context passed to [[MMAPI::Location::Hooks::BeforeGoToRoom|API-MMAPI-Location-Hooks-BeforeGoToRoom]].
 

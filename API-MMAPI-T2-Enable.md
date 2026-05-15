@@ -1,6 +1,6 @@
 # API: MMAPI::T2::Enable
 
-Namespace: [[MMAPI::T2|API-MMAPI-T2]]
+> [[API Reference|API-Reference]] / [[MMAPI::T2|API-MMAPI-T2]]
 
 Activates T2 utility functions that directly call game scripts.
 

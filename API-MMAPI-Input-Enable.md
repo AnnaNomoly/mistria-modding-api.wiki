@@ -1,6 +1,6 @@
 # API: MMAPI::Input::Enable
 
-Namespace: [[MMAPI::Input|API-MMAPI-Input]]
+> [[API Reference|API-Reference]] / [[MMAPI::Input|API-MMAPI-Input]]
 
 Activates Input hooks. Installs the `take_press` and `check_value` script hooks so registered callbacks can observe input-press results and remap inputs before the game evaluates them.
 

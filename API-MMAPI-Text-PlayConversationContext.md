@@ -1,6 +1,6 @@
 # API: MMAPI::Text::PlayConversationContext
 
-Namespace: [[MMAPI::Text|API-MMAPI-Text]]
+> [[API Reference|API-Reference]] / [[MMAPI::Text|API-MMAPI-Text]]
 
 Context passed to [[MMAPI::Text::Hooks::BeforePlayConversation|API-MMAPI-Text-Hooks-BeforePlayConversation]].
 

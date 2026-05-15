@@ -1,6 +1,6 @@
 # API: MMAPI::Crafting::Hooks::AfterMaximumCrafts
 
-Namespace: [[MMAPI::Crafting|API-MMAPI-Crafting]]
+> [[API Reference|API-Reference]] / [[MMAPI::Crafting|API-MMAPI-Crafting]]
 
 Registers a callback that runs after the game's `maximum_crafts@CraftingMenu@CraftingMenu` script, the per-recipe "how many of this can I make right now" computation, usually bounded by available materials. Use `ctx.SetResult(int)` to override the cap.
 

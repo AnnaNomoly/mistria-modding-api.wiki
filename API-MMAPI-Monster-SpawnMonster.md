@@ -1,6 +1,6 @@
 # API: MMAPI::Monster::SpawnMonster
 
-Namespace: [[MMAPI::Monster|API-MMAPI-Monster]]
+> [[API Reference|API-Reference]] / [[MMAPI::Monster|API-MMAPI-Monster]]
 
 Spawns a monster at the given room coordinates on a dungeon floor. MMAPI uses the latched DungeonRunner context, so callers do not need to pass Self/Other.
 

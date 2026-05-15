@@ -1,6 +1,6 @@
 # API: MMAPI::Recipe::IsUnlocked
 
-Namespace: [[MMAPI::Recipe|API-MMAPI-Recipe]]
+> [[API Reference|API-Reference]] / [[MMAPI::Recipe|API-MMAPI-Recipe]]
 
 Returns true if Ari has unlocked the recipe for the given item ID.
 

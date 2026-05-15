@@ -1,6 +1,6 @@
 # API: MMAPI::Tutorial::HasSeen
 
-Namespace: [[MMAPI::Tutorial|API-MMAPI-Tutorial]]
+> [[API Reference|API-Reference]] / [[MMAPI::Tutorial|API-MMAPI-Tutorial]]
 
 Returns whether Ari has already seen a tutorial.
 

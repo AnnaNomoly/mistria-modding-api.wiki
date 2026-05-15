@@ -1,6 +1,6 @@
 # API: MMAPI::Calendar::GetYear
 
-Namespace: [[MMAPI::Calendar|API-MMAPI-Calendar]]
+> [[API Reference|API-Reference]] / [[MMAPI::Calendar|API-MMAPI-Calendar]]
 
 Gets the current 1-indexed calendar year.
 

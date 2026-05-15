@@ -1,6 +1,6 @@
 # API: MMAPI::Renown::GetLevelCumulativeCost
 
-Namespace: [[MMAPI::Renown|API-MMAPI-Renown]]
+> [[API Reference|API-Reference]] / [[MMAPI::Renown|API-MMAPI-Renown]]
 
 Gets the cumulative renown points required to reach a level.
 

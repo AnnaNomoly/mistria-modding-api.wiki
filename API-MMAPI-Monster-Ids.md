@@ -1,6 +1,6 @@
 # API: MMAPI::Monster::Ids
 
-Namespace: [[MMAPI::Monster|API-MMAPI-Monster]]
+> [[API Reference|API-Reference]] / [[MMAPI::Monster|API-MMAPI-Monster]]
 
 Enum identifying the game's monster types. Pass to monster APIs instead of raw numeric IDs.
 

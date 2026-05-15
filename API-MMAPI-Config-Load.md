@@ -1,6 +1,6 @@
 # API: MMAPI::Config::Load
 
-Namespace: [[MMAPI::Config|API-MMAPI-Config]]
+> [[API Reference|API-Reference]] / [[MMAPI::Config|API-MMAPI-Config]]
 
 Loads a JSON config file from disk.
 

@@ -1,6 +1,6 @@
 # API: MMAPI::Crafting::TryGetCurrentContext
 
-Namespace: [[MMAPI::Crafting|API-MMAPI-Crafting]]
+> [[API Reference|API-Reference]] / [[MMAPI::Crafting|API-MMAPI-Crafting]]
 
 Returns the active crafting menu context while a crafting menu is open.
 

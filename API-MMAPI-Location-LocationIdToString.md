@@ -1,6 +1,6 @@
 # API: MMAPI::Location::LocationIdToString
 
-Namespace: [[MMAPI::Location|API-MMAPI-Location]]
+> [[API Reference|API-Reference]] / [[MMAPI::Location|API-MMAPI-Location]]
 
 Resolves a `MMAPI::Location::Ids` value to its game-internal name string by wrapping the game's `try_location_id_to_string` script. Uses `nullptr` Self/Other (no calling context required), so this can be called any time after `MMAPI::Initialize` without requiring [[Enable|API-MMAPI-Location-Enable]].
 

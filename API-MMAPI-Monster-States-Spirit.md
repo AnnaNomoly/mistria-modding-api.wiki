@@ -1,6 +1,6 @@
 # API: MMAPI::Monster::States::Spirit
 
-Namespace: [[MMAPI::Monster|API-MMAPI-Monster]]
+> [[API Reference|API-Reference]] / [[MMAPI::Monster|API-MMAPI-Monster]]
 
 Represents states for spirit-category monsters.
 

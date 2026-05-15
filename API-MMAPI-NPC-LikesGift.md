@@ -1,6 +1,6 @@
 # API: MMAPI::NPC::LikesGift
 
-Namespace: [[MMAPI::NPC|API-MMAPI-NPC]]
+> [[API Reference|API-Reference]] / [[MMAPI::NPC|API-MMAPI-NPC]]
 
 Returns true if the NPC likes the given item as a gift.
 

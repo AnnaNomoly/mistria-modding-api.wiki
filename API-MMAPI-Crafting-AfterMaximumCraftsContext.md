@@ -1,6 +1,6 @@
 # API: MMAPI::Crafting::AfterMaximumCraftsContext
 
-Namespace: [[MMAPI::Crafting|API-MMAPI-Crafting]]
+> [[API Reference|API-Reference]] / [[MMAPI::Crafting|API-MMAPI-Crafting]]
 
 Context passed to [[MMAPI::Crafting::Hooks::AfterMaximumCrafts|API-MMAPI-Crafting-Hooks-AfterMaximumCrafts]].
 

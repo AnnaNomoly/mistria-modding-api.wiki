@@ -1,6 +1,6 @@
 # API: MMAPI::Game::LoadGameContext
 
-Namespace: [[MMAPI::Game|API-MMAPI-Game]]
+> [[API Reference|API-Reference]] / [[MMAPI::Game|API-MMAPI-Game]]
 
 Context passed to [[MMAPI::Game::Hooks::AfterLoadGame|API-MMAPI-Game-Hooks-AfterLoadGame]].
 

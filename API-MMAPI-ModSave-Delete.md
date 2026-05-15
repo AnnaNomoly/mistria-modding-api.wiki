@@ -1,6 +1,6 @@
 # API: MMAPI::ModSave::Delete
 
-Namespace: [[MMAPI::ModSave|API-MMAPI-ModSave]]
+> [[API Reference|API-Reference]] / [[MMAPI::ModSave|API-MMAPI-ModSave]]
 
 Deletes this mod's per-save data file.
 

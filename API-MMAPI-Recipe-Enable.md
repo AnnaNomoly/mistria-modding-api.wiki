@@ -1,6 +1,6 @@
 # API: MMAPI::Recipe::Enable
 
-Namespace: [[MMAPI::Recipe|API-MMAPI-Recipe]]
+> [[API Reference|API-Reference]] / [[MMAPI::Recipe|API-MMAPI-Recipe]]
 
 Enables Recipe utility functions and installs the Recipe hook group.
 

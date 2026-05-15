@@ -1,6 +1,6 @@
 # API: MMAPI::Spell::CanCast
 
-Namespace: [[MMAPI::Spell|API-MMAPI-Spell]]
+> [[API Reference|API-Reference]] / [[MMAPI::Spell|API-MMAPI-Spell]]
 
 Checks whether Ari can cast a spell.
 

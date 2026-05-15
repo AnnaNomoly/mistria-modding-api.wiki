@@ -1,6 +1,6 @@
 # API: MMAPI::Recipe::SetComponentCount
 
-Namespace: [[MMAPI::Recipe|API-MMAPI-Recipe]]
+> [[API Reference|API-Reference]] / [[MMAPI::Recipe|API-MMAPI-Recipe]]
 
 Sets the required count for a recipe component.
 

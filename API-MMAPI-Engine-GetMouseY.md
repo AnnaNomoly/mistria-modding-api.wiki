@@ -1,6 +1,6 @@
 # API: MMAPI::Engine::GetMouseY
 
-Namespace: [[MMAPI::Engine|API-MMAPI-Engine]]
+> [[API Reference|API-Reference]] / [[MMAPI::Engine|API-MMAPI-Engine]]
 
 Gets the mouse's current Y position in window pixels.
 

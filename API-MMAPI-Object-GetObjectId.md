@@ -1,6 +1,6 @@
 # API: MMAPI::Object::GetObjectId
 
-Namespace: [[MMAPI::Object|API-MMAPI-Object]]
+> [[API Reference|API-Reference]] / [[MMAPI::Object|API-MMAPI-Object]]
 
 Gets an object ID from an object struct, node struct, or live object renderer instance.
 

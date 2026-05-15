@@ -1,6 +1,6 @@
 # API: MMAPI::Input::KeyboardCheckPressed
 
-Namespace: [[MMAPI::Input|API-MMAPI-Input]]
+> [[API Reference|API-Reference]] / [[MMAPI::Input|API-MMAPI-Input]]
 
 Returns whether a keyboard key was pressed this frame.
 

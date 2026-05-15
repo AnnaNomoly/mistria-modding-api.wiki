@@ -1,6 +1,6 @@
 # API: MMAPI::Instance::IsNamed
 
-Namespace: [[MMAPI::Instance|API-MMAPI-Instance]]
+> [[API Reference|API-Reference]] / [[MMAPI::Instance|API-MMAPI-Instance]]
 
 Returns true if a YYTK instance's GML object name exactly matches the provided name.
 

@@ -1,6 +1,6 @@
 # API: MMAPI::Log::Trace
 
-Namespace: [[MMAPI::Log|API-MMAPI-Log]]
+> [[API Reference|API-Reference]] / [[MMAPI::Log|API-MMAPI-Log]]
 
 Writes a Trace-level message.
 

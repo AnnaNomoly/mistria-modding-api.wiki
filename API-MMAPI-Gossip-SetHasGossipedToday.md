@@ -1,6 +1,6 @@
 # API: MMAPI::Gossip::SetHasGossipedToday
 
-Namespace: [[MMAPI::Gossip|API-MMAPI-Gossip]]
+> [[API Reference|API-Reference]] / [[MMAPI::Gossip|API-MMAPI-Gossip]]
 
 Sets whether Ari has already gossiped today.
 

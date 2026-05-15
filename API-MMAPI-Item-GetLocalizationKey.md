@@ -1,6 +1,6 @@
 # API: MMAPI::Item::GetLocalizationKey
 
-Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+> [[API Reference|API-Reference]] / [[MMAPI::Item|API-MMAPI-Item]]
 
 Gets the localization key for an item's display name.
 

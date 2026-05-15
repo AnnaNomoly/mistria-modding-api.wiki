@@ -1,6 +1,6 @@
 # API: MMAPI::Calendar::IsWeekday
 
-Namespace: [[MMAPI::Calendar|API-MMAPI-Calendar]]
+> [[API Reference|API-Reference]] / [[MMAPI::Calendar|API-MMAPI-Calendar]]
 
 Returns whether the current weekday matches a specific weekday.
 

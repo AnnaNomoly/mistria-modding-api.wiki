@@ -1,6 +1,6 @@
 # API: MMAPI::Weather::TryGetWeather
 
-Namespace: [[MMAPI::Weather|API-MMAPI-Weather]]
+> [[API Reference|API-Reference]] / [[MMAPI::Weather|API-MMAPI-Weather]]
 
 Gets the current weather from the game's WeatherManager.
 

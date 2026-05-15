@@ -1,6 +1,6 @@
 # API: MMAPI::Game::GetCurrentTimeInSeconds
 
-Namespace: [[MMAPI::Game|API-MMAPI-Game]]
+> [[API Reference|API-Reference]] / [[MMAPI::Game|API-MMAPI-Game]]
 
 Returns the current game clock time in seconds.
 

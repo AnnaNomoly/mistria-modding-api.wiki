@@ -1,6 +1,6 @@
 # API: MMAPI::Player::FaceCardinal
 
-Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+> [[API Reference|API-Reference]] / [[MMAPI::Player|API-MMAPI-Player]]
 
 Sets both Ari's cardinal direction and visual facing direction.
 

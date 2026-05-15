@@ -1,6 +1,6 @@
 # API: MMAPI::Engine::InstanceCreateLayer
 
-Namespace: [[MMAPI::Engine|API-MMAPI-Engine]]
+> [[API Reference|API-Reference]] / [[MMAPI::Engine|API-MMAPI-Engine]]
 
 Creates an instance of a GameMaker object on a layer.
 

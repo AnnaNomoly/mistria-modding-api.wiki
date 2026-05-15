@@ -1,6 +1,6 @@
 # API: MMAPI::Calendar::TrySeasonFromInternalName
 
-Namespace: [[MMAPI::Calendar|API-MMAPI-Calendar]]
+> [[API Reference|API-Reference]] / [[MMAPI::Calendar|API-MMAPI-Calendar]]
 
 Resolves a season from its game-internal name.
 

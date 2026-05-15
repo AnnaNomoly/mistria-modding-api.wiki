@@ -1,6 +1,6 @@
 # API: MMAPI::Engine::LayerExists
 
-Namespace: [[MMAPI::Engine|API-MMAPI-Engine]]
+> [[API Reference|API-Reference]] / [[MMAPI::Engine|API-MMAPI-Engine]]
 
 Returns whether a GameMaker layer exists in the current room.
 

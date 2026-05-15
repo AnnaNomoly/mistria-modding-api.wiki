@@ -1,6 +1,6 @@
 # API: MMAPI::Calendar::GetUnifiedTime
 
-Namespace: [[MMAPI::Calendar|API-MMAPI-Calendar]]
+> [[API Reference|API-Reference]] / [[MMAPI::Calendar|API-MMAPI-Calendar]]
 
 Gets the current unified game time from the Calendar script context.
 

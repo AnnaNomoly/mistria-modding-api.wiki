@@ -1,6 +1,6 @@
 # API: MMAPI::Engine::InstanceVariableGet
 
-Namespace: [[MMAPI::Engine|API-MMAPI-Engine]]
+> [[API Reference|API-Reference]] / [[MMAPI::Engine|API-MMAPI-Engine]]
 
 Gets the value of a GameMaker built-in instance variable.
 

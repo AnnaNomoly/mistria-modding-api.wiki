@@ -1,6 +1,6 @@
 # API: MMAPI::Gossip::AfterGetSelectionsContext
 
-Namespace: [[MMAPI::Gossip|API-MMAPI-Gossip]]
+> [[API Reference|API-Reference]] / [[MMAPI::Gossip|API-MMAPI-Gossip]]
 
 Context passed to [[MMAPI::Gossip::Hooks::AfterGetSelections|API-MMAPI-Gossip-Hooks-AfterGetSelections]].
 

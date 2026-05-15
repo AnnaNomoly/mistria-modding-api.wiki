@@ -1,6 +1,6 @@
 # API: MMAPI::Player::Hooks::AfterToolAction
 
-Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+> [[API Reference|API-Reference]] / [[MMAPI::Player|API-MMAPI-Player]]
 
 Registers a callback that runs after each AriFsm tool-action closure. Fires for every `Tool` (Hoe, Axe, PickAxe, Shovel, Net, WateringCan, Sow), branch on `ctx.GetTool()` to route per-tool logic. Pair with `Player::Hooks::AfterStaminaChange` if you need to know whether stamina was consumed during the action.
 

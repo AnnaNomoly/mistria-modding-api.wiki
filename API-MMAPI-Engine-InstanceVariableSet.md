@@ -1,6 +1,6 @@
 # API: MMAPI::Engine::InstanceVariableSet
 
-Namespace: [[MMAPI::Engine|API-MMAPI-Engine]]
+> [[API Reference|API-Reference]] / [[MMAPI::Engine|API-MMAPI-Engine]]
 
 Sets the value of a GameMaker built-in instance variable.
 

@@ -1,6 +1,6 @@
 # API: MMAPI::Object::InternalNameContains
 
-Namespace: [[MMAPI::Object|API-MMAPI-Object]]
+> [[API Reference|API-Reference]] / [[MMAPI::Object|API-MMAPI-Object]]
 
 Returns whether an object ID resolves to an internal name containing a text fragment.
 

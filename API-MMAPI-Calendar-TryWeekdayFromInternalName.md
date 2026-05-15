@@ -1,6 +1,6 @@
 # API: MMAPI::Calendar::TryWeekdayFromInternalName
 
-Namespace: [[MMAPI::Calendar|API-MMAPI-Calendar]]
+> [[API Reference|API-Reference]] / [[MMAPI::Calendar|API-MMAPI-Calendar]]
 
 Resolves a weekday from its game-internal name.
 

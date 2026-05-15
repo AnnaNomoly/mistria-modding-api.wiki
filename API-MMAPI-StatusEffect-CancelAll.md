@@ -1,6 +1,6 @@
 # API: MMAPI::StatusEffect::CancelAll
 
-Namespace: [[MMAPI::StatusEffect|API-MMAPI-StatusEffect]]
+> [[API Reference|API-Reference]] / [[MMAPI::StatusEffect|API-MMAPI-StatusEffect]]
 
 Cancels all known status effects on Ari.
 

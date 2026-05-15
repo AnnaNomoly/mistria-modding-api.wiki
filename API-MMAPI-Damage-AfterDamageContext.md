@@ -1,6 +1,6 @@
 # API: MMAPI::Damage::AfterDamageContext
 
-Namespace: [[MMAPI::Damage|API-MMAPI-Damage]]
+> [[API Reference|API-Reference]] / [[MMAPI::Damage|API-MMAPI-Damage]]
 
 Context passed to [[MMAPI::Damage::Hooks::AfterDamage|API-MMAPI-Damage-Hooks-AfterDamage]].
 

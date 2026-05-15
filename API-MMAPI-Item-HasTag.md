@@ -1,6 +1,6 @@
 # API: MMAPI::Item::HasTag
 
-Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+> [[API Reference|API-Reference]] / [[MMAPI::Item|API-MMAPI-Item]]
 
 Returns true if an item has the given tag.
 

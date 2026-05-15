@@ -1,6 +1,6 @@
 # API: MMAPI::Object::GetNodeHitpoints
 
-Namespace: [[MMAPI::Object|API-MMAPI-Object]]
+> [[API Reference|API-Reference]] / [[MMAPI::Object|API-MMAPI-Object]]
 
 Gets node hitpoints from an object or node.
 

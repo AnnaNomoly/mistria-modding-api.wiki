@@ -1,6 +1,6 @@
 # API: MMAPI::Player::Cardinal
 
-Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+> [[API Reference|API-Reference]] / [[MMAPI::Player|API-MMAPI-Player]]
 
 Represents the compass direction Ari can face.
 

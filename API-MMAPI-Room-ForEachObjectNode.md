@@ -1,6 +1,6 @@
 # API: MMAPI::Room::ForEachObjectNode
 
-Namespace: [[MMAPI::Room|API-MMAPI-Room]]
+> [[API Reference|API-Reference]] / [[MMAPI::Room|API-MMAPI-Room]]
 
 Iterates over active room instances that have object nodes.
 

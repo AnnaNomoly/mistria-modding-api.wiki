@@ -1,6 +1,6 @@
 # API: MMAPI::StatusEffect::CancelStatusEffectContext
 
-Namespace: [[MMAPI::StatusEffect|API-MMAPI-StatusEffect]]
+> [[API Reference|API-Reference]] / [[MMAPI::StatusEffect|API-MMAPI-StatusEffect]]
 
 Context passed to [[MMAPI::StatusEffect::Hooks::BeforeCancelStatusEffect|API-MMAPI-StatusEffect-Hooks-BeforeCancelStatusEffect]].
 

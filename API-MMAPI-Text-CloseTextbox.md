@@ -1,6 +1,6 @@
 # API: MMAPI::Text::CloseTextbox
 
-Namespace: [[MMAPI::Text|API-MMAPI-Text]]
+> [[API Reference|API-Reference]] / [[MMAPI::Text|API-MMAPI-Text]]
 
 Begins closing the current textbox. MMAPI uses the live TextboxMenu from the most recent `play_text@TextboxMenu@TextboxMenu` call, so callers do not need to pass Self/Other.
 

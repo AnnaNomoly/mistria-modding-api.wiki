@@ -1,6 +1,6 @@
 # API: MMAPI::Monster::TryFromInternalName
 
-Namespace: [[MMAPI::Monster|API-MMAPI-Monster]]
+> [[API Reference|API-Reference]] / [[MMAPI::Monster|API-MMAPI-Monster]]
 
 Resolves a monster ID from its game-internal name.
 

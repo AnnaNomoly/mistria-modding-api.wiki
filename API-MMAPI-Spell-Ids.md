@@ -1,6 +1,6 @@
 # API: MMAPI::Spell::Ids
 
-Namespace: [[MMAPI::Spell|API-MMAPI-Spell]]
+> [[API Reference|API-Reference]] / [[MMAPI::Spell|API-MMAPI-Spell]]
 
 Represents the known Fields of Mistria spells that can be passed to MMAPI spell APIs.
 

@@ -1,6 +1,6 @@
 # API: MMAPI::Item::SetDamage
 
-Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+> [[API Reference|API-Reference]] / [[MMAPI::Item|API-MMAPI-Item]]
 
 Sets the damage value for an item.
 

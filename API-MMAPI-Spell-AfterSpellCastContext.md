@@ -1,6 +1,6 @@
 # API: MMAPI::Spell::AfterSpellCastContext
 
-Namespace: [[MMAPI::Spell|API-MMAPI-Spell]]
+> [[API Reference|API-Reference]] / [[MMAPI::Spell|API-MMAPI-Spell]]
 
 Context passed to [[MMAPI::Spell::Hooks::AfterSpellCast|API-MMAPI-Spell-Hooks-AfterSpellCast]].
 

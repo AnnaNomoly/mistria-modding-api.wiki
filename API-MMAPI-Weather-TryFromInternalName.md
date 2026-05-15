@@ -1,6 +1,6 @@
 # API: MMAPI::Weather::TryFromInternalName
 
-Namespace: [[MMAPI::Weather|API-MMAPI-Weather]]
+> [[API Reference|API-Reference]] / [[MMAPI::Weather|API-MMAPI-Weather]]
 
 Resolves a weather ID from its game-internal name.
 

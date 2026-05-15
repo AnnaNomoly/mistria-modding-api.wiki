@@ -1,6 +1,6 @@
 # API: MMAPI::Calendar::GetDay
 
-Namespace: [[MMAPI::Calendar|API-MMAPI-Calendar]]
+> [[API Reference|API-Reference]] / [[MMAPI::Calendar|API-MMAPI-Calendar]]
 
 Gets the current 1-indexed day of the month.
 

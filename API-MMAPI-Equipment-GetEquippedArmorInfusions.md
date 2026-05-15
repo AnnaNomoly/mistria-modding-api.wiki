@@ -1,6 +1,6 @@
 # API: MMAPI::Equipment::GetEquippedArmorInfusions
 
-Namespace: [[MMAPI::Equipment|API-MMAPI-Equipment]]
+> [[API Reference|API-Reference]] / [[MMAPI::Equipment|API-MMAPI-Equipment]]
 
 Counts infusions found on Ari's equipped armor.
 

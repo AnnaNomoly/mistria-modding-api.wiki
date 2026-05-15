@@ -1,6 +1,6 @@
 # API: MMAPI::Player::BeforeStaminaChangeContext
 
-Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+> [[API Reference|API-Reference]] / [[MMAPI::Player|API-MMAPI-Player]]
 
 Context passed to [[MMAPI::Player::Hooks::BeforeStaminaChange|API-MMAPI-Player-Hooks-BeforeStaminaChange]].
 

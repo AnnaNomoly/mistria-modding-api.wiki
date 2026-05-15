@@ -1,6 +1,6 @@
 # API: MMAPI::Spell::Hooks::AfterCanCastSpell
 
-Namespace: [[MMAPI::Spell|API-MMAPI-Spell]]
+> [[API Reference|API-Reference]] / [[MMAPI::Spell|API-MMAPI-Spell]]
 
 Registers a callback that runs after the game's `can_cast_spell` check and lets your mod override the result.
 

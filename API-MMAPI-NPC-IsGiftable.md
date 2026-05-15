@@ -1,6 +1,6 @@
 # API: MMAPI::NPC::IsGiftable
 
-Namespace: [[MMAPI::NPC|API-MMAPI-NPC]]
+> [[API Reference|API-Reference]] / [[MMAPI::NPC|API-MMAPI-NPC]]
 
 Returns whether an NPC can currently receive a gift today.
 

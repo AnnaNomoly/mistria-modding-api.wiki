@@ -1,6 +1,6 @@
 # API: MMAPI::Monster::ForEachId
 
-Namespace: [[MMAPI::Monster|API-MMAPI-Monster]]
+> [[API Reference|API-Reference]] / [[MMAPI::Monster|API-MMAPI-Monster]]
 
 Invokes a callable with every `MMAPI::Monster::Ids` value, in ascending order.
 

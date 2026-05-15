@@ -1,6 +1,6 @@
 # API: MMAPI::Log::GetLevel
 
-Namespace: [[MMAPI::Log|API-MMAPI-Log]]
+> [[API Reference|API-Reference]] / [[MMAPI::Log|API-MMAPI-Log]]
 
 Returns the current minimum log level.
 

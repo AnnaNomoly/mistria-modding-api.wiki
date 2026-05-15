@@ -1,6 +1,6 @@
 # API: MMAPI::Dungeon::GetFloorNumber
 
-Namespace: [[MMAPI::Dungeon|API-MMAPI-Dungeon]]
+> [[API Reference|API-Reference]] / [[MMAPI::Dungeon|API-MMAPI-Dungeon]]
 
 Returns the player's current dungeon floor number, 1-indexed (1 = first floor). Returns 0 when the player is not in a dungeon-related room (overworld, indoor buildings, etc.).
 

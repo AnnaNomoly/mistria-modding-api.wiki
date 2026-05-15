@@ -1,6 +1,6 @@
 # API: MMAPI::Crafting::Context
 
-Namespace: [[MMAPI::Crafting|API-MMAPI-Crafting]]
+> [[API Reference|API-Reference]] / [[MMAPI::Crafting|API-MMAPI-Crafting]]
 
 Identifies the crafting station or crafting menu context used by crafting helpers.
 

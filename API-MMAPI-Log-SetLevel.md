@@ -1,6 +1,6 @@
 # API: MMAPI::Log::SetLevel
 
-Namespace: [[MMAPI::Log|API-MMAPI-Log]]
+> [[API Reference|API-Reference]] / [[MMAPI::Log|API-MMAPI-Log]]
 
 Sets the minimum log level.
 

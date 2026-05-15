@@ -1,6 +1,6 @@
 # API: MMAPI::Location::TeleportAri
 
-Namespace: [[MMAPI::Location|API-MMAPI-Location]]
+> [[API Reference|API-Reference]] / [[MMAPI::Location|API-MMAPI-Location]]
 
 Teleports Ari to the given location at the specified coordinates.
 

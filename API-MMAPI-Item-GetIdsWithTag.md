@@ -1,6 +1,6 @@
 # API: MMAPI::Item::GetIdsWithTag
 
-Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+> [[API Reference|API-Reference]] / [[MMAPI::Item|API-MMAPI-Item]]
 
 Gets all item IDs whose item data contains the given tag.
 

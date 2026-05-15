@@ -1,6 +1,6 @@
 # API: MMAPI::Engine::StructVariableSet
 
-Namespace: [[MMAPI::Engine|API-MMAPI-Engine]]
+> [[API Reference|API-Reference]] / [[MMAPI::Engine|API-MMAPI-Engine]]
 
 Sets a named member on a GML struct to the given value.
 

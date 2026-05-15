@@ -1,6 +1,6 @@
 # API: MMAPI::Object::IsInternalName
 
-Namespace: [[MMAPI::Object|API-MMAPI-Object]]
+> [[API Reference|API-Reference]] / [[MMAPI::Object|API-MMAPI-Object]]
 
 Returns whether an object ID resolves to an exact internal name.
 

@@ -1,6 +1,6 @@
 # API: MMAPI::Cosmetic::IsUnlocked
 
-Namespace: [[MMAPI::Cosmetic|API-MMAPI-Cosmetic]]
+> [[API Reference|API-Reference]] / [[MMAPI::Cosmetic|API-MMAPI-Cosmetic]]
 
 Returns true if Ari has unlocked the given cosmetic.
 

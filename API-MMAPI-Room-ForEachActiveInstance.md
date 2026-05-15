@@ -1,6 +1,6 @@
 # API: MMAPI::Room::ForEachActiveInstance
 
-Namespace: [[MMAPI::Room|API-MMAPI-Room]]
+> [[API Reference|API-Reference]] / [[MMAPI::Room|API-MMAPI-Room]]
 
 Iterates over every active instance in the current room.
 

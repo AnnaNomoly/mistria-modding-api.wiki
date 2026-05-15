@@ -1,6 +1,6 @@
 # API: MMAPI::NPC::ForEachId
 
-Namespace: [[MMAPI::NPC|API-MMAPI-NPC]]
+> [[API Reference|API-Reference]] / [[MMAPI::NPC|API-MMAPI-NPC]]
 
 Invokes a callable with every `MMAPI::NPC::Ids` value, in ascending order.
 

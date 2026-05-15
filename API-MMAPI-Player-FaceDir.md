@@ -1,6 +1,6 @@
 # API: MMAPI::Player::FaceDir
 
-Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+> [[API Reference|API-Reference]] / [[MMAPI::Player|API-MMAPI-Player]]
 
 Sets Ari's visual facing direction.
 

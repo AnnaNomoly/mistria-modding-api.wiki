@@ -1,6 +1,6 @@
 # API: MMAPI::Inventory::AfterSlotDrainContext
 
-Namespace: [[MMAPI::Inventory|API-MMAPI-Inventory]]
+> [[API Reference|API-Reference]] / [[MMAPI::Inventory|API-MMAPI-Inventory]]
 
 Context passed to [[MMAPI::Inventory::Hooks::AfterSlotDrain|API-MMAPI-Inventory-Hooks-AfterSlotDrain]].
 

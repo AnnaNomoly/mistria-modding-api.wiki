@@ -1,6 +1,6 @@
 # API: MMAPI::Equipment::Hooks::AfterGetEquipmentBonus
 
-Namespace: [[MMAPI::Equipment|API-MMAPI-Equipment]]
+> [[API Reference|API-Reference]] / [[MMAPI::Equipment|API-MMAPI-Equipment]]
 
 Registers a callback that runs after the game's `get_equipment_bonus_from@Ari@Ari` script. The script sums an infusion's bonus across every equipped piece carrying that infusion; the callback lets a mod observe the sum and override it, useful for class-set bonuses, infusion suppression, or forcing a bonus to always contribute.
 

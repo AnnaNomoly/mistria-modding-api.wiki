@@ -1,6 +1,6 @@
 # API: MMAPI::Gossip::HasGossipedToday
 
-Namespace: [[MMAPI::Gossip|API-MMAPI-Gossip]]
+> [[API Reference|API-Reference]] / [[MMAPI::Gossip|API-MMAPI-Gossip]]
 
 Returns whether Ari has already gossiped today.
 

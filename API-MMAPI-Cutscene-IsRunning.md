@@ -1,6 +1,6 @@
 # API: MMAPI::Cutscene::IsRunning
 
-Namespace: [[MMAPI::Cutscene|API-MMAPI-Cutscene]]
+> [[API Reference|API-Reference]] / [[MMAPI::Cutscene|API-MMAPI-Cutscene]]
 
 Returns whether a Mist cutscene is currently running.
 

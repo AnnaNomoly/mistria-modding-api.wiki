@@ -1,6 +1,6 @@
 # API: MMAPI::Item::Hooks::BeforeGiveItem
 
-Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+> [[API Reference|API-Reference]] / [[MMAPI::Item|API-MMAPI-Item]]
 
 Registers a callback that runs before the game's `give_item@Ari@Ari` script. The script awards an item struct (`Arguments[0]`) in a given quantity (`Arguments[1]`) to Ari. The callback can identify the item, override its infusion, and change the quantity, the item itself can't be swapped through this hook.
 

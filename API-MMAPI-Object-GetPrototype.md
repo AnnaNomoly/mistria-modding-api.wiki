@@ -1,6 +1,6 @@
 # API: MMAPI::Object::GetPrototype
 
-Namespace: [[MMAPI::Object|API-MMAPI-Object]]
+> [[API Reference|API-Reference]] / [[MMAPI::Object|API-MMAPI-Object]]
 
 Gets a node's prototype struct.
 

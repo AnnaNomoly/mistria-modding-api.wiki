@@ -1,6 +1,6 @@
 # API: MMAPI::Infusion::GetInternalName
 
-Namespace: [[MMAPI::Infusion|API-MMAPI-Infusion]]
+> [[API Reference|API-Reference]] / [[MMAPI::Infusion|API-MMAPI-Infusion]]
 
 Gets the game-internal string key for an infusion.
 

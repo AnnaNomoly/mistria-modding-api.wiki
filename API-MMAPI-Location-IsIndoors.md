@@ -1,6 +1,6 @@
 # API: MMAPI::Location::IsIndoors
 
-Namespace: [[MMAPI::Location|API-MMAPI-Location]]
+> [[API Reference|API-Reference]] / [[MMAPI::Location|API-MMAPI-Location]]
 
 Returns whether a location is marked as indoors.
 

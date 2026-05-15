@@ -1,6 +1,6 @@
 # API: MMAPI::NPC::GetLikedGifts
 
-Namespace: [[MMAPI::NPC|API-MMAPI-NPC]]
+> [[API Reference|API-Reference]] / [[MMAPI::NPC|API-MMAPI-NPC]]
 
 Gets the item IDs this NPC likes as gifts.
 

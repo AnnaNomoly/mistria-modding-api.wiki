@@ -1,6 +1,6 @@
 # API: MMAPI::Location::Enable
 
-Namespace: [[MMAPI::Location|API-MMAPI-Location]]
+> [[API Reference|API-Reference]] / [[MMAPI::Location|API-MMAPI-Location]]
 
 Activates Location utility functions and installs the game hooks they depend on:
 

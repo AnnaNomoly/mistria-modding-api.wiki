@@ -1,6 +1,6 @@
 # API: MMAPI::Dungeon::IsCurrentRoomDungeonFloor
 
-Namespace: [[MMAPI::Dungeon|API-MMAPI-Dungeon]]
+> [[API Reference|API-Reference]] / [[MMAPI::Dungeon|API-MMAPI-Dungeon]]
 
 Returns `true` when the current GameMaker room is an active dungeon floor, a mines room where dungeon-run gameplay happens. Excludes the mines entry (`rm_mines_entry`) and seal or boss rooms.
 

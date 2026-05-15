@@ -1,6 +1,6 @@
 # API: MMAPI::Player::Hooks::BeforeFaceDir
 
-Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+> [[API Reference|API-Reference]] / [[MMAPI::Player|API-MMAPI-Player]]
 
 Registers a callback that runs before the game's `face_dir@obj_ari` script, fired whenever the game updates Ari's facing direction. The callback observes the direction the game is about to apply (raw GameMaker degrees).
 

@@ -1,6 +1,6 @@
 # API: MMAPI::Spell::Hooks::BeforeSpellCast
 
-Namespace: [[MMAPI::Spell|API-MMAPI-Spell]]
+> [[API Reference|API-Reference]] / [[MMAPI::Spell|API-MMAPI-Spell]]
 
 Registers a callback that runs before the game processes a spell cast.
 

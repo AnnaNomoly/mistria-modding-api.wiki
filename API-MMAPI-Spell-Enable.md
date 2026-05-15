@@ -1,6 +1,6 @@
 # API: MMAPI::Spell::Enable
 
-Namespace: [[MMAPI::Spell|API-MMAPI-Spell]]
+> [[API Reference|API-Reference]] / [[MMAPI::Spell|API-MMAPI-Spell]]
 
 Activates Spell utility functions and installs the can_cast_spell / cast_spell hook callbacks. Cascades to [[MMAPI::Instance::Enable|API-MMAPI-Instance-Enable]].
 

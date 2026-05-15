@@ -1,6 +1,6 @@
 # API: MMAPI::Item::GetHealthModifier
 
-Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+> [[API Reference|API-Reference]] / [[MMAPI::Item|API-MMAPI-Item]]
 
 Gets the health modifier for an item.
 

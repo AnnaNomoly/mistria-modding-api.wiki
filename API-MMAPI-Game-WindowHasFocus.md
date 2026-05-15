@@ -1,6 +1,6 @@
 # API: MMAPI::Game::WindowHasFocus
 
-Namespace: [[MMAPI::Game|API-MMAPI-Game]]
+> [[API Reference|API-Reference]] / [[MMAPI::Game|API-MMAPI-Game]]
 
 Returns whether the game window currently has focus.
 

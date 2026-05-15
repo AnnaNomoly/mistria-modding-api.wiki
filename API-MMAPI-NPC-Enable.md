@@ -1,6 +1,6 @@
 # API: MMAPI::NPC::Enable
 
-Namespace: [[MMAPI::NPC|API-MMAPI-NPC]]
+> [[API Reference|API-Reference]] / [[MMAPI::NPC|API-MMAPI-NPC]]
 
 Activates NPC utility functions. Eagerly installs every NPC script hook used by Hooks::* registrars (add_heart_points, receive_gift, find_npc_blip_noise).
 

@@ -1,6 +1,6 @@
 # API: MMAPI::Weather::Hooks::BeforeGetWeather
 
-Namespace: [[MMAPI::Weather|API-MMAPI-Weather]]
+> [[API Reference|API-Reference]] / [[MMAPI::Weather|API-MMAPI-Weather]]
 
 Registers a callback that runs before the game's `WeatherManager.get_weather` script.
 

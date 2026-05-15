@@ -1,6 +1,6 @@
 # API: MMAPI::Player::Enable
 
-Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+> [[API Reference|API-Reference]] / [[MMAPI::Player|API-MMAPI-Player]]
 
 Activates Player utility functions that directly call game scripts.
 

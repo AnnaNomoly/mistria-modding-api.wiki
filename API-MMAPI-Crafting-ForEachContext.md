@@ -1,6 +1,6 @@
 # API: MMAPI::Crafting::ForEachContext
 
-Namespace: [[MMAPI::Crafting|API-MMAPI-Crafting]]
+> [[API Reference|API-Reference]] / [[MMAPI::Crafting|API-MMAPI-Crafting]]
 
 Iterates every value in `MMAPI::Crafting::Context`.
 

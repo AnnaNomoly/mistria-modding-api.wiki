@@ -1,6 +1,6 @@
 # API: MMAPI::StatusEffect::Enable
 
-Namespace: [[MMAPI::StatusEffect|API-MMAPI-StatusEffect]]
+> [[API Reference|API-Reference]] / [[MMAPI::StatusEffect|API-MMAPI-StatusEffect]]
 
 Activates StatusEffect utility functions that directly call game scripts.
 

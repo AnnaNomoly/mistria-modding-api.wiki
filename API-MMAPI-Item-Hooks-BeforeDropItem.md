@@ -1,6 +1,6 @@
 # API: MMAPI::Item::Hooks::BeforeDropItem
 
-Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+> [[API Reference|API-Reference]] / [[MMAPI::Item|API-MMAPI-Item]]
 
 Registers a callback that runs before the game's `drop_item` script. The script's `Arguments[0]` can be any of three shapes:
 

@@ -1,6 +1,6 @@
 # API: MMAPI::Cosmetic::ForEachCosmetic
 
-Namespace: [[MMAPI::Cosmetic|API-MMAPI-Cosmetic]]
+> [[API Reference|API-Reference]] / [[MMAPI::Cosmetic|API-MMAPI-Cosmetic]]
 
 Invokes a callback for every known cosmetic in the game's master cosmetic table.
 

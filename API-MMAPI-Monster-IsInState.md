@@ -1,6 +1,6 @@
 # API: MMAPI::Monster::IsInState
 
-Namespace: [[MMAPI::Monster|API-MMAPI-Monster]]
+> [[API Reference|API-Reference]] / [[MMAPI::Monster|API-MMAPI-Monster]]
 
 Returns whether a monster is currently in a specific state.
 

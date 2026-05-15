@@ -1,6 +1,6 @@
 # API: MMAPI::ToolbarMenu::ForceUpdate
 
-Namespace: [[MMAPI::ToolbarMenu|API-MMAPI-ToolbarMenu]]
+> [[API Reference|API-Reference]] / [[MMAPI::ToolbarMenu|API-MMAPI-ToolbarMenu]]
 
 Forces the toolbar menu to re-run its update script. Useful after a mod programmatically changes equipped slots, stack counts, or anything else the toolbar reflects. Without it, the visible toolbar may not refresh until the next natural update tick.
 

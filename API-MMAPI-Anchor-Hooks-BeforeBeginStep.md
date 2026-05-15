@@ -1,6 +1,6 @@
 # API: MMAPI::Anchor::Hooks::BeforeBeginStep
 
-Namespace: [[MMAPI::Anchor|API-MMAPI-Anchor]]
+> [[API Reference|API-Reference]] / [[MMAPI::Anchor|API-MMAPI-Anchor]]
 
 Registers a callback that runs before each Anchor `on_begin_step`, the game's per-frame world physics tick. Fires roughly 60 times per second.
 

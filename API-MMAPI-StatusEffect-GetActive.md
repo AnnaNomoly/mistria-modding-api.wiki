@@ -1,6 +1,6 @@
 # API: MMAPI::StatusEffect::GetActive
 
-Namespace: [[MMAPI::StatusEffect|API-MMAPI-StatusEffect]]
+> [[API Reference|API-Reference]] / [[MMAPI::StatusEffect|API-MMAPI-StatusEffect]]
 
 Gets Ari's active status effect data for a status effect.
 

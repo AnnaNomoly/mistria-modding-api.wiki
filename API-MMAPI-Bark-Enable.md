@@ -1,6 +1,6 @@
 # API: MMAPI::Bark::Enable
 
-Namespace: [[MMAPI::Bark|API-MMAPI-Bark]]
+> [[API Reference|API-Reference]] / [[MMAPI::Bark|API-MMAPI-Bark]]
 
 Activates Bark utility functions. Installs the `BarkEmitter` hook so MMAPI can resolve the live BarkEmitter when emitting barks. Cascades to [[MMAPI::Instance::Enable|API-MMAPI-Instance-Enable]] so the `obj_ari` instance is available.
 

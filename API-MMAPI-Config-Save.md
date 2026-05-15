@@ -1,6 +1,6 @@
 # API: MMAPI::Config::Save
 
-Namespace: [[MMAPI::Config|API-MMAPI-Config]]
+> [[API Reference|API-Reference]] / [[MMAPI::Config|API-MMAPI-Config]]
 
 Writes a JSON config file to disk.
 

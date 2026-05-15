@@ -1,6 +1,6 @@
 # API: MMAPI::Object::SetNodeHitpoints
 
-Namespace: [[MMAPI::Object|API-MMAPI-Object]]
+> [[API Reference|API-Reference]] / [[MMAPI::Object|API-MMAPI-Object]]
 
 Sets node hitpoints on an object or node.
 

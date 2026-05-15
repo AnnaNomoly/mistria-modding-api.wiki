@@ -1,6 +1,6 @@
 # API: MMAPI::Location::IsCurrentLocationIndoors
 
-Namespace: [[MMAPI::Location|API-MMAPI-Location]]
+> [[API Reference|API-Reference]] / [[MMAPI::Location|API-MMAPI-Location]]
 
 Returns whether Ari's current location is marked as indoors.
 

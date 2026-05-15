@@ -1,6 +1,6 @@
 # API: MMAPI::Object::HasNodeHitpoints
 
-Namespace: [[MMAPI::Object|API-MMAPI-Object]]
+> [[API Reference|API-Reference]] / [[MMAPI::Object|API-MMAPI-Object]]
 
 Returns whether an object or node exposes hitpoints.
 

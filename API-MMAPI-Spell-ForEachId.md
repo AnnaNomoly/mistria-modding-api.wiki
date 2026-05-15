@@ -1,6 +1,6 @@
 # API: MMAPI::Spell::ForEachId
 
-Namespace: [[MMAPI::Spell|API-MMAPI-Spell]]
+> [[API Reference|API-Reference]] / [[MMAPI::Spell|API-MMAPI-Spell]]
 
 Invokes a callable with every `MMAPI::Spell::Ids` value, in ascending order.
 

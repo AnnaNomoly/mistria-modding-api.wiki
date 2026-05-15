@@ -1,6 +1,6 @@
 # API: MMAPI::Game::ForEachXpValue
 
-Namespace: [[MMAPI::Game|API-MMAPI-Game]]
+> [[API Reference|API-Reference]] / [[MMAPI::Game|API-MMAPI-Game]]
 
 Invokes a callable with every `MMAPI::Game::XpValues` value, in ascending order.
 

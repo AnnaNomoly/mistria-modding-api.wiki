@@ -1,6 +1,6 @@
 # API: MMAPI::Animal::RingBellIn
 
-Namespace: [[MMAPI::Animal|API-MMAPI-Animal]]
+> [[API Reference|API-Reference]] / [[MMAPI::Animal|API-MMAPI-Animal]]
 
 Rings a farm bell to bring animals inside.
 

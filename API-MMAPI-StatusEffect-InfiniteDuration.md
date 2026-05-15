@@ -1,6 +1,6 @@
 # API: MMAPI::StatusEffect::InfiniteDuration
 
-Namespace: [[MMAPI::StatusEffect|API-MMAPI-StatusEffect]]
+> [[API Reference|API-Reference]] / [[MMAPI::StatusEffect|API-MMAPI-StatusEffect]]
 
 Represents the game's special infinite duration value.
 

@@ -1,6 +1,6 @@
 # API: MMAPI::Player::Hooks::BeforeToolAction
 
-Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+> [[API Reference|API-Reference]] / [[MMAPI::Player|API-MMAPI-Player]]
 
 Registers a callback that runs before each AriFsm tool-action closure. Fires for every `Tool` (Hoe, Axe, PickAxe, Shovel, Net, WateringCan, Sow), branch on `ctx.GetTool()` to route per-tool logic. Use this for pre-action state setup; pair with `AfterToolAction` for post-action observation (e.g. detecting whether stamina was consumed during the action).
 

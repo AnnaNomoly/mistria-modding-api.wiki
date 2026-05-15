@@ -1,6 +1,6 @@
 # API: MMAPI::Renown::GetLevelIndividualCost
 
-Namespace: [[MMAPI::Renown|API-MMAPI-Renown]]
+> [[API Reference|API-Reference]] / [[MMAPI::Renown|API-MMAPI-Renown]]
 
 Gets the renown points required for a single renown level.
 

@@ -1,6 +1,6 @@
 # API: MMAPI::NPC::Hooks::BeforeHeartPointsChange
 
-Namespace: [[MMAPI::NPC|API-MMAPI-NPC]]
+> [[API Reference|API-Reference]] / [[MMAPI::NPC|API-MMAPI-NPC]]
 
 Registers a callback that runs before the game applies a heart-point delta to an NPC.
 

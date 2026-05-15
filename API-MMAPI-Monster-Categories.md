@@ -1,6 +1,6 @@
 # API: MMAPI::Monster::Categories
 
-Namespace: [[MMAPI::Monster|API-MMAPI-Monster]]
+> [[API Reference|API-Reference]] / [[MMAPI::Monster|API-MMAPI-Monster]]
 
 Represents monster category groups used by the game's per-category state arrays.
 

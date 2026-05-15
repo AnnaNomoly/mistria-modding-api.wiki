@@ -1,6 +1,6 @@
 # API: MMAPI::Animal::ForEachAnimal
 
-Namespace: [[MMAPI::Animal|API-MMAPI-Animal]]
+> [[API Reference|API-Reference]] / [[MMAPI::Animal|API-MMAPI-Animal]]
 
 Invokes a callback for every live player animal.
 

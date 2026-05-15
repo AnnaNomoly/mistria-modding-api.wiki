@@ -1,6 +1,6 @@
 # API: MMAPI::Text::GetLocalizedString
 
-Namespace: [[MMAPI::Text|API-MMAPI-Text]]
+> [[API Reference|API-Reference]] / [[MMAPI::Text|API-MMAPI-Text]]
 
 Gets a localized string by localization key.
 

@@ -1,6 +1,6 @@
 # API: MMAPI::Config::GetValue
 
-Namespace: [[MMAPI::Config|API-MMAPI-Config]]
+> [[API Reference|API-Reference]] / [[MMAPI::Config|API-MMAPI-Config]]
 
 Reads a typed value from a JSON object.
 

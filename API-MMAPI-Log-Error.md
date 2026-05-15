@@ -1,6 +1,6 @@
 # API: MMAPI::Log::Error
 
-Namespace: [[MMAPI::Log|API-MMAPI-Log]]
+> [[API Reference|API-Reference]] / [[MMAPI::Log|API-MMAPI-Log]]
 
 Writes an Error-level message.
 

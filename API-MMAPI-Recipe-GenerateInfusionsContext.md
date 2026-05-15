@@ -1,6 +1,6 @@
 # API: MMAPI::Recipe::GenerateInfusionsContext
 
-Namespace: [[MMAPI::Recipe|API-MMAPI-Recipe]]
+> [[API Reference|API-Reference]] / [[MMAPI::Recipe|API-MMAPI-Recipe]]
 
 Context passed to [[MMAPI::Recipe::Hooks::AfterGenerateInfusions|API-MMAPI-Recipe-Hooks-AfterGenerateInfusions]].
 

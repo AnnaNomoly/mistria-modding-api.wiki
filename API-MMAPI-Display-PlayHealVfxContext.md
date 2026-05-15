@@ -1,6 +1,6 @@
 # API: MMAPI::Display::PlayHealVfxContext
 
-Namespace: [[MMAPI::Display|API-MMAPI-Display]]
+> [[API Reference|API-Reference]] / [[MMAPI::Display|API-MMAPI-Display]]
 
 Context passed to [[MMAPI::Display::Hooks::BeforePlayHealVfx|API-MMAPI-Display-Hooks-BeforePlayHealVfx]].
 

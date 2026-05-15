@@ -1,6 +1,6 @@
 # API: MMAPI::Item::GetStaminaModifier
 
-Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+> [[API Reference|API-Reference]] / [[MMAPI::Item|API-MMAPI-Item]]
 
 Gets the stamina modifier for an item.
 

@@ -1,6 +1,6 @@
 # API: MMAPI::Player::Tool
 
-Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+> [[API Reference|API-Reference]] / [[MMAPI::Player|API-MMAPI-Player]]
 
 Represents Ari's tool action kinds.
 

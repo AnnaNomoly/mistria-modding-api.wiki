@@ -1,6 +1,6 @@
 # API: MMAPI::Item::IsDonatable
 
-Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+> [[API Reference|API-Reference]] / [[MMAPI::Item|API-MMAPI-Item]]
 
 Returns whether an item can be donated to the museum.
 

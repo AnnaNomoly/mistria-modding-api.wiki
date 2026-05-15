@@ -1,6 +1,6 @@
 # API: MMAPI::Perk::Ids
 
-Namespace: [[MMAPI::Perk|API-MMAPI-Perk]]
+> [[API Reference|API-Reference]] / [[MMAPI::Perk|API-MMAPI-Perk]]
 
 Represents the known Fields of Mistria perks that can be passed to MMAPI perk APIs.
 

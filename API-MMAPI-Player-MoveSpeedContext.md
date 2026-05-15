@@ -1,6 +1,6 @@
 # API: MMAPI::Player::MoveSpeedContext
 
-Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+> [[API Reference|API-Reference]] / [[MMAPI::Player|API-MMAPI-Player]]
 
 Context passed to [[MMAPI::Player::Hooks::AfterMoveSpeed|API-MMAPI-Player-Hooks-AfterMoveSpeed]].
 

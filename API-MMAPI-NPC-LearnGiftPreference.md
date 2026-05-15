@@ -1,6 +1,6 @@
 # API: MMAPI::NPC::LearnGiftPreference
 
-Namespace: [[MMAPI::NPC|API-MMAPI-NPC]]
+> [[API Reference|API-Reference]] / [[MMAPI::NPC|API-MMAPI-NPC]]
 
 Marks the given gift preference as learned on the live NPC instance.
 

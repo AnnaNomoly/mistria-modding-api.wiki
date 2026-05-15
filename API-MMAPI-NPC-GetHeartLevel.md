@@ -1,6 +1,6 @@
 # API: MMAPI::NPC::GetHeartLevel
 
-Namespace: [[MMAPI::NPC|API-MMAPI-NPC]]
+> [[API Reference|API-Reference]] / [[MMAPI::NPC|API-MMAPI-NPC]]
 
 Gets an NPC's current heart level.
 

@@ -1,6 +1,6 @@
 # API: MMAPI::Player::GetHeldItemId
 
-Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+> [[API Reference|API-Reference]] / [[MMAPI::Player|API-MMAPI-Player]]
 
 Returns the `item_id` of Ari's currently held item.
 

@@ -1,6 +1,6 @@
 # API: MMAPI::Equipment::GetEquippedArmor
 
-Namespace: [[MMAPI::Equipment|API-MMAPI-Equipment]]
+> [[API Reference|API-Reference]] / [[MMAPI::Equipment|API-MMAPI-Equipment]]
 
 Gets the live item structs currently equipped in Ari's armor slots.
 

@@ -1,6 +1,6 @@
 # API: MMAPI::Item::Hooks::AfterCreateItemPrototypes
 
-Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+> [[API Reference|API-Reference]] / [[MMAPI::Item|API-MMAPI-Item]]
 
 Registers a callback that runs after the game's `create_item_prototypes` script.
 

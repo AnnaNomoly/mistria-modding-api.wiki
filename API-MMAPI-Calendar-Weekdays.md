@@ -1,6 +1,6 @@
 # API: MMAPI::Calendar::Weekdays
 
-Namespace: [[MMAPI::Calendar|API-MMAPI-Calendar]]
+> [[API Reference|API-Reference]] / [[MMAPI::Calendar|API-MMAPI-Calendar]]
 
 Represents the weekday values used by MMAPI calendar APIs.
 

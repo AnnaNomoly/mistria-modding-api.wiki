@@ -1,6 +1,6 @@
 # API: MMAPI::Recipe::ForEachComponent
 
-Namespace: [[MMAPI::Recipe|API-MMAPI-Recipe]]
+> [[API Reference|API-Reference]] / [[MMAPI::Recipe|API-MMAPI-Recipe]]
 
 Invokes a callback for each component in an item's recipe.
 

@@ -1,6 +1,6 @@
 # API: MMAPI::Room::ContainsObject
 
-Namespace: [[MMAPI::Room|API-MMAPI-Room]]
+> [[API Reference|API-Reference]] / [[MMAPI::Room|API-MMAPI-Room]]
 
 Checks whether the current room contains an active object.
 

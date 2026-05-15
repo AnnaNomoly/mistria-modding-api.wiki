@@ -1,6 +1,6 @@
 # API: MMAPI::Engine::StructVariableExists
 
-Namespace: [[MMAPI::Engine|API-MMAPI-Engine]]
+> [[API Reference|API-Reference]] / [[MMAPI::Engine|API-MMAPI-Engine]]
 
 Returns whether the named member exists on the given GML struct.
 

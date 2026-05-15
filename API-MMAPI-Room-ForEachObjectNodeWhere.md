@@ -1,6 +1,6 @@
 # API: MMAPI::Room::ForEachObjectNodeWhere
 
-Namespace: [[MMAPI::Room|API-MMAPI-Room]]
+> [[API Reference|API-Reference]] / [[MMAPI::Room|API-MMAPI-Room]]
 
 Iterates over active room object nodes that match a predicate.
 

@@ -1,6 +1,6 @@
 # API: MMAPI::Location::TryFromInternalName
 
-Namespace: [[MMAPI::Location|API-MMAPI-Location]]
+> [[API Reference|API-Reference]] / [[MMAPI::Location|API-MMAPI-Location]]
 
 Resolves a location ID from its game-internal name.
 

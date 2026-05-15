@@ -1,6 +1,6 @@
 # API: MMAPI::Game::StopSceneAudio
 
-Namespace: [[MMAPI::Game|API-MMAPI-Game]]
+> [[API Reference|API-Reference]] / [[MMAPI::Game|API-MMAPI-Game]]
 
 Stops the currently playing SceneAudioPlayer track.
 

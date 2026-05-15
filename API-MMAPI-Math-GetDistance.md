@@ -1,6 +1,6 @@
 # API: MMAPI::Math::GetDistance
 
-Namespace: [[MMAPI::Math|API-MMAPI-Math]]
+> [[API Reference|API-Reference]] / [[MMAPI::Math|API-MMAPI-Math]]
 
 Returns the distance between two points.
 

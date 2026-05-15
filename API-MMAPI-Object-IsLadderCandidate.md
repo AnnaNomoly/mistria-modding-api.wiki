@@ -1,6 +1,6 @@
 # API: MMAPI::Object::IsLadderCandidate
 
-Namespace: [[MMAPI::Object|API-MMAPI-Object]]
+> [[API Reference|API-Reference]] / [[MMAPI::Object|API-MMAPI-Object]]
 
 Returns whether an object's prototype is marked as a ladder candidate.
 

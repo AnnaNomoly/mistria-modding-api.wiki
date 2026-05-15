@@ -1,6 +1,6 @@
 # API: MMAPI::Damage::Hooks::BeforeDamage
 
-Namespace: [[MMAPI::Damage|API-MMAPI-Damage]]
+> [[API Reference|API-Reference]] / [[MMAPI::Damage|API-MMAPI-Damage]]
 
 Registers a callback that runs before the game applies a damage packet.
 

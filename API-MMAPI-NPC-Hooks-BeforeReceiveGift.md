@@ -1,6 +1,6 @@
 # API: MMAPI::NPC::Hooks::BeforeReceiveGift
 
-Namespace: [[MMAPI::NPC|API-MMAPI-NPC]]
+> [[API Reference|API-Reference]] / [[MMAPI::NPC|API-MMAPI-NPC]]
 
 Registers a callback that runs before an NPC receives a gift.
 

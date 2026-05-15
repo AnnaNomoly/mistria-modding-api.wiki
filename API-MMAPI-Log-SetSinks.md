@@ -1,6 +1,6 @@
 # API: MMAPI::Log::SetSinks
 
-Namespace: [[MMAPI::Log|API-MMAPI-Log]]
+> [[API Reference|API-Reference]] / [[MMAPI::Log|API-MMAPI-Log]]
 
 Sets the active log destinations.
 

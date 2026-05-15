@@ -1,6 +1,6 @@
 # API: MMAPI::Monster::Hooks::BeforeMonsterSpawn
 
-Namespace: [[MMAPI::Monster|API-MMAPI-Monster]]
+> [[API Reference|API-Reference]] / [[MMAPI::Monster|API-MMAPI-Monster]]
 
 Registers a callback that runs before the game spawns a monster.
 

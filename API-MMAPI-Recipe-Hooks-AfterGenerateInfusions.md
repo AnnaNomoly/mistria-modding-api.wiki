@@ -1,6 +1,6 @@
 # API: MMAPI::Recipe::Hooks::AfterGenerateInfusions
 
-Namespace: [[MMAPI::Recipe|API-MMAPI-Recipe]]
+> [[API Reference|API-Reference]] / [[MMAPI::Recipe|API-MMAPI-Recipe]]
 
 Registers a callback that runs after the game's `generate_infusions@Recipe@Recipe` script. The wrapper resolves the recipe's `item_id` from the script's Self (null-guarded for the `item_id` member); the callback can inspect the generated infusions array and suppress it for restricted items.
 

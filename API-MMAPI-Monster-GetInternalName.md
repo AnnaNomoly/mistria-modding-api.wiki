@@ -1,6 +1,6 @@
 # API: MMAPI::Monster::GetInternalName
 
-Namespace: [[MMAPI::Monster|API-MMAPI-Monster]]
+> [[API Reference|API-Reference]] / [[MMAPI::Monster|API-MMAPI-Monster]]
 
 Gets a monster's game-internal name.
 

@@ -1,6 +1,6 @@
 # API: MMAPI::Animal::HeartPointsChangedContext
 
-Namespace: [[MMAPI::Animal|API-MMAPI-Animal]]
+> [[API Reference|API-Reference]] / [[MMAPI::Animal|API-MMAPI-Animal]]
 
 Context passed to [[MMAPI::Animal::Hooks::BeforeHeartPointsChange|API-MMAPI-Animal-Hooks-BeforeHeartPointsChange]].
 

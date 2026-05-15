@@ -1,6 +1,6 @@
 # API: MMAPI::Log::DumpDependencyGraphTree
 
-Namespace: [[MMAPI::Log|API-MMAPI-Log]]
+> [[API Reference|API-Reference]] / [[MMAPI::Log|API-MMAPI-Log]]
 
 Writes MMAPI's recorded dependency graph to the file log in a tree format.
 

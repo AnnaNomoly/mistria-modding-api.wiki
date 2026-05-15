@@ -1,6 +1,6 @@
 # API: MMAPI::Item::Hooks::AfterGetUiIcon
 
-Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+> [[API Reference|API-Reference]] / [[MMAPI::Item|API-MMAPI-Item]]
 
 Registers a callback that runs after the game's `get_ui_icon` script for a live item. Lets a mod observe the computed sprite asset and substitute a custom one, required for mods that ship dynamic item sprites (e.g. tier-based weapon icons).
 

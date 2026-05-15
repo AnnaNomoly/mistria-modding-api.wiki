@@ -1,6 +1,6 @@
 # API: MMAPI::Player::AfterUseActionContext
 
-Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+> [[API Reference|API-Reference]] / [[MMAPI::Player|API-MMAPI-Player]]
 
 Context passed to [[MMAPI::Player::Hooks::AfterUseActionComplete|API-MMAPI-Player-Hooks-AfterUseActionComplete]].
 

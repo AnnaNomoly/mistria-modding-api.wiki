@@ -1,6 +1,6 @@
 # API: MMAPI::Infusion::Ids
 
-Namespace: [[MMAPI::Infusion|API-MMAPI-Infusion]]
+> [[API Reference|API-Reference]] / [[MMAPI::Infusion|API-MMAPI-Infusion]]
 
 Represents the known Fields of Mistria infusion IDs.
 

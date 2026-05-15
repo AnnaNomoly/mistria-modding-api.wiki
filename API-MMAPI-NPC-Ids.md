@@ -1,6 +1,6 @@
 # API: MMAPI::NPC::Ids
 
-Namespace: [[MMAPI::NPC|API-MMAPI-NPC]]
+> [[API Reference|API-Reference]] / [[MMAPI::NPC|API-MMAPI-NPC]]
 
 Represents the known Fields of Mistria NPCs.
 

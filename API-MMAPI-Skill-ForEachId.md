@@ -1,6 +1,6 @@
 # API: MMAPI::Skill::ForEachId
 
-Namespace: [[MMAPI::Skill|API-MMAPI-Skill]]
+> [[API Reference|API-Reference]] / [[MMAPI::Skill|API-MMAPI-Skill]]
 
 Invokes a callable with every `MMAPI::Skill::Ids` value, in ascending order.
 

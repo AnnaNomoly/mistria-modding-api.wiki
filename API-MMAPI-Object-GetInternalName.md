@@ -1,6 +1,6 @@
 # API: MMAPI::Object::GetInternalName
 
-Namespace: [[MMAPI::Object|API-MMAPI-Object]]
+> [[API Reference|API-Reference]] / [[MMAPI::Object|API-MMAPI-Object]]
 
 Gets an object's internal name from an object ID.
 

@@ -1,6 +1,6 @@
 # API: MMAPI::Animal::XpValues
 
-Namespace: [[MMAPI::Animal|API-MMAPI-Animal]]
+> [[API Reference|API-Reference]] / [[MMAPI::Animal|API-MMAPI-Animal]]
 
 Represents the known Fields of Mistria animal XP value keys.
 

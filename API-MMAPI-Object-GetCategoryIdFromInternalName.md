@@ -1,6 +1,6 @@
 # API: MMAPI::Object::GetCategoryIdFromInternalName
 
-Namespace: [[MMAPI::Object|API-MMAPI-Object]]
+> [[API Reference|API-Reference]] / [[MMAPI::Object|API-MMAPI-Object]]
 
 Gets an object category ID from an internal category name.
 

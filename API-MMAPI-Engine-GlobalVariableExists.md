@@ -1,6 +1,6 @@
 # API: MMAPI::Engine::GlobalVariableExists
 
-Namespace: [[MMAPI::Engine|API-MMAPI-Engine]]
+> [[API Reference|API-Reference]] / [[MMAPI::Engine|API-MMAPI-Engine]]
 
 Returns whether the named GML global variable has been declared.
 

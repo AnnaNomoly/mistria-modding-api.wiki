@@ -1,6 +1,6 @@
 # API: MMAPI::Game::IsRoomReady
 
-Namespace: [[MMAPI::Game|API-MMAPI-Game]]
+> [[API Reference|API-Reference]] / [[MMAPI::Game|API-MMAPI-Game]]
 
 Returns whether the current room value is safe to use with room-dependent game helpers.
 

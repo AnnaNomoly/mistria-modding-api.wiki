@@ -1,6 +1,6 @@
 # API: MMAPI::Item::FindIdsByName
 
-Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+> [[API Reference|API-Reference]] / [[MMAPI::Item|API-MMAPI-Item]]
 
 Finds item IDs by internal name or localized display name.
 

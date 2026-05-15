@@ -1,6 +1,6 @@
 # API: MMAPI::Tutorial::Spawn
 
-Namespace: [[MMAPI::Tutorial|API-MMAPI-Tutorial]]
+> [[API Reference|API-Reference]] / [[MMAPI::Tutorial|API-MMAPI-Tutorial]]
 
 Spawns a tutorial popup.
 

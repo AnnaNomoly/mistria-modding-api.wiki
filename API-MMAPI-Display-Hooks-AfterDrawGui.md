@@ -1,6 +1,6 @@
 # API: MMAPI::Display::Hooks::AfterDrawGui
 
-Namespace: [[MMAPI::Display|API-MMAPI-Display]]
+> [[API Reference|API-Reference]] / [[MMAPI::Display|API-MMAPI-Display]]
 
 Registers a callback that runs after the game's `on_draw_gui@Display@Display` script, the per-frame GUI draw pass. Use for input polling, overlay drawing, or any other per-frame mod logic gated on the game being actively drawing.
 

@@ -1,6 +1,6 @@
 # API: MMAPI::Text::Enable
 
-Namespace: [[MMAPI::Text|API-MMAPI-Text]]
+> [[API Reference|API-Reference]] / [[MMAPI::Text|API-MMAPI-Text]]
 
 Activates Text utility functions that directly call game scripts.
 

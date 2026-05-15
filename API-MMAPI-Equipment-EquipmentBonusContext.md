@@ -1,6 +1,6 @@
 # API: MMAPI::Equipment::EquipmentBonusContext
 
-Namespace: [[MMAPI::Equipment|API-MMAPI-Equipment]]
+> [[API Reference|API-Reference]] / [[MMAPI::Equipment|API-MMAPI-Equipment]]
 
 Context passed to [[MMAPI::Equipment::Hooks::AfterGetEquipmentBonus|API-MMAPI-Equipment-Hooks-AfterGetEquipmentBonus]].
 

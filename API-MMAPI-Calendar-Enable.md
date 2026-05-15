@@ -1,6 +1,6 @@
 # API: MMAPI::Calendar::Enable
 
-Namespace: [[MMAPI::Calendar|API-MMAPI-Calendar]]
+> [[API Reference|API-Reference]] / [[MMAPI::Calendar|API-MMAPI-Calendar]]
 
 Activates Calendar utility functions that directly call game scripts.
 

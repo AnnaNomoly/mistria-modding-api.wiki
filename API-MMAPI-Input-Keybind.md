@@ -1,6 +1,6 @@
 # API: MMAPI::Input::Keybind
 
-Namespace: [[MMAPI::Input|API-MMAPI-Input]]
+> [[API Reference|API-Reference]] / [[MMAPI::Input|API-MMAPI-Input]]
 
 Stores a parsed keyboard key or gamepad button.
 
