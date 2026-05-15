@@ -1,0 +1,28 @@
+# API: MMAPI::StatusEffect::ForEachId
+
+Invokes a callable with every `MMAPI::StatusEffect::Ids` value, in ascending order.
+
+## Syntax
+
+```cpp
+template <typename Fn>
+void ForEachId(Fn fn);
+```
+
+## Parameters
+
+`fn`
+: A callable that accepts a single `MMAPI::StatusEffect::Ids` argument.
+
+## Usage
+
+```cpp
+MMAPI::StatusEffect::ForEachId([](MMAPI::StatusEffect::Ids status)
+{
+    // ...
+});
+```
+
+## Notes
+
+`MMAPI::StatusEffect::IdCount` is the total number of `Ids` values and can be used directly when manual iteration is preferred.

@@ -1,0 +1,30 @@
+# API: MMAPI::Perk::ForEachId
+
+Invokes a callable with every `MMAPI::Perk::Ids` value, in ascending order.
+
+## Syntax
+
+```cpp
+template <typename Fn>
+void ForEachId(Fn fn);
+```
+
+## Parameters
+
+`fn`
+: A callable that accepts a single `MMAPI::Perk::Ids` argument.
+
+## Usage
+
+```cpp
+int active = 0;
+MMAPI::Perk::ForEachId([&](MMAPI::Perk::Ids perk)
+{
+    if (MMAPI::Perk::IsActive(perk))
+        ++active;
+});
+```
+
+## Notes
+
+`MMAPI::Perk::IdCount` is the total number of `Ids` values and can be used directly when manual iteration is preferred.

@@ -1,0 +1,38 @@
+# API: MMAPI::Player::Hooks::BeforeChopNode
+
+Registers a callback that runs before the game's `chop_node` script, the resource-node interaction routine for choppable nodes (trees). Uses the same `NodeInteractionContext` shape as `BeforePickNode`; Arguments[4] is the damage modifier.
+
+## Syntax
+
+```cpp
+MMAPI::Status BeforeChopNode(
+    void(*callback)(MMAPI::Player::NodeInteractionContext&)
+);
+```
+
+## Context
+
+The callback receives [`MMAPI::Player::NodeInteractionContext`](API-MMAPI-Player-NodeInteractionContext.md).
+
+| Function | Usage |
+| -------- | ----- |
+| `ctx.GetDamageModifier()` | Returns the node damage modifier from `Arguments[4]`. |
+| `ctx.SetDamageModifier(value)` | Replaces the node damage modifier before the game processes it. |
+
+## Usage
+
+```cpp
+MMAPI::Player::Hooks::BeforeChopNode(callback);
+```
+
+## Return Value
+
+Returns `MMAPI::Status::Success` if the callback was registered.
+
+Returns `MMAPI::Status::AlreadyRegistered` if a callback is already registered for this hook.
+
+Otherwise returns the first failing status from `MMAPI::Player::Enable()`.
+
+## Notes
+
+The callback type is defined in `<MMAPI/Player.hpp>`.

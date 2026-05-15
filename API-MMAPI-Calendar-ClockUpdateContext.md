@@ -1,0 +1,19 @@
+# API: MMAPI::Calendar::ClockUpdateContext
+
+Context passed to [`MMAPI::Calendar::Hooks::AfterClockUpdate`](API-MMAPI-Calendar-Hooks-AfterClockUpdate.md).
+
+## Header
+
+```cpp
+#include <MMAPI/MMAPI.hpp>
+```
+
+## Functions
+
+| Function | Description |
+| -------- | ----------- |
+| `int64_t GetOldTime() const` | Returns the clock time (in seconds) captured before the game's update@Clock@Clock script ran. Pair with MMAPI::Game::GetCurrentTimeInSeconds() inside an AfterClockUpdate callback to compute the per-tick delta (e.g. how much the clock advanced this frame). |
+
+## Notes
+
+MMAPI creates this context before calling your callback. Treat returned raw YYTK pointers as borrowed values.

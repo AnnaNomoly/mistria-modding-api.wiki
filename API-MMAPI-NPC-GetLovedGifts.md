@@ -1,0 +1,25 @@
+# API: MMAPI::NPC::GetLovedGifts
+
+Gets the item IDs this NPC loves as gifts.
+
+## Syntax
+
+```cpp
+YYTK::RValue GetLovedGifts(MMAPI::NPC::Ids npc);
+```
+
+## Parameters
+
+#### npc
+
+The NPC to read.
+
+## Usage
+
+```cpp
+YYTK::RValue loved_gifts = MMAPI::NPC::GetLovedGifts(MMAPI::NPC::Ids::Reina);
+```
+
+## Return Value
+
+Returns the loved gift item ID buffer as a `YYTK::RValue`. Returns an undefined `YYTK::RValue` if the NPC is not found.

@@ -1,0 +1,27 @@
+# API: MMAPI::Crafting::ForEachContext
+
+Iterates every value in `MMAPI::Crafting::Context`.
+
+## Syntax
+
+```cpp
+template <typename Fn>
+void ForEachContext(Fn fn);
+```
+
+## Parameters
+
+`fn`
+: A callable that accepts one `MMAPI::Crafting::Context` value.
+
+## Usage
+
+```cpp
+MMAPI::Crafting::ForEachContext([](MMAPI::Crafting::Context context) {
+    // Build a config entry, lookup table, or UI option for each recipe context.
+});
+```
+
+## Notes
+
+The iteration order follows the enum values and the game's `__recipe_context__` array.

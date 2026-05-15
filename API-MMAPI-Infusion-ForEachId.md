@@ -1,0 +1,28 @@
+# API: MMAPI::Infusion::ForEachId
+
+Invokes a callable with every `MMAPI::Infusion::Ids` value, in ascending order.
+
+## Syntax
+
+```cpp
+template <typename Fn>
+void ForEachId(Fn fn);
+```
+
+## Parameters
+
+`fn`
+: A callable that accepts a single `MMAPI::Infusion::Ids` argument.
+
+## Usage
+
+```cpp
+MMAPI::Infusion::ForEachId([](MMAPI::Infusion::Ids infusion)
+{
+    // ...
+});
+```
+
+## Notes
+
+`MMAPI::Infusion::IdCount` is the total number of `Ids` values and can be used directly when manual iteration is preferred.

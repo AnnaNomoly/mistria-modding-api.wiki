@@ -1,0 +1,28 @@
+# API: MMAPI::Location::ForEachId
+
+Invokes a callable with every `MMAPI::Location::Ids` value, in ascending order.
+
+## Syntax
+
+```cpp
+template <typename Fn>
+void ForEachId(Fn fn);
+```
+
+## Parameters
+
+`fn`
+: A callable that accepts a single `MMAPI::Location::Ids` argument.
+
+## Usage
+
+```cpp
+MMAPI::Location::ForEachId([](MMAPI::Location::Ids location)
+{
+    // ...
+});
+```
+
+## Notes
+
+`MMAPI::Location::IdCount` is the total number of `Ids` values and can be used directly when manual iteration is preferred.

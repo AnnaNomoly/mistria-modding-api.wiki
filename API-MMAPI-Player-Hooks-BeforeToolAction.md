@@ -1,0 +1,37 @@
+# API: MMAPI::Player::Hooks::BeforeToolAction
+
+Registers a callback that runs before each AriFsm tool-action closure. Fires for every `Tool` (Hoe, Axe, PickAxe, Shovel, Net, WateringCan, Sow), branch on `ctx.GetTool()` to route per-tool logic. Use this for pre-action state setup; pair with `AfterToolAction` for post-action observation (e.g. detecting whether stamina was consumed during the action).
+
+## Syntax
+
+```cpp
+MMAPI::Status BeforeToolAction(
+    void(*callback)(MMAPI::Player::ToolActionContext&)
+);
+```
+
+## Context
+
+The callback receives [`MMAPI::Player::ToolActionContext`](API-MMAPI-Player-ToolActionContext.md).
+
+| Function | Usage |
+| -------- | ----- |
+| `ctx.GetTool()` | Returns the `MMAPI::Player::Tool` whose AriFsm action is about to run. |
+
+## Usage
+
+```cpp
+MMAPI::Player::Hooks::BeforeToolAction(callback);
+```
+
+## Return Value
+
+Returns `MMAPI::Status::Success` if the callback was registered.
+
+Returns `MMAPI::Status::AlreadyRegistered` if a callback is already registered for this hook.
+
+Otherwise returns the first failing status from `MMAPI::Player::Enable()`.
+
+## Notes
+
+The callback type is defined in `<MMAPI/Player.hpp>`.

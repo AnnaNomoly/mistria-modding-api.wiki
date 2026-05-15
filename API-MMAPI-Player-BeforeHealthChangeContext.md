@@ -1,0 +1,20 @@
+# API: MMAPI::Player::BeforeHealthChangeContext
+
+Context passed to [`MMAPI::Player::Hooks::BeforeHealthChange`](API-MMAPI-Player-Hooks-BeforeHealthChange.md).
+
+## Header
+
+```cpp
+#include <MMAPI/MMAPI.hpp>
+```
+
+## Functions
+
+| Function | Description |
+| -------- | ----------- |
+| `double GetAmount() const` | Returns the health change amount. Negative values are damage; positive values are healing. |
+| `void SetAmount(double amount)` | Overrides the health change amount passed to the game. |
+
+## Notes
+
+MMAPI creates this context before calling your callback. Treat returned raw YYTK pointers as borrowed values.

@@ -1,0 +1,36 @@
+# API: MMAPI::Perk::IsActive
+
+Checks whether Ari has a perk active.
+
+## Syntax
+
+```cpp
+bool IsActive(MMAPI::Perk::Ids perk);
+```
+
+## Parameters
+
+#### perk
+
+The perk to check. Use one of the values from `MMAPI::Perk::Ids`.
+
+## Usage
+
+Use the `MMAPI::Perk::Ids` enum instead of passing a raw perk ID.
+
+```cpp
+if (MMAPI::Perk::IsActive(MMAPI::Perk::Ids::Refreshing))
+{
+    // Ari has the Refreshing perk active.
+}
+```
+
+> [!TIP]
+> See [MMAPI::Perk::Ids](API-MMAPI-Perk-Ids.md) for the full list of supported perks.
+
+> [!IMPORTANT]
+> Requires [`MMAPI::Perk::Enable`](API-MMAPI-Perk-Enable.md) to have been called.
+
+## Return Value
+
+Returns `true` if the perk is active. Returns `false` if the perk is not active, or if the required context is unavailable.

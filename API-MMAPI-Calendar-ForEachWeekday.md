@@ -1,0 +1,28 @@
+# API: MMAPI::Calendar::ForEachWeekday
+
+Invokes a callable with every `MMAPI::Calendar::Weekdays` value, in ascending order.
+
+## Syntax
+
+```cpp
+template <typename Fn>
+void ForEachWeekday(Fn fn);
+```
+
+## Parameters
+
+`fn`
+: A callable that accepts a single `MMAPI::Calendar::Weekdays` argument.
+
+## Usage
+
+```cpp
+MMAPI::Calendar::ForEachWeekday([](MMAPI::Calendar::Weekdays day)
+{
+    // ...
+});
+```
+
+## Notes
+
+`MMAPI::Calendar::WeekdayCount` is the total number of `Weekdays` values and can be used directly when manual iteration is preferred.

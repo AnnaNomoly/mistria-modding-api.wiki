@@ -1,0 +1,32 @@
+# API: MMAPI::NPC::SetHeartPoints
+
+Sets an NPC's heart points.
+
+## Syntax
+
+```cpp
+void SetHeartPoints(
+    MMAPI::NPC::Ids npc,
+    int value
+);
+```
+
+## Parameters
+
+#### npc
+
+The NPC to modify.
+
+#### value
+
+The heart point value to assign.
+
+## Usage
+
+```cpp
+MMAPI::NPC::SetHeartPoints(MMAPI::NPC::Ids::Celine, 250);
+```
+
+## Return Value
+
+This function does not return a value. If the NPC is not found, the function returns without changing heart points.

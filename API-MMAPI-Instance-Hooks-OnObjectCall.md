@@ -1,0 +1,50 @@
+# API: MMAPI::Instance::Hooks::OnObjectCall
+
+Registers a callback that fires once per active-game tick for instances of the given game object.
+
+## Syntax
+
+```cpp
+MMAPI::Status OnObjectCall(
+    MMAPI::Instance::Objects object,
+    void(*callback)(YYTK::CInstance* self)
+);
+
+MMAPI::Status OnObjectCall(
+    const char* object_name,
+    void(*callback)(YYTK::CInstance* self)
+);
+```
+
+## Parameters
+
+`object` / `object_name`
+: The game object to subscribe to. Use [`Objects`](API-MMAPI-Instance-Objects.md) for the typed overload, or pass a raw `obj_*` name string for objects not in the enum.
+
+`callback`
+: A function called with the live instance on each active-game tick. MMAPI skips paused-game ticks automatically. The callback starts after [`MMAPI::Game::Hooks::AfterGameActive`](API-MMAPI-Game-Hooks-AfterGameActive.md) has fired for the current session.
+
+## Usage
+
+```cpp
+void HandleAri(YYTK::CInstance* self)
+{
+    // Per-tick logic for Ari.
+}
+
+void HandleFarmBell(YYTK::CInstance* self)
+{
+    // Per-tick logic for the farm bell.
+}
+
+MMAPI::Instance::Hooks::OnObjectCall(MMAPI::Instance::Objects::Ari, HandleAri);
+MMAPI::Instance::Hooks::OnObjectCall(MMAPI::Instance::Objects::FarmBell, HandleFarmBell);
+```
+
+## Return Value
+
+`MMAPI::Status::Success` if the callback was registered; `MMAPI::Status::AlreadyRegistered` if a callback for this object is already registered; otherwise `MMAPI::Status::InvalidParameter`.
+
+## Notes
+
+`OnObjectCall` does not run public callbacks during the save-load transition before the game becomes active.

@@ -1,0 +1,30 @@
+# API: MMAPI::Log::SetLevel
+
+Sets the minimum log level.
+
+## Syntax
+
+```cpp
+void SetLevel(MMAPI::Log::Level level) noexcept;
+```
+
+## Parameters
+
+`level`
+: The lowest severity that should be written.
+
+## Usage
+
+```cpp
+MMAPI::Log::SetLevel(MMAPI::Log::Level::Debug);
+```
+
+## Return Value
+
+This function does not return a value.
+
+## Notes
+
+The default level is [`MMAPI::Log::Level::Info`](API-MMAPI-Log-Level.md).
+
+Call this before [`MMAPI::Initialize`](API-MMAPI-Initialize.md) if you want MMAPI startup logs to use the new level.

@@ -1,0 +1,32 @@
+# API: MMAPI::Log::SetSinks
+
+Sets the active log destinations.
+
+## Syntax
+
+```cpp
+void SetSinks(MMAPI::Log::Sinks sinks) noexcept;
+```
+
+## Parameters
+
+`sinks`
+: The sink bitmask to use for future log messages.
+
+## Usage
+
+```cpp
+MMAPI::Log::SetSinks(MMAPI::Log::Sinks::Console | MMAPI::Log::Sinks::File);
+```
+
+## Return Value
+
+This function does not return a value.
+
+## Notes
+
+The default sink is [`MMAPI::Log::Sinks::Console`](API-MMAPI-Log-Sinks.md).
+
+Call this before [`MMAPI::Initialize`](API-MMAPI-Initialize.md) if you want the startup banner to be written to the file log.
+
+`MMAPI::Log::Trace` is always file-only. It never writes to the console, even when the console sink is enabled.

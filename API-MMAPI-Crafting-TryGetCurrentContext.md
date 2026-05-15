@@ -1,0 +1,27 @@
+# API: MMAPI::Crafting::TryGetCurrentContext
+
+Returns the active crafting menu context while a crafting menu is open.
+
+## Syntax
+
+```cpp
+std::optional<MMAPI::Crafting::Context> TryGetCurrentContext();
+```
+
+## Return Value
+
+The active `MMAPI::Crafting::Context`, or `std::nullopt` if no crafting menu context is currently latched.
+
+## Usage
+
+```cpp
+auto context = MMAPI::Crafting::TryGetCurrentContext();
+if (context == MMAPI::Crafting::Context::Cooking)
+{
+    // Only apply this behavior in the cooking menu.
+}
+```
+
+## Notes
+
+Requires `MMAPI::Crafting::Enable()`. MMAPI latches the context when the crafting menu initializes and clears it when the menu closes.

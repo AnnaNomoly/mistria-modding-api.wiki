@@ -1,0 +1,34 @@
+# API: MMAPI::Spell::CanCast
+
+Checks whether Ari can cast a spell.
+
+## Syntax
+
+```cpp
+bool CanCast(MMAPI::Spell::Ids spell);
+```
+
+## Parameters
+
+#### spell
+
+The spell to check. Use one of the values from `MMAPI::Spell::Ids`.
+
+## Usage
+
+```cpp
+if (MMAPI::Spell::CanCast(MMAPI::Spell::Ids::FireBreath))
+{
+    MMAPI::Spell::Cast(MMAPI::Spell::Ids::FireBreath);
+}
+```
+
+> [!TIP]
+> See [MMAPI::Spell::Ids](API-MMAPI-Spell-Ids.md) for the full list of supported spells.
+
+> [!IMPORTANT]
+> Requires [`MMAPI::Spell::Enable`](API-MMAPI-Spell-Enable.md) to have been called.
+
+## Return Value
+
+Returns `true` if Ari can cast the spell. Returns `false` if Ari cannot cast it, or if the required context is unavailable.

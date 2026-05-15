@@ -1,0 +1,20 @@
+# API: MMAPI::Crafting::AfterCheckItemCraftableContext
+
+Context passed to [`MMAPI::Crafting::Hooks::AfterCheckItemCraftable`](API-MMAPI-Crafting-Hooks-AfterCheckItemCraftable.md).
+
+## Header
+
+```cpp
+#include <MMAPI/MMAPI.hpp>
+```
+
+## Functions
+
+| Function | Description |
+| -------- | ----------- |
+| `bool GetResult() const` | Returns the game's verdict on whether the item is craftable right now. |
+| `void SetResult(bool value)` | Overrides the verdict the game receives. Set true to force craftability when materials are also being suppressed. |
+
+## Notes
+
+MMAPI creates this context before calling your callback. Treat returned raw YYTK pointers as borrowed values.
