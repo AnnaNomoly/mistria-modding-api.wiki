@@ -10,7 +10,8 @@
 
 ## API Reference
 
-### Setup And Shared State
+<details>
+<summary>Setup And Shared State</summary>
 
 <details>
 <summary>MMAPI::Config</summary>
@@ -67,7 +68,10 @@
 
 </details>
 
-### Game Flow And World State
+</details>
+
+<details>
+<summary>Game Flow And World State</summary>
 
 <details>
 <summary>MMAPI::Anchor</summary>
@@ -217,7 +221,10 @@
 
 </details>
 
-### Player, Actors, And Progression
+</details>
+
+<details>
+<summary>Player, Actors, And Progression</summary>
 
 <details>
 <summary>MMAPI::Animal</summary>
@@ -454,7 +461,10 @@
 
 </details>
 
-### Items, Crafting, And Objects
+</details>
+
+<details>
+<summary>Items, Crafting, And Objects</summary>
 
 <details>
 <summary>MMAPI::Archaeology</summary>
@@ -640,7 +650,10 @@
 
 </details>
 
-### UI, Text, And Presentation
+</details>
+
+<details>
+<summary>UI, Text, And Presentation</summary>
 
 <details>
 <summary>MMAPI::Bark</summary>
@@ -753,7 +766,10 @@
 
 </details>
 
-### World Objects And Encounters
+</details>
+
+<details>
+<summary>World Objects And Encounters</summary>
 
 <details>
 <summary>MMAPI::Bug</summary>
@@ -792,7 +808,10 @@
 
 </details>
 
-### Input And Low-Level Helpers
+</details>
+
+<details>
+<summary>Input And Low-Level Helpers</summary>
 
 <details>
 <summary>MMAPI::Engine</summary>
@@ -864,5 +883,7 @@
 - [[Overview|API-MMAPI-T2]]
 - [[Enable|API-MMAPI-T2-Enable]]
 - [[Read|API-MMAPI-T2-Read]]
+
+</details>
 
 </details>
