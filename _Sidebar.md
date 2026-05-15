@@ -1,72 +1,727 @@
 ## Quick Access
 
-- [Home](Home.md)
-- [API Reference](API-Reference.md)
-- [Quick Start](QuickStart.md)
-- [MMAPI::Initialize](API-MMAPI-Initialize.md)
-- [MMAPI::Log](API-MMAPI-Log.md)
-- [MMAPI::Status](API-MMAPI-Status.md)
+- [[Home]]
+- [[API Reference|API-Reference]]
+- [[Quick Start|QuickStart]]
+- [[MMAPI::Initialize|API-MMAPI-Initialize]]
+- [[MMAPI::Log|API-MMAPI-Log]]
+- [[MMAPI::Status|API-MMAPI-Status]]
 
 ## API Reference
 
 ### Setup And Shared State
 
-- [MMAPI::Config](API-MMAPI-Config.md)
-- [MMAPI::CrossMod](API-MMAPI-CrossMod.md)
-- [MMAPI::Log](API-MMAPI-Log.md)
-- [MMAPI::ModSave](API-MMAPI-ModSave.md)
-- [MMAPI::Status](API-MMAPI-Status.md)
+<details>
+<summary>MMAPI::Config</summary>
+
+- [[Overview|API-MMAPI-Config]]
+
+</details>
+
+<details>
+<summary>MMAPI::CrossMod</summary>
+
+- [[Overview|API-MMAPI-CrossMod]]
+
+</details>
+
+<details>
+<summary>MMAPI::Log</summary>
+
+- [[Overview|API-MMAPI-Log]]
+- [[Debug|API-MMAPI-Log-Debug]]
+- [[DebugFile|API-MMAPI-Log-DebugFile]]
+- [[DumpDependencyGraphFlat|API-MMAPI-Log-DumpDependencyGraphFlat]]
+- [[DumpDependencyGraphTree|API-MMAPI-Log-DumpDependencyGraphTree]]
+- [[Error|API-MMAPI-Log-Error]]
+- [[GetFilePath|API-MMAPI-Log-GetFilePath]]
+- [[GetLevel|API-MMAPI-Log-GetLevel]]
+- [[GetSinks|API-MMAPI-Log-GetSinks]]
+- [[Info|API-MMAPI-Log-Info]]
+- [[Level|API-MMAPI-Log-Level]]
+- [[SetFilePath|API-MMAPI-Log-SetFilePath]]
+- [[SetLevel|API-MMAPI-Log-SetLevel]]
+- [[SetSinks|API-MMAPI-Log-SetSinks]]
+- [[Sinks|API-MMAPI-Log-Sinks]]
+- [[Trace|API-MMAPI-Log-Trace]]
+- [[Warn|API-MMAPI-Log-Warn]]
+
+</details>
+
+<details>
+<summary>MMAPI::ModSave</summary>
+
+- [[Overview|API-MMAPI-ModSave]]
+
+</details>
 
 ### Game Flow And World State
 
-- [MMAPI::Anchor](API-MMAPI-Anchor.md)
-- [MMAPI::Calendar](API-MMAPI-Calendar.md)
-- [MMAPI::Dungeon](API-MMAPI-Dungeon.md)
-- [MMAPI::Game](API-MMAPI-Game.md)
-- [MMAPI::Location](API-MMAPI-Location.md)
-- [MMAPI::Room](API-MMAPI-Room.md)
-- [MMAPI::Weather](API-MMAPI-Weather.md)
+<details>
+<summary>MMAPI::Anchor</summary>
+
+- [[Overview|API-MMAPI-Anchor]]
+- [[Enable|API-MMAPI-Anchor-Enable]]
+- [[Hooks::BeforeBeginStep|API-MMAPI-Anchor-Hooks-BeforeBeginStep]]
+
+</details>
+
+<details>
+<summary>MMAPI::Calendar</summary>
+
+- [[Overview|API-MMAPI-Calendar]]
+- [[ClockUpdateContext|API-MMAPI-Calendar-ClockUpdateContext]]
+- [[Enable|API-MMAPI-Calendar-Enable]]
+- [[ForEachSeason|API-MMAPI-Calendar-ForEachSeason]]
+- [[ForEachWeekday|API-MMAPI-Calendar-ForEachWeekday]]
+- [[GetUnifiedTime|API-MMAPI-Calendar-GetUnifiedTime]]
+- [[Hooks::AfterClockUpdate|API-MMAPI-Calendar-Hooks-AfterClockUpdate]]
+- [[Hooks::BeforeClockUpdate|API-MMAPI-Calendar-Hooks-BeforeClockUpdate]]
+
+</details>
+
+<details>
+<summary>MMAPI::Dungeon</summary>
+
+- [[Overview|API-MMAPI-Dungeon]]
+- [[DungeonRoomStartContext|API-MMAPI-Dungeon-DungeonRoomStartContext]]
+- [[Enable|API-MMAPI-Dungeon-Enable]]
+- [[EnterDungeon|API-MMAPI-Dungeon-EnterDungeon]]
+- [[GetFloorNumber|API-MMAPI-Dungeon-GetFloorNumber]]
+- [[Hooks::AfterDungeonRoomStart|API-MMAPI-Dungeon-Hooks-AfterDungeonRoomStart]]
+- [[Hooks::BeforeSpawnLadder|API-MMAPI-Dungeon-Hooks-BeforeSpawnLadder]]
+- [[IsCurrentRoomDungeonFloor|API-MMAPI-Dungeon-IsCurrentRoomDungeonFloor]]
+- [[IsDungeonRoom|API-MMAPI-Dungeon-IsDungeonRoom]]
+- [[SpawnLadder|API-MMAPI-Dungeon-SpawnLadder]]
+- [[SpawnLadderContext|API-MMAPI-Dungeon-SpawnLadderContext]]
+
+</details>
+
+<details>
+<summary>MMAPI::Game</summary>
+
+- [[Overview|API-MMAPI-Game]]
+- [[AfterStoreMenuAddItemContext|API-MMAPI-Game-AfterStoreMenuAddItemContext]]
+- [[BeforeErrorContext|API-MMAPI-Game-BeforeErrorContext]]
+- [[CreateNotification|API-MMAPI-Game-CreateNotification]]
+- [[CurrentRoomNameContains|API-MMAPI-Game-CurrentRoomNameContains]]
+- [[Enable|API-MMAPI-Game-Enable]]
+- [[ForEachXpValue|API-MMAPI-Game-ForEachXpValue]]
+- [[GetCurrentRoomName|API-MMAPI-Game-GetCurrentRoomName]]
+- [[GetCurrentTimeInSeconds|API-MMAPI-Game-GetCurrentTimeInSeconds]]
+- [[GetXpValue|API-MMAPI-Game-GetXpValue]]
+- [[Hooks::AfterEndDay|API-MMAPI-Game-Hooks-AfterEndDay]]
+- [[Hooks::AfterGameActive|API-MMAPI-Game-Hooks-AfterGameActive]]
+- [[Hooks::AfterJournalMenuClose|API-MMAPI-Game-Hooks-AfterJournalMenuClose]]
+- [[Hooks::AfterJournalMenuOpen|API-MMAPI-Game-Hooks-AfterJournalMenuOpen]]
+- [[Hooks::AfterLoadGame|API-MMAPI-Game-Hooks-AfterLoadGame]]
+- [[Hooks::AfterStoreMenuAddItem|API-MMAPI-Game-Hooks-AfterStoreMenuAddItem]]
+- [[Hooks::AfterStoreMenuClose|API-MMAPI-Game-Hooks-AfterStoreMenuClose]]
+- [[Hooks::AfterStoreMenuOpen|API-MMAPI-Game-Hooks-AfterStoreMenuOpen]]
+- [[Hooks::BeforeError|API-MMAPI-Game-Hooks-BeforeError]]
+- [[Hooks::BeforeNewDay|API-MMAPI-Game-Hooks-BeforeNewDay]]
+- [[Hooks::BeforePlayAudio|API-MMAPI-Game-Hooks-BeforePlayAudio]]
+- [[Hooks::BeforeSaveGame|API-MMAPI-Game-Hooks-BeforeSaveGame]]
+- [[Hooks::BeforeSetupMainScreen|API-MMAPI-Game-Hooks-BeforeSetupMainScreen]]
+- [[IsCurrentRoom|API-MMAPI-Game-IsCurrentRoom]]
+- [[IsPaused|API-MMAPI-Game-IsPaused]]
+- [[IsRoomReady|API-MMAPI-Game-IsRoomReady]]
+- [[LoadGameContext|API-MMAPI-Game-LoadGameContext]]
+- [[PlayAudioContext|API-MMAPI-Game-PlayAudioContext]]
+- [[SaveGameContext|API-MMAPI-Game-SaveGameContext]]
+- [[SellShippingBinItems|API-MMAPI-Game-SellShippingBinItems]]
+- [[StopSceneAudio|API-MMAPI-Game-StopSceneAudio]]
+- [[WindowHasFocus|API-MMAPI-Game-WindowHasFocus]]
+- [[XpValues|API-MMAPI-Game-XpValues]]
+
+</details>
+
+<details>
+<summary>MMAPI::Location</summary>
+
+- [[Overview|API-MMAPI-Location]]
+- [[AfterGoToRoomContext|API-MMAPI-Location-AfterGoToRoomContext]]
+- [[BeforeGoToRoomContext|API-MMAPI-Location-BeforeGoToRoomContext]]
+- [[Enable|API-MMAPI-Location-Enable]]
+- [[ForEachId|API-MMAPI-Location-ForEachId]]
+- [[Hooks::AfterGoToRoom|API-MMAPI-Location-Hooks-AfterGoToRoom]]
+- [[Hooks::AfterShowRoomTitle|API-MMAPI-Location-Hooks-AfterShowRoomTitle]]
+- [[Hooks::BeforeGoToRoom|API-MMAPI-Location-Hooks-BeforeGoToRoom]]
+- [[Ids|API-MMAPI-Location-Ids]]
+- [[LocationIdToString|API-MMAPI-Location-LocationIdToString]]
+- [[TeleportAri|API-MMAPI-Location-TeleportAri]]
+- [[TryGetCurrentLocation|API-MMAPI-Location-TryGetCurrentLocation]]
+
+</details>
+
+<details>
+<summary>MMAPI::Room</summary>
+
+- [[Overview|API-MMAPI-Room]]
+
+</details>
+
+<details>
+<summary>MMAPI::Weather</summary>
+
+- [[Overview|API-MMAPI-Weather]]
+- [[AfterGetWeatherContext|API-MMAPI-Weather-AfterGetWeatherContext]]
+- [[AfterRoomStartContext|API-MMAPI-Weather-AfterRoomStartContext]]
+- [[Enable|API-MMAPI-Weather-Enable]]
+- [[ForEachId|API-MMAPI-Weather-ForEachId]]
+- [[Hooks::AfterGetWeather|API-MMAPI-Weather-Hooks-AfterGetWeather]]
+- [[Hooks::AfterRoomStart|API-MMAPI-Weather-Hooks-AfterRoomStart]]
+- [[Hooks::BeforeGetWeather|API-MMAPI-Weather-Hooks-BeforeGetWeather]]
+- [[IsSunny|API-MMAPI-Weather-IsSunny]]
+- [[IsWeather|API-MMAPI-Weather-IsWeather]]
+- [[TryGetWeather|API-MMAPI-Weather-TryGetWeather]]
+
+</details>
 
 ### Player, Actors, And Progression
 
-- [MMAPI::Animal](API-MMAPI-Animal.md)
-- [MMAPI::Damage](API-MMAPI-Damage.md)
-- [MMAPI::Monster](API-MMAPI-Monster.md)
-- [MMAPI::NPC](API-MMAPI-NPC.md)
-- [MMAPI::Perk](API-MMAPI-Perk.md)
-- [MMAPI::Player](API-MMAPI-Player.md)
-- [MMAPI::Skill](API-MMAPI-Skill.md)
-- [MMAPI::Spell](API-MMAPI-Spell.md)
-- [MMAPI::StatusEffect](API-MMAPI-StatusEffect.md)
+<details>
+<summary>MMAPI::Animal</summary>
+
+- [[Overview|API-MMAPI-Animal]]
+- [[Enable|API-MMAPI-Animal-Enable]]
+- [[ForEachXpValue|API-MMAPI-Animal-ForEachXpValue]]
+- [[GetAllAnimals|API-MMAPI-Animal-GetAllAnimals]]
+- [[GetAnimalCount|API-MMAPI-Animal-GetAnimalCount]]
+- [[GetHeartPoints|API-MMAPI-Animal-GetHeartPoints]]
+- [[GetXpValue|API-MMAPI-Animal-GetXpValue]]
+- [[GetXpValueOrDefault|API-MMAPI-Animal-GetXpValueOrDefault]]
+- [[HasBeenPet|API-MMAPI-Animal-HasBeenPet]]
+- [[HasEaten|API-MMAPI-Animal-HasEaten]]
+- [[HeartPointsChangedContext|API-MMAPI-Animal-HeartPointsChangedContext]]
+- [[Hooks::AfterPet|API-MMAPI-Animal-Hooks-AfterPet]]
+- [[Hooks::AfterPutDown|API-MMAPI-Animal-Hooks-AfterPutDown]]
+- [[Hooks::BeforeHeartPointsChange|API-MMAPI-Animal-Hooks-BeforeHeartPointsChange]]
+- [[ModifyHeartPoints|API-MMAPI-Animal-ModifyHeartPoints]]
+- [[RingBellIn|API-MMAPI-Animal-RingBellIn]]
+- [[RingBellOut|API-MMAPI-Animal-RingBellOut]]
+- [[SetHasBeenPet|API-MMAPI-Animal-SetHasBeenPet]]
+- [[SetHasEaten|API-MMAPI-Animal-SetHasEaten]]
+- [[SetHeartPoints|API-MMAPI-Animal-SetHeartPoints]]
+- [[SpawnShinyBeads|API-MMAPI-Animal-SpawnShinyBeads]]
+- [[XpValues|API-MMAPI-Animal-XpValues]]
+
+</details>
+
+<details>
+<summary>MMAPI::Damage</summary>
+
+- [[Overview|API-MMAPI-Damage]]
+- [[AfterDamageContext|API-MMAPI-Damage-AfterDamageContext]]
+- [[BeforeDamageContext|API-MMAPI-Damage-BeforeDamageContext]]
+- [[Enable|API-MMAPI-Damage-Enable]]
+- [[Hooks::AfterDamage|API-MMAPI-Damage-Hooks-AfterDamage]]
+- [[Hooks::BeforeDamage|API-MMAPI-Damage-Hooks-BeforeDamage]]
+
+</details>
+
+<details>
+<summary>MMAPI::Monster</summary>
+
+- [[Overview|API-MMAPI-Monster]]
+- [[Enable|API-MMAPI-Monster-Enable]]
+- [[ForEachId|API-MMAPI-Monster-ForEachId]]
+- [[Hooks::AfterDrawMonster|API-MMAPI-Monster-Hooks-AfterDrawMonster]]
+- [[Hooks::BeforeMonsterSpawn|API-MMAPI-Monster-Hooks-BeforeMonsterSpawn]]
+- [[Ids|API-MMAPI-Monster-Ids]]
+- [[SpawnMonster|API-MMAPI-Monster-SpawnMonster]]
+- [[SpawnMonsterContext|API-MMAPI-Monster-SpawnMonsterContext]]
+
+</details>
+
+<details>
+<summary>MMAPI::NPC</summary>
+
+- [[Overview|API-MMAPI-NPC]]
+- [[Enable|API-MMAPI-NPC-Enable]]
+- [[FindBlipNoiseContext|API-MMAPI-NPC-FindBlipNoiseContext]]
+- [[ForEachId|API-MMAPI-NPC-ForEachId]]
+- [[GetData|API-MMAPI-NPC-GetData]]
+- [[GetHeartPoints|API-MMAPI-NPC-GetHeartPoints]]
+- [[GetId|API-MMAPI-NPC-GetId]]
+- [[GetLikedGifts|API-MMAPI-NPC-GetLikedGifts]]
+- [[GetLovedGifts|API-MMAPI-NPC-GetLovedGifts]]
+- [[HeartPointsChangedContext|API-MMAPI-NPC-HeartPointsChangedContext]]
+- [[Hooks::AfterFindBlipNoise|API-MMAPI-NPC-Hooks-AfterFindBlipNoise]]
+- [[Hooks::BeforeHeartPointsChange|API-MMAPI-NPC-Hooks-BeforeHeartPointsChange]]
+- [[Hooks::BeforeReceiveGift|API-MMAPI-NPC-Hooks-BeforeReceiveGift]]
+- [[Ids|API-MMAPI-NPC-Ids]]
+- [[KnowsGiftPreference|API-MMAPI-NPC-KnowsGiftPreference]]
+- [[LearnGiftPreference|API-MMAPI-NPC-LearnGiftPreference]]
+- [[LikesGift|API-MMAPI-NPC-LikesGift]]
+- [[LovesGift|API-MMAPI-NPC-LovesGift]]
+- [[ModifyHeartPoints|API-MMAPI-NPC-ModifyHeartPoints]]
+- [[SetHeartPoints|API-MMAPI-NPC-SetHeartPoints]]
+
+</details>
+
+<details>
+<summary>MMAPI::Perk</summary>
+
+- [[Overview|API-MMAPI-Perk]]
+- [[Enable|API-MMAPI-Perk-Enable]]
+- [[ForEachId|API-MMAPI-Perk-ForEachId]]
+- [[Ids|API-MMAPI-Perk-Ids]]
+- [[IsActive|API-MMAPI-Perk-IsActive]]
+
+</details>
+
+<details>
+<summary>MMAPI::Player</summary>
+
+- [[Overview|API-MMAPI-Player]]
+- [[AfterHealthChangeContext|API-MMAPI-Player-AfterHealthChangeContext]]
+- [[AfterShouldDieContext|API-MMAPI-Player-AfterShouldDieContext]]
+- [[AfterStaminaChangeContext|API-MMAPI-Player-AfterStaminaChangeContext]]
+- [[AfterUseActionContext|API-MMAPI-Player-AfterUseActionContext]]
+- [[BeforeHealthChangeContext|API-MMAPI-Player-BeforeHealthChangeContext]]
+- [[BeforeManaChangeContext|API-MMAPI-Player-BeforeManaChangeContext]]
+- [[BeforeStaminaChangeContext|API-MMAPI-Player-BeforeStaminaChangeContext]]
+- [[Enable|API-MMAPI-Player-Enable]]
+- [[FaceDirContext|API-MMAPI-Player-FaceDirContext]]
+- [[ForEachState|API-MMAPI-Player-ForEachState]]
+- [[GetEssence|API-MMAPI-Player-GetEssence]]
+- [[GetHealth|API-MMAPI-Player-GetHealth]]
+- [[GetHeldItem|API-MMAPI-Player-GetHeldItem]]
+- [[GetHeldItemId|API-MMAPI-Player-GetHeldItemId]]
+- [[GetInvulnerabilityHits|API-MMAPI-Player-GetInvulnerabilityHits]]
+- [[GetMana|API-MMAPI-Player-GetMana]]
+- [[GetMaxHealth|API-MMAPI-Player-GetMaxHealth]]
+- [[GetMoveSpeed|API-MMAPI-Player-GetMoveSpeed]]
+- [[HeldItemContext|API-MMAPI-Player-HeldItemContext]]
+- [[Hooks::AfterHealthChange|API-MMAPI-Player-Hooks-AfterHealthChange]]
+- [[Hooks::AfterHeldItem|API-MMAPI-Player-Hooks-AfterHeldItem]]
+- [[Hooks::AfterMoveSpeed|API-MMAPI-Player-Hooks-AfterMoveSpeed]]
+- [[Hooks::AfterShouldDie|API-MMAPI-Player-Hooks-AfterShouldDie]]
+- [[Hooks::AfterStaminaChange|API-MMAPI-Player-Hooks-AfterStaminaChange]]
+- [[Hooks::AfterToolAction|API-MMAPI-Player-Hooks-AfterToolAction]]
+- [[Hooks::AfterUseActionComplete|API-MMAPI-Player-Hooks-AfterUseActionComplete]]
+- [[Hooks::BeforeChopNode|API-MMAPI-Player-Hooks-BeforeChopNode]]
+- [[Hooks::BeforeFaceDir|API-MMAPI-Player-Hooks-BeforeFaceDir]]
+- [[Hooks::BeforeHealthChange|API-MMAPI-Player-Hooks-BeforeHealthChange]]
+- [[Hooks::BeforeManaChange|API-MMAPI-Player-Hooks-BeforeManaChange]]
+- [[Hooks::BeforePickNode|API-MMAPI-Player-Hooks-BeforePickNode]]
+- [[Hooks::BeforeStaminaChange|API-MMAPI-Player-Hooks-BeforeStaminaChange]]
+- [[Hooks::BeforeToolAction|API-MMAPI-Player-Hooks-BeforeToolAction]]
+- [[IsInState|API-MMAPI-Player-IsInState]]
+- [[ModifyEssence|API-MMAPI-Player-ModifyEssence]]
+- [[ModifyGold|API-MMAPI-Player-ModifyGold]]
+- [[ModifyHealth|API-MMAPI-Player-ModifyHealth]]
+- [[ModifyMana|API-MMAPI-Player-ModifyMana]]
+- [[ModifyMaxHealth|API-MMAPI-Player-ModifyMaxHealth]]
+- [[ModifyRenown|API-MMAPI-Player-ModifyRenown]]
+- [[ModifyStamina|API-MMAPI-Player-ModifyStamina]]
+- [[MoveSpeedContext|API-MMAPI-Player-MoveSpeedContext]]
+- [[NodeInteractionContext|API-MMAPI-Player-NodeInteractionContext]]
+- [[SetHealth|API-MMAPI-Player-SetHealth]]
+- [[SetMaxHealth|API-MMAPI-Player-SetMaxHealth]]
+- [[States|API-MMAPI-Player-States]]
+- [[ToolActionContext|API-MMAPI-Player-ToolActionContext]]
+- [[TryGetState|API-MMAPI-Player-TryGetState]]
+
+</details>
+
+<details>
+<summary>MMAPI::Skill</summary>
+
+- [[Overview|API-MMAPI-Skill]]
+- [[Enable|API-MMAPI-Skill-Enable]]
+- [[ForEachId|API-MMAPI-Skill-ForEachId]]
+- [[GainExperience|API-MMAPI-Skill-GainExperience]]
+- [[Ids|API-MMAPI-Skill-Ids]]
+
+</details>
+
+<details>
+<summary>MMAPI::Spell</summary>
+
+- [[Overview|API-MMAPI-Spell]]
+- [[AfterSpellCastContext|API-MMAPI-Spell-AfterSpellCastContext]]
+- [[BeforeSpellCastContext|API-MMAPI-Spell-BeforeSpellCastContext]]
+- [[CanCast|API-MMAPI-Spell-CanCast]]
+- [[CanCastSpellContext|API-MMAPI-Spell-CanCastSpellContext]]
+- [[Cast|API-MMAPI-Spell-Cast]]
+- [[Enable|API-MMAPI-Spell-Enable]]
+- [[ForEachId|API-MMAPI-Spell-ForEachId]]
+- [[GetCost|API-MMAPI-Spell-GetCost]]
+- [[Hooks::AfterCanCastSpell|API-MMAPI-Spell-Hooks-AfterCanCastSpell]]
+- [[Hooks::AfterSpellCast|API-MMAPI-Spell-Hooks-AfterSpellCast]]
+- [[Hooks::BeforeSpellCast|API-MMAPI-Spell-Hooks-BeforeSpellCast]]
+- [[Ids|API-MMAPI-Spell-Ids]]
+- [[SetCost|API-MMAPI-Spell-SetCost]]
+
+</details>
+
+<details>
+<summary>MMAPI::StatusEffect</summary>
+
+- [[Overview|API-MMAPI-StatusEffect]]
+- [[Cancel|API-MMAPI-StatusEffect-Cancel]]
+- [[CancelStatusEffectContext|API-MMAPI-StatusEffect-CancelStatusEffectContext]]
+- [[Enable|API-MMAPI-StatusEffect-Enable]]
+- [[ForEachId|API-MMAPI-StatusEffect-ForEachId]]
+- [[Hooks::BeforeCancelStatusEffect|API-MMAPI-StatusEffect-Hooks-BeforeCancelStatusEffect]]
+- [[Hooks::BeforeRegisterStatusEffect|API-MMAPI-StatusEffect-Hooks-BeforeRegisterStatusEffect]]
+- [[Ids|API-MMAPI-StatusEffect-Ids]]
+- [[InfiniteDuration|API-MMAPI-StatusEffect-InfiniteDuration]]
+- [[RegisterForDuration|API-MMAPI-StatusEffect-RegisterForDuration]]
+- [[RegisterPersistent|API-MMAPI-StatusEffect-RegisterPersistent]]
+- [[RegisterStatusEffectContext|API-MMAPI-StatusEffect-RegisterStatusEffectContext]]
+
+</details>
 
 ### Items, Crafting, And Objects
 
-- [MMAPI::Archaeology](API-MMAPI-Archaeology.md)
-- [MMAPI::Crafting](API-MMAPI-Crafting.md)
-- [MMAPI::Equipment](API-MMAPI-Equipment.md)
-- [MMAPI::Infusion](API-MMAPI-Infusion.md)
-- [MMAPI::Inventory](API-MMAPI-Inventory.md)
-- [MMAPI::Item](API-MMAPI-Item.md)
-- [MMAPI::Mail](API-MMAPI-Mail.md)
-- [MMAPI::Object](API-MMAPI-Object.md)
-- [MMAPI::Recipe](API-MMAPI-Recipe.md)
-- [MMAPI::Renown](API-MMAPI-Renown.md)
+<details>
+<summary>MMAPI::Archaeology</summary>
+
+- [[Overview|API-MMAPI-Archaeology]]
+- [[AfterChooseRandomArtifactContext|API-MMAPI-Archaeology-AfterChooseRandomArtifactContext]]
+- [[Enable|API-MMAPI-Archaeology-Enable]]
+- [[Hooks::AfterChooseRandomArtifact|API-MMAPI-Archaeology-Hooks-AfterChooseRandomArtifact]]
+
+</details>
+
+<details>
+<summary>MMAPI::Crafting</summary>
+
+- [[Overview|API-MMAPI-Crafting]]
+- [[AfterCheckItemCraftableContext|API-MMAPI-Crafting-AfterCheckItemCraftableContext]]
+- [[AfterMaximumCraftsContext|API-MMAPI-Crafting-AfterMaximumCraftsContext]]
+- [[BeforePayComponentCostsContext|API-MMAPI-Crafting-BeforePayComponentCostsContext]]
+- [[Context|API-MMAPI-Crafting-Context]]
+- [[Enable|API-MMAPI-Crafting-Enable]]
+- [[ForEachContext|API-MMAPI-Crafting-ForEachContext]]
+- [[Hooks::AfterCheckItemCraftable|API-MMAPI-Crafting-Hooks-AfterCheckItemCraftable]]
+- [[Hooks::AfterMaximumCrafts|API-MMAPI-Crafting-Hooks-AfterMaximumCrafts]]
+- [[Hooks::AfterMenuClose|API-MMAPI-Crafting-Hooks-AfterMenuClose]]
+- [[Hooks::AfterMenuOpen|API-MMAPI-Crafting-Hooks-AfterMenuOpen]]
+- [[Hooks::BeforePayComponentCosts|API-MMAPI-Crafting-Hooks-BeforePayComponentCosts]]
+- [[TryContextFromInternalName|API-MMAPI-Crafting-TryContextFromInternalName]]
+- [[TryGetCurrentContext|API-MMAPI-Crafting-TryGetCurrentContext]]
+
+</details>
+
+<details>
+<summary>MMAPI::Equipment</summary>
+
+- [[Overview|API-MMAPI-Equipment]]
+- [[Enable|API-MMAPI-Equipment-Enable]]
+- [[EquipmentBonusContext|API-MMAPI-Equipment-EquipmentBonusContext]]
+- [[Hooks::AfterGetEquipmentBonus|API-MMAPI-Equipment-Hooks-AfterGetEquipmentBonus]]
+
+</details>
+
+<details>
+<summary>MMAPI::Infusion</summary>
+
+- [[Overview|API-MMAPI-Infusion]]
+- [[ForEachId|API-MMAPI-Infusion-ForEachId]]
+
+</details>
+
+<details>
+<summary>MMAPI::Inventory</summary>
+
+- [[Overview|API-MMAPI-Inventory]]
+- [[AfterSlotDrainContext|API-MMAPI-Inventory-AfterSlotDrainContext]]
+- [[AfterSlotPopContext|API-MMAPI-Inventory-AfterSlotPopContext]]
+- [[CountItem|API-MMAPI-Inventory-CountItem]]
+- [[Enable|API-MMAPI-Inventory-Enable]]
+- [[Hooks::AfterSlotDrain|API-MMAPI-Inventory-Hooks-AfterSlotDrain]]
+- [[Hooks::AfterSlotPop|API-MMAPI-Inventory-Hooks-AfterSlotPop]]
+- [[RemoveItem|API-MMAPI-Inventory-RemoveItem]]
+
+</details>
+
+<details>
+<summary>MMAPI::Item</summary>
+
+- [[Overview|API-MMAPI-Item]]
+- [[CreateItemPrototypesContext|API-MMAPI-Item-CreateItemPrototypesContext]]
+- [[Drop|API-MMAPI-Item-Drop]]
+- [[DropItemContext|API-MMAPI-Item-DropItemContext]]
+- [[Enable|API-MMAPI-Item-Enable]]
+- [[GetBinValue|API-MMAPI-Item-GetBinValue]]
+- [[GetDamage|API-MMAPI-Item-GetDamage]]
+- [[GetDisplayDescriptionContext|API-MMAPI-Item-GetDisplayDescriptionContext]]
+- [[GetDisplayNameContext|API-MMAPI-Item-GetDisplayNameContext]]
+- [[GetIdFromInternalName|API-MMAPI-Item-GetIdFromInternalName]]
+- [[GetIdsWithTag|API-MMAPI-Item-GetIdsWithTag]]
+- [[GetInternalName|API-MMAPI-Item-GetInternalName]]
+- [[GetLocalizationKey|API-MMAPI-Item-GetLocalizationKey]]
+- [[GetLocalizedName|API-MMAPI-Item-GetLocalizedName]]
+- [[GetMaxStack|API-MMAPI-Item-GetMaxStack]]
+- [[GetRenownValue|API-MMAPI-Item-GetRenownValue]]
+- [[GetStaminaModifier|API-MMAPI-Item-GetStaminaModifier]]
+- [[GetStoreValue|API-MMAPI-Item-GetStoreValue]]
+- [[GetTreasureContext|API-MMAPI-Item-GetTreasureContext]]
+- [[GetUiIconContext|API-MMAPI-Item-GetUiIconContext]]
+- [[GiveItemContext|API-MMAPI-Item-GiveItemContext]]
+- [[HasBeenAcquired|API-MMAPI-Item-HasBeenAcquired]]
+- [[HasBeenDonated|API-MMAPI-Item-HasBeenDonated]]
+- [[HasTag|API-MMAPI-Item-HasTag]]
+- [[Hooks::AfterCreateItemPrototypes|API-MMAPI-Item-Hooks-AfterCreateItemPrototypes]]
+- [[Hooks::AfterGetDisplayDescription|API-MMAPI-Item-Hooks-AfterGetDisplayDescription]]
+- [[Hooks::AfterGetDisplayName|API-MMAPI-Item-Hooks-AfterGetDisplayName]]
+- [[Hooks::AfterGetUiIcon|API-MMAPI-Item-Hooks-AfterGetUiIcon]]
+- [[Hooks::BeforeDropItem|API-MMAPI-Item-Hooks-BeforeDropItem]]
+- [[Hooks::BeforeGetTreasure|API-MMAPI-Item-Hooks-BeforeGetTreasure]]
+- [[Hooks::BeforeGiveItem|API-MMAPI-Item-Hooks-BeforeGiveItem]]
+- [[Hooks::BeforeUseItem|API-MMAPI-Item-Hooks-BeforeUseItem]]
+- [[SetBinValue|API-MMAPI-Item-SetBinValue]]
+- [[SetDamage|API-MMAPI-Item-SetDamage]]
+- [[SetStaminaModifier|API-MMAPI-Item-SetStaminaModifier]]
+- [[SetStoreValue|API-MMAPI-Item-SetStoreValue]]
+- [[UseItemContext|API-MMAPI-Item-UseItemContext]]
+
+</details>
+
+<details>
+<summary>MMAPI::Mail</summary>
+
+- [[Overview|API-MMAPI-Mail]]
+- [[Exists|API-MMAPI-Mail-Exists]]
+- [[SendMail|API-MMAPI-Mail-SendMail]]
+
+</details>
+
+<details>
+<summary>MMAPI::Object</summary>
+
+- [[Overview|API-MMAPI-Object]]
+- [[BeforeFurniturePlacedContext|API-MMAPI-Object-BeforeFurniturePlacedContext]]
+- [[Enable|API-MMAPI-Object-Enable]]
+- [[FurniturePlacedContext|API-MMAPI-Object-FurniturePlacedContext]]
+- [[GetCategoryIdFromInternalName|API-MMAPI-Object-GetCategoryIdFromInternalName]]
+- [[GetInternalName|API-MMAPI-Object-GetInternalName]]
+- [[Hooks::AfterFurniturePlaced|API-MMAPI-Object-Hooks-AfterFurniturePlaced]]
+- [[Hooks::AfterObjectErased|API-MMAPI-Object-Hooks-AfterObjectErased]]
+- [[Hooks::BeforeFurniturePlaced|API-MMAPI-Object-Hooks-BeforeFurniturePlaced]]
+- [[Hooks::BeforeNodeRendererSetSprite|API-MMAPI-Object-Hooks-BeforeNodeRendererSetSprite]]
+- [[NodeRendererSetSpriteContext|API-MMAPI-Object-NodeRendererSetSpriteContext]]
+- [[ObjectErasedContext|API-MMAPI-Object-ObjectErasedContext]]
+
+</details>
+
+<details>
+<summary>MMAPI::Recipe</summary>
+
+- [[Overview|API-MMAPI-Recipe]]
+- [[Enable|API-MMAPI-Recipe-Enable]]
+- [[GenerateInfusionsContext|API-MMAPI-Recipe-GenerateInfusionsContext]]
+- [[Hooks::AfterGenerateInfusions|API-MMAPI-Recipe-Hooks-AfterGenerateInfusions]]
+- [[IsUnlocked|API-MMAPI-Recipe-IsUnlocked]]
+- [[SetComponentCount|API-MMAPI-Recipe-SetComponentCount]]
+- [[SetComponentDuration|API-MMAPI-Recipe-SetComponentDuration]]
+- [[Unlock|API-MMAPI-Recipe-Unlock]]
+
+</details>
+
+<details>
+<summary>MMAPI::Renown</summary>
+
+- [[Overview|API-MMAPI-Renown]]
+
+</details>
 
 ### UI, Input, Text, And Low-Level Helpers
 
-- [MMAPI::Bark](API-MMAPI-Bark.md)
-- [MMAPI::Bug](API-MMAPI-Bug.md)
-- [MMAPI::Cosmetic](API-MMAPI-Cosmetic.md)
-- [MMAPI::Cutscene](API-MMAPI-Cutscene.md)
-- [MMAPI::Display](API-MMAPI-Display.md)
-- [MMAPI::Engine](API-MMAPI-Engine.md)
-- [MMAPI::Fish](API-MMAPI-Fish.md)
-- [MMAPI::Gossip](API-MMAPI-Gossip.md)
-- [MMAPI::Input](API-MMAPI-Input.md)
-- [MMAPI::Instance](API-MMAPI-Instance.md)
-- [MMAPI::Math](API-MMAPI-Math.md)
-- [MMAPI::T2](API-MMAPI-T2.md)
-- [MMAPI::Text](API-MMAPI-Text.md)
-- [MMAPI::ToolbarMenu](API-MMAPI-ToolbarMenu.md)
-- [MMAPI::Tutorial](API-MMAPI-Tutorial.md)
-- [MMAPI::VitalsMenu](API-MMAPI-VitalsMenu.md)
+<details>
+<summary>MMAPI::Bark</summary>
+
+- [[Overview|API-MMAPI-Bark]]
+- [[Emit|API-MMAPI-Bark-Emit]]
+- [[Enable|API-MMAPI-Bark-Enable]]
+- [[ForEachIcon|API-MMAPI-Bark-ForEachIcon]]
+- [[Icons|API-MMAPI-Bark-Icons]]
+
+</details>
+
+<details>
+<summary>MMAPI::Bug</summary>
+
+- [[Overview|API-MMAPI-Bug]]
+- [[BugSpawnContext|API-MMAPI-Bug-BugSpawnContext]]
+- [[Enable|API-MMAPI-Bug-Enable]]
+- [[Hooks::AfterBugSpawn|API-MMAPI-Bug-Hooks-AfterBugSpawn]]
+- [[Spawn|API-MMAPI-Bug-Spawn]]
+- [[SpawnCustom|API-MMAPI-Bug-SpawnCustom]]
+
+</details>
+
+<details>
+<summary>MMAPI::Cosmetic</summary>
+
+- [[Overview|API-MMAPI-Cosmetic]]
+- [[IsEquipped|API-MMAPI-Cosmetic-IsEquipped]]
+- [[IsUnlocked|API-MMAPI-Cosmetic-IsUnlocked]]
+- [[Unlock|API-MMAPI-Cosmetic-Unlock]]
+
+</details>
+
+<details>
+<summary>MMAPI::Cutscene</summary>
+
+- [[Overview|API-MMAPI-Cutscene]]
+- [[Enable|API-MMAPI-Cutscene-Enable]]
+
+</details>
+
+<details>
+<summary>MMAPI::Display</summary>
+
+- [[Overview|API-MMAPI-Display]]
+- [[DisplayResizeContext|API-MMAPI-Display-DisplayResizeContext]]
+- [[Enable|API-MMAPI-Display-Enable]]
+- [[Hooks::AfterDisplayResize|API-MMAPI-Display-Hooks-AfterDisplayResize]]
+- [[Hooks::AfterDrawGui|API-MMAPI-Display-Hooks-AfterDrawGui]]
+- [[Hooks::AfterHudShouldShow|API-MMAPI-Display-Hooks-AfterHudShouldShow]]
+- [[Hooks::BeforePlayHealVfx|API-MMAPI-Display-Hooks-BeforePlayHealVfx]]
+- [[Hooks::BeforeVertigoDrawWithColor|API-MMAPI-Display-Hooks-BeforeVertigoDrawWithColor]]
+- [[HudShouldShowContext|API-MMAPI-Display-HudShouldShowContext]]
+- [[PlayHealVfxContext|API-MMAPI-Display-PlayHealVfxContext]]
+- [[VertigoDrawWithColorContext|API-MMAPI-Display-VertigoDrawWithColorContext]]
+
+</details>
+
+<details>
+<summary>MMAPI::Engine</summary>
+
+- [[Overview|API-MMAPI-Engine]]
+- [[AssetGetIndex|API-MMAPI-Engine-AssetGetIndex]]
+- [[AudioIsPlaying|API-MMAPI-Engine-AudioIsPlaying]]
+- [[GetWindowHeight|API-MMAPI-Engine-GetWindowHeight]]
+- [[GetWindowWidth|API-MMAPI-Engine-GetWindowWidth]]
+- [[GlobalVariableExists|API-MMAPI-Engine-GlobalVariableExists]]
+- [[GlobalVariableGet|API-MMAPI-Engine-GlobalVariableGet]]
+- [[GlobalVariableSet|API-MMAPI-Engine-GlobalVariableSet]]
+- [[IsNumeric|API-MMAPI-Engine-IsNumeric]]
+- [[IsObject|API-MMAPI-Engine-IsObject]]
+- [[PlaySoundEffect|API-MMAPI-Engine-PlaySoundEffect]]
+- [[StopSoundEffect|API-MMAPI-Engine-StopSoundEffect]]
+- [[StructVariableExists|API-MMAPI-Engine-StructVariableExists]]
+- [[StructVariableGet|API-MMAPI-Engine-StructVariableGet]]
+- [[StructVariableRemove|API-MMAPI-Engine-StructVariableRemove]]
+- [[StructVariableSet|API-MMAPI-Engine-StructVariableSet]]
+
+</details>
+
+<details>
+<summary>MMAPI::Fish</summary>
+
+- [[Overview|API-MMAPI-Fish]]
+- [[Enable|API-MMAPI-Fish-Enable]]
+- [[Hooks::AfterDiveCelebration|API-MMAPI-Fish-Hooks-AfterDiveCelebration]]
+- [[Hooks::AfterFishCelebration|API-MMAPI-Fish-Hooks-AfterFishCelebration]]
+
+</details>
+
+<details>
+<summary>MMAPI::Gossip</summary>
+
+- [[Overview|API-MMAPI-Gossip]]
+- [[AfterGetSelectionsContext|API-MMAPI-Gossip-AfterGetSelectionsContext]]
+- [[Enable|API-MMAPI-Gossip-Enable]]
+- [[Hooks::AfterClose|API-MMAPI-Gossip-Hooks-AfterClose]]
+- [[Hooks::AfterGetSelections|API-MMAPI-Gossip-Hooks-AfterGetSelections]]
+
+</details>
+
+<details>
+<summary>MMAPI::Input</summary>
+
+- [[Overview|API-MMAPI-Input]]
+- [[CheckValueContext|API-MMAPI-Input-CheckValueContext]]
+- [[Enable|API-MMAPI-Input-Enable]]
+- [[GamepadButtonCheckPressed|API-MMAPI-Input-GamepadButtonCheckPressed]]
+- [[GamepadIsConnected|API-MMAPI-Input-GamepadIsConnected]]
+- [[GetFirstConnectedGamepadSlot|API-MMAPI-Input-GetFirstConnectedGamepadSlot]]
+- [[Hooks::AfterTakePress|API-MMAPI-Input-Hooks-AfterTakePress]]
+- [[Hooks::BeforeCheckValue|API-MMAPI-Input-Hooks-BeforeCheckValue]]
+- [[KeyboardCheckPressed|API-MMAPI-Input-KeyboardCheckPressed]]
+- [[TakePressContext|API-MMAPI-Input-TakePressContext]]
+
+</details>
+
+<details>
+<summary>MMAPI::Instance</summary>
+
+- [[Overview|API-MMAPI-Instance]]
+- [[AttemptInteractContext|API-MMAPI-Instance-AttemptInteractContext]]
+- [[Enable|API-MMAPI-Instance-Enable]]
+- [[Hooks::BeforeAttemptInteract|API-MMAPI-Instance-Hooks-BeforeAttemptInteract]]
+- [[Hooks::BeforeInteract|API-MMAPI-Instance-Hooks-BeforeInteract]]
+- [[Hooks::OnObjectCall|API-MMAPI-Instance-Hooks-OnObjectCall]]
+- [[InteractContext|API-MMAPI-Instance-InteractContext]]
+- [[IsNamed|API-MMAPI-Instance-IsNamed]]
+- [[Objects|API-MMAPI-Instance-Objects]]
+
+</details>
+
+<details>
+<summary>MMAPI::Math</summary>
+
+- [[Overview|API-MMAPI-Math]]
+
+</details>
+
+<details>
+<summary>MMAPI::T2</summary>
+
+- [[Overview|API-MMAPI-T2]]
+- [[Enable|API-MMAPI-T2-Enable]]
+- [[Read|API-MMAPI-T2-Read]]
+
+</details>
+
+<details>
+<summary>MMAPI::Text</summary>
+
+- [[Overview|API-MMAPI-Text]]
+- [[AfterLocalizedStringContext|API-MMAPI-Text-AfterLocalizedStringContext]]
+- [[CloseTextbox|API-MMAPI-Text-CloseTextbox]]
+- [[Enable|API-MMAPI-Text-Enable]]
+- [[GetLocalizedString|API-MMAPI-Text-GetLocalizedString]]
+- [[Hooks::AfterLocalizedString|API-MMAPI-Text-Hooks-AfterLocalizedString]]
+- [[Hooks::BeforeLocalizedString|API-MMAPI-Text-Hooks-BeforeLocalizedString]]
+- [[Hooks::BeforePlayConversation|API-MMAPI-Text-Hooks-BeforePlayConversation]]
+- [[Hooks::BeforePlayText|API-MMAPI-Text-Hooks-BeforePlayText]]
+- [[LocalizedStringContext|API-MMAPI-Text-LocalizedStringContext]]
+- [[PlayConversation|API-MMAPI-Text-PlayConversation]]
+- [[PlayConversationContext|API-MMAPI-Text-PlayConversationContext]]
+- [[PlayTextContext|API-MMAPI-Text-PlayTextContext]]
+
+</details>
+
+<details>
+<summary>MMAPI::ToolbarMenu</summary>
+
+- [[Overview|API-MMAPI-ToolbarMenu]]
+- [[Enable|API-MMAPI-ToolbarMenu-Enable]]
+- [[ForceUpdate|API-MMAPI-ToolbarMenu-ForceUpdate]]
+
+</details>
+
+<details>
+<summary>MMAPI::Tutorial</summary>
+
+- [[Overview|API-MMAPI-Tutorial]]
+- [[ForEachId|API-MMAPI-Tutorial-ForEachId]]
+
+</details>
+
+<details>
+<summary>MMAPI::VitalsMenu</summary>
+
+- [[Overview|API-MMAPI-VitalsMenu]]
+- [[Enable|API-MMAPI-VitalsMenu-Enable]]
+- [[SetHealth|API-MMAPI-VitalsMenu-SetHealth]]
+- [[SetMaxHealth|API-MMAPI-VitalsMenu-SetMaxHealth]]
+
+</details>
