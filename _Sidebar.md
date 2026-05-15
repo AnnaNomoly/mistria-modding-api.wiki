@@ -11,10 +11,10 @@
 ## API Reference
 
 <details>
-<summary>Setup And Shared State</summary>
+<summary><strong>Setup And Shared State</strong></summary>
 
 <details>
-<summary>MMAPI::Config</summary>
+<summary>&nbsp;&nbsp;MMAPI::Config</summary>
 
 - [[Overview|API-MMAPI-Config]]
 - [[GetConfigPath|API-MMAPI-Config-GetConfigPath]]
@@ -25,7 +25,7 @@
 </details>
 
 <details>
-<summary>MMAPI::CrossMod</summary>
+<summary>&nbsp;&nbsp;MMAPI::CrossMod</summary>
 
 - [[Overview|API-MMAPI-CrossMod]]
 - [[GetOrCreateMyStruct|API-MMAPI-CrossMod-GetOrCreateMyStruct]]
@@ -35,7 +35,7 @@
 </details>
 
 <details>
-<summary>MMAPI::Log</summary>
+<summary>&nbsp;&nbsp;MMAPI::Log</summary>
 
 - [[Overview|API-MMAPI-Log]]
 - [[Debug|API-MMAPI-Log-Debug]]
@@ -58,7 +58,7 @@
 </details>
 
 <details>
-<summary>MMAPI::ModSave</summary>
+<summary>&nbsp;&nbsp;MMAPI::ModSave</summary>
 
 - [[Overview|API-MMAPI-ModSave]]
 - [[Delete|API-MMAPI-ModSave-Delete]]
@@ -71,10 +71,10 @@
 </details>
 
 <details>
-<summary>Game Flow And World State</summary>
+<summary><strong>Game Flow And World State</strong></summary>
 
 <details>
-<summary>MMAPI::Anchor</summary>
+<summary>&nbsp;&nbsp;MMAPI::Anchor</summary>
 
 - [[Overview|API-MMAPI-Anchor]]
 - [[Enable|API-MMAPI-Anchor-Enable]]
@@ -83,7 +83,7 @@
 </details>
 
 <details>
-<summary>MMAPI::Calendar</summary>
+<summary>&nbsp;&nbsp;MMAPI::Calendar</summary>
 
 - [[Overview|API-MMAPI-Calendar]]
 - [[ClockUpdateContext|API-MMAPI-Calendar-ClockUpdateContext]]
@@ -110,7 +110,7 @@
 </details>
 
 <details>
-<summary>MMAPI::Dungeon</summary>
+<summary>&nbsp;&nbsp;MMAPI::Dungeon</summary>
 
 - [[Overview|API-MMAPI-Dungeon]]
 - [[DungeonRoomStartContext|API-MMAPI-Dungeon-DungeonRoomStartContext]]
@@ -127,7 +127,7 @@
 </details>
 
 <details>
-<summary>MMAPI::Game</summary>
+<summary>&nbsp;&nbsp;MMAPI::Game</summary>
 
 - [[Overview|API-MMAPI-Game]]
 - [[AfterStoreMenuAddItemContext|API-MMAPI-Game-AfterStoreMenuAddItemContext]]
@@ -166,7 +166,7 @@
 </details>
 
 <details>
-<summary>MMAPI::Location</summary>
+<summary>&nbsp;&nbsp;MMAPI::Location</summary>
 
 - [[Overview|API-MMAPI-Location]]
 - [[AfterGoToRoomContext|API-MMAPI-Location-AfterGoToRoomContext]]
@@ -191,7 +191,7 @@
 </details>
 
 <details>
-<summary>MMAPI::Room</summary>
+<summary>&nbsp;&nbsp;MMAPI::Room</summary>
 
 - [[Overview|API-MMAPI-Room]]
 - [[ContainsObject|API-MMAPI-Room-ContainsObject]]
@@ -203,7 +203,7 @@
 </details>
 
 <details>
-<summary>MMAPI::Weather</summary>
+<summary>&nbsp;&nbsp;MMAPI::Weather</summary>
 
 - [[Overview|API-MMAPI-Weather]]
 - [[AfterGetWeatherContext|API-MMAPI-Weather-AfterGetWeatherContext]]
@@ -224,10 +224,10 @@
 </details>
 
 <details>
-<summary>Player, Actors, And Progression</summary>
+<summary><strong>Player, Actors, And Progression</strong></summary>
 
 <details>
-<summary>MMAPI::Animal</summary>
+<summary>&nbsp;&nbsp;MMAPI::Animal</summary>
 
 - [[Overview|API-MMAPI-Animal]]
 - [[Enable|API-MMAPI-Animal-Enable]]
@@ -256,7 +256,7 @@
 </details>
 
 <details>
-<summary>MMAPI::Damage</summary>
+<summary>&nbsp;&nbsp;MMAPI::Damage</summary>
 
 - [[Overview|API-MMAPI-Damage]]
 - [[AfterDamageContext|API-MMAPI-Damage-AfterDamageContext]]
@@ -268,7 +268,7 @@
 </details>
 
 <details>
-<summary>MMAPI::Monster</summary>
+<summary>&nbsp;&nbsp;MMAPI::Monster</summary>
 
 - [[Overview|API-MMAPI-Monster]]
 - [[Categories|API-MMAPI-Monster-Categories]]
@@ -300,7 +300,7 @@
 </details>
 
 <details>
-<summary>MMAPI::NPC</summary>
+<summary>&nbsp;&nbsp;MMAPI::NPC</summary>
 
 - [[Overview|API-MMAPI-NPC]]
 - [[Enable|API-MMAPI-NPC-Enable]]
@@ -330,7 +330,7 @@
 </details>
 
 <details>
-<summary>MMAPI::Perk</summary>
+<summary>&nbsp;&nbsp;MMAPI::Perk</summary>
 
 - [[Overview|API-MMAPI-Perk]]
 - [[Enable|API-MMAPI-Perk-Enable]]
@@ -341,7 +341,7 @@
 </details>
 
 <details>
-<summary>MMAPI::Player</summary>
+<summary>&nbsp;&nbsp;MMAPI::Player</summary>
 
 - [[Overview|API-MMAPI-Player]]
 - [[AfterHealthChangeContext|API-MMAPI-Player-AfterHealthChangeContext]]
@@ -410,7 +410,7 @@
 </details>
 
 <details>
-<summary>MMAPI::Skill</summary>
+<summary>&nbsp;&nbsp;MMAPI::Skill</summary>
 
 - [[Overview|API-MMAPI-Skill]]
 - [[Enable|API-MMAPI-Skill-Enable]]
@@ -421,7 +421,7 @@
 </details>
 
 <details>
-<summary>MMAPI::Spell</summary>
+<summary>&nbsp;&nbsp;MMAPI::Spell</summary>
 
 - [[Overview|API-MMAPI-Spell]]
 - [[AfterSpellCastContext|API-MMAPI-Spell-AfterSpellCastContext]]
@@ -441,7 +441,7 @@
 </details>
 
 <details>
-<summary>MMAPI::StatusEffect</summary>
+<summary>&nbsp;&nbsp;MMAPI::StatusEffect</summary>
 
 - [[Overview|API-MMAPI-StatusEffect]]
 - [[Cancel|API-MMAPI-StatusEffect-Cancel]]
@@ -464,10 +464,10 @@
 </details>
 
 <details>
-<summary>Items, Crafting, And Objects</summary>
+<summary><strong>Items, Crafting, And Objects</strong></summary>
 
 <details>
-<summary>MMAPI::Archaeology</summary>
+<summary>&nbsp;&nbsp;MMAPI::Archaeology</summary>
 
 - [[Overview|API-MMAPI-Archaeology]]
 - [[AfterChooseRandomArtifactContext|API-MMAPI-Archaeology-AfterChooseRandomArtifactContext]]
@@ -477,7 +477,7 @@
 </details>
 
 <details>
-<summary>MMAPI::Crafting</summary>
+<summary>&nbsp;&nbsp;MMAPI::Crafting</summary>
 
 - [[Overview|API-MMAPI-Crafting]]
 - [[AfterCheckItemCraftableContext|API-MMAPI-Crafting-AfterCheckItemCraftableContext]]
@@ -497,7 +497,7 @@
 </details>
 
 <details>
-<summary>MMAPI::Equipment</summary>
+<summary>&nbsp;&nbsp;MMAPI::Equipment</summary>
 
 - [[Overview|API-MMAPI-Equipment]]
 - [[Enable|API-MMAPI-Equipment-Enable]]
@@ -510,7 +510,7 @@
 </details>
 
 <details>
-<summary>MMAPI::Infusion</summary>
+<summary>&nbsp;&nbsp;MMAPI::Infusion</summary>
 
 - [[Overview|API-MMAPI-Infusion]]
 - [[ForEachId|API-MMAPI-Infusion-ForEachId]]
@@ -520,7 +520,7 @@
 </details>
 
 <details>
-<summary>MMAPI::Inventory</summary>
+<summary>&nbsp;&nbsp;MMAPI::Inventory</summary>
 
 - [[Overview|API-MMAPI-Inventory]]
 - [[AfterSlotDrainContext|API-MMAPI-Inventory-AfterSlotDrainContext]]
@@ -534,7 +534,7 @@
 </details>
 
 <details>
-<summary>MMAPI::Item</summary>
+<summary>&nbsp;&nbsp;MMAPI::Item</summary>
 
 - [[Overview|API-MMAPI-Item]]
 - [[CreateItemPrototypesContext|API-MMAPI-Item-CreateItemPrototypesContext]]
@@ -585,7 +585,7 @@
 </details>
 
 <details>
-<summary>MMAPI::Mail</summary>
+<summary>&nbsp;&nbsp;MMAPI::Mail</summary>
 
 - [[Overview|API-MMAPI-Mail]]
 - [[Exists|API-MMAPI-Mail-Exists]]
@@ -594,7 +594,7 @@
 </details>
 
 <details>
-<summary>MMAPI::Object</summary>
+<summary>&nbsp;&nbsp;MMAPI::Object</summary>
 
 - [[Overview|API-MMAPI-Object]]
 - [[BeforeFurniturePlacedContext|API-MMAPI-Object-BeforeFurniturePlacedContext]]
@@ -625,7 +625,7 @@
 </details>
 
 <details>
-<summary>MMAPI::Recipe</summary>
+<summary>&nbsp;&nbsp;MMAPI::Recipe</summary>
 
 - [[Overview|API-MMAPI-Recipe]]
 - [[Enable|API-MMAPI-Recipe-Enable]]
@@ -640,7 +640,7 @@
 </details>
 
 <details>
-<summary>MMAPI::Renown</summary>
+<summary>&nbsp;&nbsp;MMAPI::Renown</summary>
 
 - [[Overview|API-MMAPI-Renown]]
 - [[GetCurrentLevel|API-MMAPI-Renown-GetCurrentLevel]]
@@ -653,10 +653,10 @@
 </details>
 
 <details>
-<summary>UI, Text, And Presentation</summary>
+<summary><strong>UI, Text, And Presentation</strong></summary>
 
 <details>
-<summary>MMAPI::Bark</summary>
+<summary>&nbsp;&nbsp;MMAPI::Bark</summary>
 
 - [[Overview|API-MMAPI-Bark]]
 - [[Emit|API-MMAPI-Bark-Emit]]
@@ -667,7 +667,7 @@
 </details>
 
 <details>
-<summary>MMAPI::Cosmetic</summary>
+<summary>&nbsp;&nbsp;MMAPI::Cosmetic</summary>
 
 - [[Overview|API-MMAPI-Cosmetic]]
 - [[ForEachCosmetic|API-MMAPI-Cosmetic-ForEachCosmetic]]
@@ -678,7 +678,7 @@
 </details>
 
 <details>
-<summary>MMAPI::Cutscene</summary>
+<summary>&nbsp;&nbsp;MMAPI::Cutscene</summary>
 
 - [[Overview|API-MMAPI-Cutscene]]
 - [[Enable|API-MMAPI-Cutscene-Enable]]
@@ -687,7 +687,7 @@
 </details>
 
 <details>
-<summary>MMAPI::Display</summary>
+<summary>&nbsp;&nbsp;MMAPI::Display</summary>
 
 - [[Overview|API-MMAPI-Display]]
 - [[DisplayResizeContext|API-MMAPI-Display-DisplayResizeContext]]
@@ -704,7 +704,7 @@
 </details>
 
 <details>
-<summary>MMAPI::Gossip</summary>
+<summary>&nbsp;&nbsp;MMAPI::Gossip</summary>
 
 - [[Overview|API-MMAPI-Gossip]]
 - [[AfterGetSelectionsContext|API-MMAPI-Gossip-AfterGetSelectionsContext]]
@@ -717,7 +717,7 @@
 </details>
 
 <details>
-<summary>MMAPI::Text</summary>
+<summary>&nbsp;&nbsp;MMAPI::Text</summary>
 
 - [[Overview|API-MMAPI-Text]]
 - [[AfterLocalizedStringContext|API-MMAPI-Text-AfterLocalizedStringContext]]
@@ -736,7 +736,7 @@
 </details>
 
 <details>
-<summary>MMAPI::ToolbarMenu</summary>
+<summary>&nbsp;&nbsp;MMAPI::ToolbarMenu</summary>
 
 - [[Overview|API-MMAPI-ToolbarMenu]]
 - [[Enable|API-MMAPI-ToolbarMenu-Enable]]
@@ -745,7 +745,7 @@
 </details>
 
 <details>
-<summary>MMAPI::Tutorial</summary>
+<summary>&nbsp;&nbsp;MMAPI::Tutorial</summary>
 
 - [[Overview|API-MMAPI-Tutorial]]
 - [[ForEachId|API-MMAPI-Tutorial-ForEachId]]
@@ -757,7 +757,7 @@
 </details>
 
 <details>
-<summary>MMAPI::VitalsMenu</summary>
+<summary>&nbsp;&nbsp;MMAPI::VitalsMenu</summary>
 
 - [[Overview|API-MMAPI-VitalsMenu]]
 - [[Enable|API-MMAPI-VitalsMenu-Enable]]
@@ -769,10 +769,10 @@
 </details>
 
 <details>
-<summary>World Objects And Encounters</summary>
+<summary><strong>World Objects And Encounters</strong></summary>
 
 <details>
-<summary>MMAPI::Bug</summary>
+<summary>&nbsp;&nbsp;MMAPI::Bug</summary>
 
 - [[Overview|API-MMAPI-Bug]]
 - [[BugSpawnContext|API-MMAPI-Bug-BugSpawnContext]]
@@ -784,7 +784,7 @@
 </details>
 
 <details>
-<summary>MMAPI::Fish</summary>
+<summary>&nbsp;&nbsp;MMAPI::Fish</summary>
 
 - [[Overview|API-MMAPI-Fish]]
 - [[Enable|API-MMAPI-Fish-Enable]]
@@ -794,7 +794,7 @@
 </details>
 
 <details>
-<summary>MMAPI::Instance</summary>
+<summary>&nbsp;&nbsp;MMAPI::Instance</summary>
 
 - [[Overview|API-MMAPI-Instance]]
 - [[AttemptInteractContext|API-MMAPI-Instance-AttemptInteractContext]]
@@ -811,10 +811,10 @@
 </details>
 
 <details>
-<summary>Input And Low-Level Helpers</summary>
+<summary><strong>Input And Low-Level Helpers</strong></summary>
 
 <details>
-<summary>MMAPI::Engine</summary>
+<summary>&nbsp;&nbsp;MMAPI::Engine</summary>
 
 - [[Overview|API-MMAPI-Engine]]
 - [[AssetGetIndex|API-MMAPI-Engine-AssetGetIndex]]
@@ -847,7 +847,7 @@
 </details>
 
 <details>
-<summary>MMAPI::Input</summary>
+<summary>&nbsp;&nbsp;MMAPI::Input</summary>
 
 - [[Overview|API-MMAPI-Input]]
 - [[Actions|API-MMAPI-Input-Actions]]
@@ -870,7 +870,7 @@
 </details>
 
 <details>
-<summary>MMAPI::Math</summary>
+<summary>&nbsp;&nbsp;MMAPI::Math</summary>
 
 - [[Overview|API-MMAPI-Math]]
 - [[GetDistance|API-MMAPI-Math-GetDistance]]
@@ -878,7 +878,7 @@
 </details>
 
 <details>
-<summary>MMAPI::T2</summary>
+<summary>&nbsp;&nbsp;MMAPI::T2</summary>
 
 - [[Overview|API-MMAPI-T2]]
 - [[Enable|API-MMAPI-T2-Enable]]
