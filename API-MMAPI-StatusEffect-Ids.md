@@ -58,13 +58,11 @@ Pass an `Ids` value to status effect functions instead of using the internal num
 
 ```cpp
 MMAPI::StatusEffect::RegisterPersistent(
-    MMAPI::StatusEffect::Ids::FireSword,
-    1.25
+    MMAPI::StatusEffect::Ids::FireSword
 );
 
 MMAPI::StatusEffect::RegisterForDuration(
     MMAPI::StatusEffect::Ids::MineTime,
-    2.0,
     900
 );
 
