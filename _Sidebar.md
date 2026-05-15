@@ -530,7 +530,7 @@
 
 </details>
 
-### UI, Input, Text, And Low-Level Helpers
+### UI, Text, And Presentation
 
 <details>
 <summary>MMAPI::Bark</summary>
@@ -540,18 +540,6 @@
 - [[Enable|API-MMAPI-Bark-Enable]]
 - [[ForEachIcon|API-MMAPI-Bark-ForEachIcon]]
 - [[Icons|API-MMAPI-Bark-Icons]]
-
-</details>
-
-<details>
-<summary>MMAPI::Bug</summary>
-
-- [[Overview|API-MMAPI-Bug]]
-- [[BugSpawnContext|API-MMAPI-Bug-BugSpawnContext]]
-- [[Enable|API-MMAPI-Bug-Enable]]
-- [[Hooks::AfterBugSpawn|API-MMAPI-Bug-Hooks-AfterBugSpawn]]
-- [[Spawn|API-MMAPI-Bug-Spawn]]
-- [[SpawnCustom|API-MMAPI-Bug-SpawnCustom]]
 
 </details>
 
@@ -591,38 +579,6 @@
 </details>
 
 <details>
-<summary>MMAPI::Engine</summary>
-
-- [[Overview|API-MMAPI-Engine]]
-- [[AssetGetIndex|API-MMAPI-Engine-AssetGetIndex]]
-- [[AudioIsPlaying|API-MMAPI-Engine-AudioIsPlaying]]
-- [[GetWindowHeight|API-MMAPI-Engine-GetWindowHeight]]
-- [[GetWindowWidth|API-MMAPI-Engine-GetWindowWidth]]
-- [[GlobalVariableExists|API-MMAPI-Engine-GlobalVariableExists]]
-- [[GlobalVariableGet|API-MMAPI-Engine-GlobalVariableGet]]
-- [[GlobalVariableSet|API-MMAPI-Engine-GlobalVariableSet]]
-- [[IsNumeric|API-MMAPI-Engine-IsNumeric]]
-- [[IsObject|API-MMAPI-Engine-IsObject]]
-- [[PlaySoundEffect|API-MMAPI-Engine-PlaySoundEffect]]
-- [[StopSoundEffect|API-MMAPI-Engine-StopSoundEffect]]
-- [[StructVariableExists|API-MMAPI-Engine-StructVariableExists]]
-- [[StructVariableGet|API-MMAPI-Engine-StructVariableGet]]
-- [[StructVariableRemove|API-MMAPI-Engine-StructVariableRemove]]
-- [[StructVariableSet|API-MMAPI-Engine-StructVariableSet]]
-
-</details>
-
-<details>
-<summary>MMAPI::Fish</summary>
-
-- [[Overview|API-MMAPI-Fish]]
-- [[Enable|API-MMAPI-Fish-Enable]]
-- [[Hooks::AfterDiveCelebration|API-MMAPI-Fish-Hooks-AfterDiveCelebration]]
-- [[Hooks::AfterFishCelebration|API-MMAPI-Fish-Hooks-AfterFishCelebration]]
-
-</details>
-
-<details>
 <summary>MMAPI::Gossip</summary>
 
 - [[Overview|API-MMAPI-Gossip]]
@@ -630,53 +586,6 @@
 - [[Enable|API-MMAPI-Gossip-Enable]]
 - [[Hooks::AfterClose|API-MMAPI-Gossip-Hooks-AfterClose]]
 - [[Hooks::AfterGetSelections|API-MMAPI-Gossip-Hooks-AfterGetSelections]]
-
-</details>
-
-<details>
-<summary>MMAPI::Input</summary>
-
-- [[Overview|API-MMAPI-Input]]
-- [[CheckValueContext|API-MMAPI-Input-CheckValueContext]]
-- [[Enable|API-MMAPI-Input-Enable]]
-- [[GamepadButtonCheckPressed|API-MMAPI-Input-GamepadButtonCheckPressed]]
-- [[GamepadIsConnected|API-MMAPI-Input-GamepadIsConnected]]
-- [[GetFirstConnectedGamepadSlot|API-MMAPI-Input-GetFirstConnectedGamepadSlot]]
-- [[Hooks::AfterTakePress|API-MMAPI-Input-Hooks-AfterTakePress]]
-- [[Hooks::BeforeCheckValue|API-MMAPI-Input-Hooks-BeforeCheckValue]]
-- [[KeyboardCheckPressed|API-MMAPI-Input-KeyboardCheckPressed]]
-- [[TakePressContext|API-MMAPI-Input-TakePressContext]]
-
-</details>
-
-<details>
-<summary>MMAPI::Instance</summary>
-
-- [[Overview|API-MMAPI-Instance]]
-- [[AttemptInteractContext|API-MMAPI-Instance-AttemptInteractContext]]
-- [[Enable|API-MMAPI-Instance-Enable]]
-- [[Hooks::BeforeAttemptInteract|API-MMAPI-Instance-Hooks-BeforeAttemptInteract]]
-- [[Hooks::BeforeInteract|API-MMAPI-Instance-Hooks-BeforeInteract]]
-- [[Hooks::OnObjectCall|API-MMAPI-Instance-Hooks-OnObjectCall]]
-- [[InteractContext|API-MMAPI-Instance-InteractContext]]
-- [[IsNamed|API-MMAPI-Instance-IsNamed]]
-- [[Objects|API-MMAPI-Instance-Objects]]
-
-</details>
-
-<details>
-<summary>MMAPI::Math</summary>
-
-- [[Overview|API-MMAPI-Math]]
-
-</details>
-
-<details>
-<summary>MMAPI::T2</summary>
-
-- [[Overview|API-MMAPI-T2]]
-- [[Enable|API-MMAPI-T2-Enable]]
-- [[Read|API-MMAPI-T2-Read]]
 
 </details>
 
@@ -723,5 +632,100 @@
 - [[Enable|API-MMAPI-VitalsMenu-Enable]]
 - [[SetHealth|API-MMAPI-VitalsMenu-SetHealth]]
 - [[SetMaxHealth|API-MMAPI-VitalsMenu-SetMaxHealth]]
+
+</details>
+
+### World Objects And Encounters
+
+<details>
+<summary>MMAPI::Bug</summary>
+
+- [[Overview|API-MMAPI-Bug]]
+- [[BugSpawnContext|API-MMAPI-Bug-BugSpawnContext]]
+- [[Enable|API-MMAPI-Bug-Enable]]
+- [[Hooks::AfterBugSpawn|API-MMAPI-Bug-Hooks-AfterBugSpawn]]
+- [[Spawn|API-MMAPI-Bug-Spawn]]
+- [[SpawnCustom|API-MMAPI-Bug-SpawnCustom]]
+
+</details>
+
+<details>
+<summary>MMAPI::Fish</summary>
+
+- [[Overview|API-MMAPI-Fish]]
+- [[Enable|API-MMAPI-Fish-Enable]]
+- [[Hooks::AfterDiveCelebration|API-MMAPI-Fish-Hooks-AfterDiveCelebration]]
+- [[Hooks::AfterFishCelebration|API-MMAPI-Fish-Hooks-AfterFishCelebration]]
+
+</details>
+
+<details>
+<summary>MMAPI::Instance</summary>
+
+- [[Overview|API-MMAPI-Instance]]
+- [[AttemptInteractContext|API-MMAPI-Instance-AttemptInteractContext]]
+- [[Enable|API-MMAPI-Instance-Enable]]
+- [[Hooks::BeforeAttemptInteract|API-MMAPI-Instance-Hooks-BeforeAttemptInteract]]
+- [[Hooks::BeforeInteract|API-MMAPI-Instance-Hooks-BeforeInteract]]
+- [[Hooks::OnObjectCall|API-MMAPI-Instance-Hooks-OnObjectCall]]
+- [[InteractContext|API-MMAPI-Instance-InteractContext]]
+- [[IsNamed|API-MMAPI-Instance-IsNamed]]
+- [[Objects|API-MMAPI-Instance-Objects]]
+
+</details>
+
+### Input And Low-Level Helpers
+
+<details>
+<summary>MMAPI::Engine</summary>
+
+- [[Overview|API-MMAPI-Engine]]
+- [[AssetGetIndex|API-MMAPI-Engine-AssetGetIndex]]
+- [[AudioIsPlaying|API-MMAPI-Engine-AudioIsPlaying]]
+- [[GetWindowHeight|API-MMAPI-Engine-GetWindowHeight]]
+- [[GetWindowWidth|API-MMAPI-Engine-GetWindowWidth]]
+- [[GlobalVariableExists|API-MMAPI-Engine-GlobalVariableExists]]
+- [[GlobalVariableGet|API-MMAPI-Engine-GlobalVariableGet]]
+- [[GlobalVariableSet|API-MMAPI-Engine-GlobalVariableSet]]
+- [[IsNumeric|API-MMAPI-Engine-IsNumeric]]
+- [[IsObject|API-MMAPI-Engine-IsObject]]
+- [[PlaySoundEffect|API-MMAPI-Engine-PlaySoundEffect]]
+- [[StopSoundEffect|API-MMAPI-Engine-StopSoundEffect]]
+- [[StructVariableExists|API-MMAPI-Engine-StructVariableExists]]
+- [[StructVariableGet|API-MMAPI-Engine-StructVariableGet]]
+- [[StructVariableRemove|API-MMAPI-Engine-StructVariableRemove]]
+- [[StructVariableSet|API-MMAPI-Engine-StructVariableSet]]
+
+</details>
+
+<details>
+<summary>MMAPI::Input</summary>
+
+- [[Overview|API-MMAPI-Input]]
+- [[CheckValueContext|API-MMAPI-Input-CheckValueContext]]
+- [[Enable|API-MMAPI-Input-Enable]]
+- [[GamepadButtonCheckPressed|API-MMAPI-Input-GamepadButtonCheckPressed]]
+- [[GamepadIsConnected|API-MMAPI-Input-GamepadIsConnected]]
+- [[GetFirstConnectedGamepadSlot|API-MMAPI-Input-GetFirstConnectedGamepadSlot]]
+- [[Hooks::AfterTakePress|API-MMAPI-Input-Hooks-AfterTakePress]]
+- [[Hooks::BeforeCheckValue|API-MMAPI-Input-Hooks-BeforeCheckValue]]
+- [[KeyboardCheckPressed|API-MMAPI-Input-KeyboardCheckPressed]]
+- [[TakePressContext|API-MMAPI-Input-TakePressContext]]
+
+</details>
+
+<details>
+<summary>MMAPI::Math</summary>
+
+- [[Overview|API-MMAPI-Math]]
+
+</details>
+
+<details>
+<summary>MMAPI::T2</summary>
+
+- [[Overview|API-MMAPI-T2]]
+- [[Enable|API-MMAPI-T2-Enable]]
+- [[Read|API-MMAPI-T2-Read]]
 
 </details>
