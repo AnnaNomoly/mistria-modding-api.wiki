@@ -1,0 +1,30 @@
+# API: MMAPI::Monster::States::Mite
+
+Namespace: [[MMAPI::Monster|API-MMAPI-Monster]]
+
+Represents states for mite-category monsters.
+
+## Syntax
+
+```cpp
+enum class Mite : int
+{
+    Idle,
+    Walk,
+    Windup,
+    Attack,
+    Tired,
+    Flee,
+    Hurt,
+    Dying
+};
+```
+
+## Usage
+
+```cpp
+if (MMAPI::Monster::IsInState(monster, MMAPI::Monster::States::Mite::Flee))
+{
+    MMAPI::Log::Info("Mite is fleeing.");
+}
+```

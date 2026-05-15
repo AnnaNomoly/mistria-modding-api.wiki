@@ -1,0 +1,30 @@
+# API: MMAPI::NPC::IsGiftable
+
+Namespace: [[MMAPI::NPC|API-MMAPI-NPC]]
+
+Returns whether an NPC can currently receive a gift today.
+
+## Syntax
+
+```cpp
+bool IsGiftable(MMAPI::NPC::Ids npc);
+```
+
+## Parameters
+
+#### npc
+
+The NPC to check.
+
+## Usage
+
+```cpp
+if (MMAPI::NPC::IsGiftable(MMAPI::NPC::Ids::Adeline))
+{
+    MMAPI::Log::Info("Adeline can receive a gift.");
+}
+```
+
+## Return Value
+
+`true` if the NPC's `gift_flag` is set; otherwise `false`.

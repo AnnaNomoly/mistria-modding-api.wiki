@@ -34,14 +34,18 @@ Call `MMAPI::NPC::Enable()` before using helpers that depend on live game state.
 
 - [[MMAPI::NPC::ForEachId|API-MMAPI-NPC-ForEachId]]
 - [[MMAPI::NPC::GetData|API-MMAPI-NPC-GetData]]
+- [[MMAPI::NPC::GetHeartLevel|API-MMAPI-NPC-GetHeartLevel]]
 - [[MMAPI::NPC::GetHeartPoints|API-MMAPI-NPC-GetHeartPoints]]
 - [[MMAPI::NPC::GetId|API-MMAPI-NPC-GetId]]
+- [[MMAPI::NPC::GetInternalName|API-MMAPI-NPC-GetInternalName]]
 - [[MMAPI::NPC::GetLikedGifts|API-MMAPI-NPC-GetLikedGifts]]
 - [[MMAPI::NPC::GetLovedGifts|API-MMAPI-NPC-GetLovedGifts]]
+- [[MMAPI::NPC::IsGiftable|API-MMAPI-NPC-IsGiftable]]
 - [[MMAPI::NPC::KnowsGiftPreference|API-MMAPI-NPC-KnowsGiftPreference]]
 - [[MMAPI::NPC::LearnGiftPreference|API-MMAPI-NPC-LearnGiftPreference]]
 - [[MMAPI::NPC::LikesGift|API-MMAPI-NPC-LikesGift]]
 - [[MMAPI::NPC::LovesGift|API-MMAPI-NPC-LovesGift]]
 - [[MMAPI::NPC::ModifyHeartPoints|API-MMAPI-NPC-ModifyHeartPoints]]
 - [[MMAPI::NPC::SetHeartPoints|API-MMAPI-NPC-SetHeartPoints]]
+- [[MMAPI::NPC::TryFromInternalName|API-MMAPI-NPC-TryFromInternalName]]
 

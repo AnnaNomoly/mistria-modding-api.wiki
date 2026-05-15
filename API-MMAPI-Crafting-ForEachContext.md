@@ -27,3 +27,5 @@ MMAPI::Crafting::ForEachContext([](MMAPI::Crafting::Context context) {
 ## Notes
 
 The iteration order follows the enum values and the game's `__recipe_context__` array.
+
+`MMAPI::Crafting::ContextCount` is the total number of `Context` values and can be used directly when manual iteration is preferred.

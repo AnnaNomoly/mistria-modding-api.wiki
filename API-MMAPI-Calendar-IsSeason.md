@@ -1,0 +1,33 @@
+# API: MMAPI::Calendar::IsSeason
+
+Namespace: [[MMAPI::Calendar|API-MMAPI-Calendar]]
+
+Returns whether the current season matches a specific season.
+
+## Syntax
+
+```cpp
+bool IsSeason(MMAPI::Calendar::Seasons season);
+```
+
+## Parameters
+
+#### season
+
+The season to compare against.
+
+## Usage
+
+```cpp
+if (MMAPI::Calendar::IsSeason(MMAPI::Calendar::Seasons::Fall))
+{
+    MMAPI::Log::Info("It is fall.");
+}
+```
+
+> [!IMPORTANT]
+> Requires [[MMAPI::Calendar::Enable|API-MMAPI-Calendar-Enable]] to have been called.
+
+## Return Value
+
+`true` if the current season matches `season`; otherwise `false`.

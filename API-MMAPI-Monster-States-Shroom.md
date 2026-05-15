@@ -1,0 +1,34 @@
+# API: MMAPI::Monster::States::Shroom
+
+Namespace: [[MMAPI::Monster|API-MMAPI-Monster]]
+
+Represents states for shroom-category monsters.
+
+## Syntax
+
+```cpp
+enum class Shroom : int
+{
+    Idle,
+    Acknowledgment,
+    Walk,
+    WindupSlide,
+    Windup,
+    Attack,
+    Tired,
+    Shell,
+    Wiggle,
+    WiggleExit,
+    Dying,
+    Explode
+};
+```
+
+## Usage
+
+```cpp
+if (MMAPI::Monster::IsInState(monster, MMAPI::Monster::States::Shroom::Attack))
+{
+    MMAPI::Log::Info("Shroom is attacking.");
+}
+```

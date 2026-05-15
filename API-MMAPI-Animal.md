@@ -31,6 +31,7 @@ Call `MMAPI::Animal::Enable()` before using helpers that depend on live game sta
 
 ### Functions
 
+- [[MMAPI::Animal::ForEachAnimal|API-MMAPI-Animal-ForEachAnimal]]
 - [[MMAPI::Animal::ForEachXpValue|API-MMAPI-Animal-ForEachXpValue]]
 - [[MMAPI::Animal::GetAllAnimals|API-MMAPI-Animal-GetAllAnimals]]
 - [[MMAPI::Animal::GetAnimalCount|API-MMAPI-Animal-GetAnimalCount]]

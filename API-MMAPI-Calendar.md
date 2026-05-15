@@ -21,6 +21,8 @@ Call `MMAPI::Calendar::Enable()` before using helpers that depend on live game s
 ### Types And Contexts
 
 - [[MMAPI::Calendar::ClockUpdateContext|API-MMAPI-Calendar-ClockUpdateContext]]
+- [[MMAPI::Calendar::Seasons|API-MMAPI-Calendar-Seasons]]
+- [[MMAPI::Calendar::Weekdays|API-MMAPI-Calendar-Weekdays]]
 
 ### Hooks
 
@@ -31,5 +33,16 @@ Call `MMAPI::Calendar::Enable()` before using helpers that depend on live game s
 
 - [[MMAPI::Calendar::ForEachSeason|API-MMAPI-Calendar-ForEachSeason]]
 - [[MMAPI::Calendar::ForEachWeekday|API-MMAPI-Calendar-ForEachWeekday]]
+- [[MMAPI::Calendar::GetDay|API-MMAPI-Calendar-GetDay]]
 - [[MMAPI::Calendar::GetUnifiedTime|API-MMAPI-Calendar-GetUnifiedTime]]
+- [[MMAPI::Calendar::GetYear|API-MMAPI-Calendar-GetYear]]
+- [[MMAPI::Calendar::IsDay|API-MMAPI-Calendar-IsDay]]
+- [[MMAPI::Calendar::IsInTimeRange|API-MMAPI-Calendar-IsInTimeRange]]
+- [[MMAPI::Calendar::IsNight|API-MMAPI-Calendar-IsNight]]
+- [[MMAPI::Calendar::IsSeason|API-MMAPI-Calendar-IsSeason]]
+- [[MMAPI::Calendar::IsWeekday|API-MMAPI-Calendar-IsWeekday]]
+- [[MMAPI::Calendar::TryGetSeason|API-MMAPI-Calendar-TryGetSeason]]
+- [[MMAPI::Calendar::TryGetWeekday|API-MMAPI-Calendar-TryGetWeekday]]
+- [[MMAPI::Calendar::TrySeasonFromInternalName|API-MMAPI-Calendar-TrySeasonFromInternalName]]
+- [[MMAPI::Calendar::TryWeekdayFromInternalName|API-MMAPI-Calendar-TryWeekdayFromInternalName]]
 

@@ -1,0 +1,37 @@
+# API: MMAPI::Calendar::TryGetWeekday
+
+Namespace: [[MMAPI::Calendar|API-MMAPI-Calendar]]
+
+Gets the current weekday.
+
+## Syntax
+
+```cpp
+bool TryGetWeekday(MMAPI::Calendar::Weekdays& weekday);
+```
+
+## Parameters
+
+#### weekday
+
+Receives the current weekday when the call succeeds.
+
+## Usage
+
+```cpp
+MMAPI::Calendar::Weekdays weekday;
+if (MMAPI::Calendar::TryGetWeekday(weekday))
+{
+    if (weekday == MMAPI::Calendar::Weekdays::Saturday)
+    {
+        MMAPI::Log::Info("Weekend.");
+    }
+}
+```
+
+> [!IMPORTANT]
+> Requires [[MMAPI::Calendar::Enable|API-MMAPI-Calendar-Enable]] to have been called.
+
+## Return Value
+
+`true` if the weekday was resolved; otherwise `false`.

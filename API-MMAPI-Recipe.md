@@ -28,6 +28,7 @@ Call `MMAPI::Recipe::Enable()` before using helpers that depend on live game sta
 
 ### Functions
 
+- [[MMAPI::Recipe::ForEachComponent|API-MMAPI-Recipe-ForEachComponent]]
 - [[MMAPI::Recipe::IsUnlocked|API-MMAPI-Recipe-IsUnlocked]]
 - [[MMAPI::Recipe::SetComponentCount|API-MMAPI-Recipe-SetComponentCount]]
 - [[MMAPI::Recipe::SetComponentDuration|API-MMAPI-Recipe-SetComponentDuration]]

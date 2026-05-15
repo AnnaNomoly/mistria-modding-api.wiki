@@ -1,0 +1,30 @@
+# API: MMAPI::Monster::States::Enchantern
+
+Namespace: [[MMAPI::Monster|API-MMAPI-Monster]]
+
+Represents states for enchantern-category monsters.
+
+## Syntax
+
+```cpp
+enum class Enchantern : int
+{
+    Idle,
+    Acknowledgment,
+    FlickerOn,
+    Charge,
+    Flee,
+    GoHome,
+    Hurt,
+    Dying
+};
+```
+
+## Usage
+
+```cpp
+if (MMAPI::Monster::IsInState(monster, MMAPI::Monster::States::Enchantern::Charge))
+{
+    MMAPI::Log::Info("Enchantern is charging.");
+}
+```

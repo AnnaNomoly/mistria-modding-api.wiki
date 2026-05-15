@@ -1,0 +1,30 @@
+# API: MMAPI::Player::SetCardinal
+
+Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+
+Sets Ari's cardinal direction.
+
+## Syntax
+
+```cpp
+void SetCardinal(MMAPI::Player::Cardinal cardinal);
+```
+
+## Parameters
+
+#### cardinal
+
+The cardinal direction to set.
+
+## Usage
+
+```cpp
+MMAPI::Player::SetCardinal(MMAPI::Player::Cardinal::South);
+```
+
+> [!IMPORTANT]
+> Requires [[MMAPI::Player::Enable|API-MMAPI-Player-Enable]] to have been called and a live `obj_ari` instance to have been observed.
+
+## Notes
+
+This changes the discrete direction field used by the game for attack and movement direction logic. To set the visual angle too, use [[MMAPI::Player::FaceCardinal|API-MMAPI-Player-FaceCardinal]].

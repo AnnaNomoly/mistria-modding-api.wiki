@@ -1,0 +1,31 @@
+# API: MMAPI::Monster::States::Tome
+
+Namespace: [[MMAPI::Monster|API-MMAPI-Monster]]
+
+Represents states for tome-category monsters.
+
+## Syntax
+
+```cpp
+enum class Tome : int
+{
+    Acknowledgment,
+    Stunned,
+    Idle,
+    Windup,
+    StunAttack,
+    Flying,
+    Hurt,
+    Dying,
+    GentleStun
+};
+```
+
+## Usage
+
+```cpp
+if (MMAPI::Monster::IsInState(monster, MMAPI::Monster::States::Tome::Stunned))
+{
+    MMAPI::Log::Info("Tome is stunned.");
+}
+```

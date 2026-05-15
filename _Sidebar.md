@@ -6,6 +6,7 @@
 - [[MMAPI::Initialize|API-MMAPI-Initialize]]
 - [[MMAPI::Log|API-MMAPI-Log]]
 - [[MMAPI::Status|API-MMAPI-Status]]
+- [[MMAPI Version Constants|API-MMAPI-Version]]
 
 ## API Reference
 
@@ -85,9 +86,22 @@
 - [[Enable|API-MMAPI-Calendar-Enable]]
 - [[ForEachSeason|API-MMAPI-Calendar-ForEachSeason]]
 - [[ForEachWeekday|API-MMAPI-Calendar-ForEachWeekday]]
+- [[GetDay|API-MMAPI-Calendar-GetDay]]
 - [[GetUnifiedTime|API-MMAPI-Calendar-GetUnifiedTime]]
+- [[GetYear|API-MMAPI-Calendar-GetYear]]
 - [[Hooks::AfterClockUpdate|API-MMAPI-Calendar-Hooks-AfterClockUpdate]]
 - [[Hooks::BeforeClockUpdate|API-MMAPI-Calendar-Hooks-BeforeClockUpdate]]
+- [[IsDay|API-MMAPI-Calendar-IsDay]]
+- [[IsInTimeRange|API-MMAPI-Calendar-IsInTimeRange]]
+- [[IsNight|API-MMAPI-Calendar-IsNight]]
+- [[IsSeason|API-MMAPI-Calendar-IsSeason]]
+- [[IsWeekday|API-MMAPI-Calendar-IsWeekday]]
+- [[Seasons|API-MMAPI-Calendar-Seasons]]
+- [[TryGetSeason|API-MMAPI-Calendar-TryGetSeason]]
+- [[TryGetWeekday|API-MMAPI-Calendar-TryGetWeekday]]
+- [[TrySeasonFromInternalName|API-MMAPI-Calendar-TrySeasonFromInternalName]]
+- [[TryWeekdayFromInternalName|API-MMAPI-Calendar-TryWeekdayFromInternalName]]
+- [[Weekdays|API-MMAPI-Calendar-Weekdays]]
 
 </details>
 
@@ -155,12 +169,19 @@
 - [[BeforeGoToRoomContext|API-MMAPI-Location-BeforeGoToRoomContext]]
 - [[Enable|API-MMAPI-Location-Enable]]
 - [[ForEachId|API-MMAPI-Location-ForEachId]]
+- [[GetInternalName|API-MMAPI-Location-GetInternalName]]
 - [[Hooks::AfterGoToRoom|API-MMAPI-Location-Hooks-AfterGoToRoom]]
 - [[Hooks::AfterShowRoomTitle|API-MMAPI-Location-Hooks-AfterShowRoomTitle]]
 - [[Hooks::BeforeGoToRoom|API-MMAPI-Location-Hooks-BeforeGoToRoom]]
 - [[Ids|API-MMAPI-Location-Ids]]
+- [[IsCurrentLocation|API-MMAPI-Location-IsCurrentLocation]]
+- [[IsCurrentLocationIndoors|API-MMAPI-Location-IsCurrentLocationIndoors]]
+- [[IsCurrentLocationOutdoors|API-MMAPI-Location-IsCurrentLocationOutdoors]]
+- [[IsIndoors|API-MMAPI-Location-IsIndoors]]
+- [[IsOutdoors|API-MMAPI-Location-IsOutdoors]]
 - [[LocationIdToString|API-MMAPI-Location-LocationIdToString]]
 - [[TeleportAri|API-MMAPI-Location-TeleportAri]]
+- [[TryFromInternalName|API-MMAPI-Location-TryFromInternalName]]
 - [[TryGetCurrentLocation|API-MMAPI-Location-TryGetCurrentLocation]]
 
 </details>
@@ -188,8 +209,10 @@
 - [[Hooks::AfterGetWeather|API-MMAPI-Weather-Hooks-AfterGetWeather]]
 - [[Hooks::AfterRoomStart|API-MMAPI-Weather-Hooks-AfterRoomStart]]
 - [[Hooks::BeforeGetWeather|API-MMAPI-Weather-Hooks-BeforeGetWeather]]
+- [[Ids|API-MMAPI-Weather-Ids]]
 - [[IsSunny|API-MMAPI-Weather-IsSunny]]
 - [[IsWeather|API-MMAPI-Weather-IsWeather]]
+- [[TryFromInternalName|API-MMAPI-Weather-TryFromInternalName]]
 - [[TryGetWeather|API-MMAPI-Weather-TryGetWeather]]
 
 </details>
@@ -201,6 +224,7 @@
 
 - [[Overview|API-MMAPI-Animal]]
 - [[Enable|API-MMAPI-Animal-Enable]]
+- [[ForEachAnimal|API-MMAPI-Animal-ForEachAnimal]]
 - [[ForEachXpValue|API-MMAPI-Animal-ForEachXpValue]]
 - [[GetAllAnimals|API-MMAPI-Animal-GetAllAnimals]]
 - [[GetAnimalCount|API-MMAPI-Animal-GetAnimalCount]]
@@ -240,13 +264,31 @@
 <summary>MMAPI::Monster</summary>
 
 - [[Overview|API-MMAPI-Monster]]
+- [[Categories|API-MMAPI-Monster-Categories]]
 - [[Enable|API-MMAPI-Monster-Enable]]
 - [[ForEachId|API-MMAPI-Monster-ForEachId]]
+- [[GetInternalName|API-MMAPI-Monster-GetInternalName]]
+- [[GetStateId|API-MMAPI-Monster-GetStateId]]
 - [[Hooks::AfterDrawMonster|API-MMAPI-Monster-Hooks-AfterDrawMonster]]
 - [[Hooks::BeforeMonsterSpawn|API-MMAPI-Monster-Hooks-BeforeMonsterSpawn]]
 - [[Ids|API-MMAPI-Monster-Ids]]
+- [[IsInState|API-MMAPI-Monster-IsInState]]
 - [[SpawnMonster|API-MMAPI-Monster-SpawnMonster]]
 - [[SpawnMonsterContext|API-MMAPI-Monster-SpawnMonsterContext]]
+- [[States::Barrel|API-MMAPI-Monster-States-Barrel]]
+- [[States::Bat|API-MMAPI-Monster-States-Bat]]
+- [[States::Cat|API-MMAPI-Monster-States-Cat]]
+- [[States::Clod|API-MMAPI-Monster-States-Clod]]
+- [[States::Enchantern|API-MMAPI-Monster-States-Enchantern]]
+- [[States::Mimic|API-MMAPI-Monster-States-Mimic]]
+- [[States::Mite|API-MMAPI-Monster-States-Mite]]
+- [[States::RockStack|API-MMAPI-Monster-States-RockStack]]
+- [[States::Sap|API-MMAPI-Monster-States-Sap]]
+- [[States::Shroom|API-MMAPI-Monster-States-Shroom]]
+- [[States::Spirit|API-MMAPI-Monster-States-Spirit]]
+- [[States::Statue|API-MMAPI-Monster-States-Statue]]
+- [[States::Tome|API-MMAPI-Monster-States-Tome]]
+- [[TryFromInternalName|API-MMAPI-Monster-TryFromInternalName]]
 
 </details>
 
@@ -258,8 +300,10 @@
 - [[FindBlipNoiseContext|API-MMAPI-NPC-FindBlipNoiseContext]]
 - [[ForEachId|API-MMAPI-NPC-ForEachId]]
 - [[GetData|API-MMAPI-NPC-GetData]]
+- [[GetHeartLevel|API-MMAPI-NPC-GetHeartLevel]]
 - [[GetHeartPoints|API-MMAPI-NPC-GetHeartPoints]]
 - [[GetId|API-MMAPI-NPC-GetId]]
+- [[GetInternalName|API-MMAPI-NPC-GetInternalName]]
 - [[GetLikedGifts|API-MMAPI-NPC-GetLikedGifts]]
 - [[GetLovedGifts|API-MMAPI-NPC-GetLovedGifts]]
 - [[HeartPointsChangedContext|API-MMAPI-NPC-HeartPointsChangedContext]]
@@ -267,12 +311,14 @@
 - [[Hooks::BeforeHeartPointsChange|API-MMAPI-NPC-Hooks-BeforeHeartPointsChange]]
 - [[Hooks::BeforeReceiveGift|API-MMAPI-NPC-Hooks-BeforeReceiveGift]]
 - [[Ids|API-MMAPI-NPC-Ids]]
+- [[IsGiftable|API-MMAPI-NPC-IsGiftable]]
 - [[KnowsGiftPreference|API-MMAPI-NPC-KnowsGiftPreference]]
 - [[LearnGiftPreference|API-MMAPI-NPC-LearnGiftPreference]]
 - [[LikesGift|API-MMAPI-NPC-LikesGift]]
 - [[LovesGift|API-MMAPI-NPC-LovesGift]]
 - [[ModifyHeartPoints|API-MMAPI-NPC-ModifyHeartPoints]]
 - [[SetHeartPoints|API-MMAPI-NPC-SetHeartPoints]]
+- [[TryFromInternalName|API-MMAPI-NPC-TryFromInternalName]]
 
 </details>
 
@@ -298,9 +344,14 @@
 - [[BeforeHealthChangeContext|API-MMAPI-Player-BeforeHealthChangeContext]]
 - [[BeforeManaChangeContext|API-MMAPI-Player-BeforeManaChangeContext]]
 - [[BeforeStaminaChangeContext|API-MMAPI-Player-BeforeStaminaChangeContext]]
+- [[Cardinal|API-MMAPI-Player-Cardinal]]
+- [[CardinalToDegrees|API-MMAPI-Player-CardinalToDegrees]]
 - [[Enable|API-MMAPI-Player-Enable]]
+- [[FaceCardinal|API-MMAPI-Player-FaceCardinal]]
+- [[FaceDir|API-MMAPI-Player-FaceDir]]
 - [[FaceDirContext|API-MMAPI-Player-FaceDirContext]]
 - [[ForEachState|API-MMAPI-Player-ForEachState]]
+- [[ForEachTool|API-MMAPI-Player-ForEachTool]]
 - [[GetEssence|API-MMAPI-Player-GetEssence]]
 - [[GetHealth|API-MMAPI-Player-GetHealth]]
 - [[GetHeldItem|API-MMAPI-Player-GetHeldItem]]
@@ -309,6 +360,9 @@
 - [[GetMana|API-MMAPI-Player-GetMana]]
 - [[GetMaxHealth|API-MMAPI-Player-GetMaxHealth]]
 - [[GetMoveSpeed|API-MMAPI-Player-GetMoveSpeed]]
+- [[GetPinnedSpell|API-MMAPI-Player-GetPinnedSpell]]
+- [[GetPosition|API-MMAPI-Player-GetPosition]]
+- [[GetStamina|API-MMAPI-Player-GetStamina]]
 - [[HeldItemContext|API-MMAPI-Player-HeldItemContext]]
 - [[Hooks::AfterHealthChange|API-MMAPI-Player-Hooks-AfterHealthChange]]
 - [[Hooks::AfterHeldItem|API-MMAPI-Player-Hooks-AfterHeldItem]]
@@ -328,15 +382,21 @@
 - [[ModifyEssence|API-MMAPI-Player-ModifyEssence]]
 - [[ModifyGold|API-MMAPI-Player-ModifyGold]]
 - [[ModifyHealth|API-MMAPI-Player-ModifyHealth]]
+- [[ModifyInvulnerabilityHits|API-MMAPI-Player-ModifyInvulnerabilityHits]]
 - [[ModifyMana|API-MMAPI-Player-ModifyMana]]
 - [[ModifyMaxHealth|API-MMAPI-Player-ModifyMaxHealth]]
 - [[ModifyRenown|API-MMAPI-Player-ModifyRenown]]
 - [[ModifyStamina|API-MMAPI-Player-ModifyStamina]]
 - [[MoveSpeedContext|API-MMAPI-Player-MoveSpeedContext]]
 - [[NodeInteractionContext|API-MMAPI-Player-NodeInteractionContext]]
+- [[Position|API-MMAPI-Player-Position]]
+- [[SetCardinal|API-MMAPI-Player-SetCardinal]]
 - [[SetHealth|API-MMAPI-Player-SetHealth]]
+- [[SetInvulnerabilityHits|API-MMAPI-Player-SetInvulnerabilityHits]]
 - [[SetMaxHealth|API-MMAPI-Player-SetMaxHealth]]
+- [[SetPosition|API-MMAPI-Player-SetPosition]]
 - [[States|API-MMAPI-Player-States]]
+- [[Tool|API-MMAPI-Player-Tool]]
 - [[ToolActionContext|API-MMAPI-Player-ToolActionContext]]
 - [[TryGetState|API-MMAPI-Player-TryGetState]]
 
@@ -378,13 +438,16 @@
 
 - [[Overview|API-MMAPI-StatusEffect]]
 - [[Cancel|API-MMAPI-StatusEffect-Cancel]]
+- [[CancelAll|API-MMAPI-StatusEffect-CancelAll]]
 - [[CancelStatusEffectContext|API-MMAPI-StatusEffect-CancelStatusEffectContext]]
 - [[Enable|API-MMAPI-StatusEffect-Enable]]
 - [[ForEachId|API-MMAPI-StatusEffect-ForEachId]]
+- [[GetActive|API-MMAPI-StatusEffect-GetActive]]
 - [[Hooks::BeforeCancelStatusEffect|API-MMAPI-StatusEffect-Hooks-BeforeCancelStatusEffect]]
 - [[Hooks::BeforeRegisterStatusEffect|API-MMAPI-StatusEffect-Hooks-BeforeRegisterStatusEffect]]
 - [[Ids|API-MMAPI-StatusEffect-Ids]]
 - [[InfiniteDuration|API-MMAPI-StatusEffect-InfiniteDuration]]
+- [[IsActive|API-MMAPI-StatusEffect-IsActive]]
 - [[RegisterForDuration|API-MMAPI-StatusEffect-RegisterForDuration]]
 - [[RegisterPersistent|API-MMAPI-StatusEffect-RegisterPersistent]]
 - [[RegisterStatusEffectContext|API-MMAPI-StatusEffect-RegisterStatusEffectContext]]
@@ -429,6 +492,9 @@
 - [[Overview|API-MMAPI-Equipment]]
 - [[Enable|API-MMAPI-Equipment-Enable]]
 - [[EquipmentBonusContext|API-MMAPI-Equipment-EquipmentBonusContext]]
+- [[GetEquippedArmor|API-MMAPI-Equipment-GetEquippedArmor]]
+- [[GetEquippedArmorInfusions|API-MMAPI-Equipment-GetEquippedArmorInfusions]]
+- [[GetEquippedArmorInternalNames|API-MMAPI-Equipment-GetEquippedArmorInternalNames]]
 - [[Hooks::AfterGetEquipmentBonus|API-MMAPI-Equipment-Hooks-AfterGetEquipmentBonus]]
 
 </details>
@@ -438,6 +504,8 @@
 
 - [[Overview|API-MMAPI-Infusion]]
 - [[ForEachId|API-MMAPI-Infusion-ForEachId]]
+- [[GetInternalName|API-MMAPI-Infusion-GetInternalName]]
+- [[Ids|API-MMAPI-Infusion-Ids]]
 
 </details>
 
@@ -463,15 +531,20 @@
 - [[Drop|API-MMAPI-Item-Drop]]
 - [[DropItemContext|API-MMAPI-Item-DropItemContext]]
 - [[Enable|API-MMAPI-Item-Enable]]
+- [[FindIdsByName|API-MMAPI-Item-FindIdsByName]]
+- [[ForEachItem|API-MMAPI-Item-ForEachItem]]
 - [[GetBinValue|API-MMAPI-Item-GetBinValue]]
 - [[GetDamage|API-MMAPI-Item-GetDamage]]
 - [[GetDisplayDescriptionContext|API-MMAPI-Item-GetDisplayDescriptionContext]]
 - [[GetDisplayNameContext|API-MMAPI-Item-GetDisplayNameContext]]
+- [[GetHealthModifier|API-MMAPI-Item-GetHealthModifier]]
 - [[GetIdFromInternalName|API-MMAPI-Item-GetIdFromInternalName]]
 - [[GetIdsWithTag|API-MMAPI-Item-GetIdsWithTag]]
 - [[GetInternalName|API-MMAPI-Item-GetInternalName]]
+- [[GetItemData|API-MMAPI-Item-GetItemData]]
 - [[GetLocalizationKey|API-MMAPI-Item-GetLocalizationKey]]
 - [[GetLocalizedName|API-MMAPI-Item-GetLocalizedName]]
+- [[GetManaModifier|API-MMAPI-Item-GetManaModifier]]
 - [[GetMaxStack|API-MMAPI-Item-GetMaxStack]]
 - [[GetRenownValue|API-MMAPI-Item-GetRenownValue]]
 - [[GetStaminaModifier|API-MMAPI-Item-GetStaminaModifier]]
@@ -490,8 +563,11 @@
 - [[Hooks::BeforeGetTreasure|API-MMAPI-Item-Hooks-BeforeGetTreasure]]
 - [[Hooks::BeforeGiveItem|API-MMAPI-Item-Hooks-BeforeGiveItem]]
 - [[Hooks::BeforeUseItem|API-MMAPI-Item-Hooks-BeforeUseItem]]
+- [[IsDonatable|API-MMAPI-Item-IsDonatable]]
 - [[SetBinValue|API-MMAPI-Item-SetBinValue]]
 - [[SetDamage|API-MMAPI-Item-SetDamage]]
+- [[SetHealthModifier|API-MMAPI-Item-SetHealthModifier]]
+- [[SetManaModifier|API-MMAPI-Item-SetManaModifier]]
 - [[SetStaminaModifier|API-MMAPI-Item-SetStaminaModifier]]
 - [[SetStoreValue|API-MMAPI-Item-SetStoreValue]]
 - [[UseItemContext|API-MMAPI-Item-UseItemContext]]
@@ -514,14 +590,27 @@
 - [[BeforeFurniturePlacedContext|API-MMAPI-Object-BeforeFurniturePlacedContext]]
 - [[Enable|API-MMAPI-Object-Enable]]
 - [[FurniturePlacedContext|API-MMAPI-Object-FurniturePlacedContext]]
+- [[GetCategoryId|API-MMAPI-Object-GetCategoryId]]
 - [[GetCategoryIdFromInternalName|API-MMAPI-Object-GetCategoryIdFromInternalName]]
+- [[GetIdFromInternalName|API-MMAPI-Object-GetIdFromInternalName]]
 - [[GetInternalName|API-MMAPI-Object-GetInternalName]]
+- [[GetNode|API-MMAPI-Object-GetNode]]
+- [[GetNodeHitpoints|API-MMAPI-Object-GetNodeHitpoints]]
+- [[GetObjectId|API-MMAPI-Object-GetObjectId]]
+- [[GetPrototype|API-MMAPI-Object-GetPrototype]]
+- [[GetTopLeftPosition|API-MMAPI-Object-GetTopLeftPosition]]
+- [[HasNodeHitpoints|API-MMAPI-Object-HasNodeHitpoints]]
 - [[Hooks::AfterFurniturePlaced|API-MMAPI-Object-Hooks-AfterFurniturePlaced]]
 - [[Hooks::AfterObjectErased|API-MMAPI-Object-Hooks-AfterObjectErased]]
 - [[Hooks::BeforeFurniturePlaced|API-MMAPI-Object-Hooks-BeforeFurniturePlaced]]
 - [[Hooks::BeforeNodeRendererSetSprite|API-MMAPI-Object-Hooks-BeforeNodeRendererSetSprite]]
+- [[InternalNameContains|API-MMAPI-Object-InternalNameContains]]
+- [[IsInternalName|API-MMAPI-Object-IsInternalName]]
+- [[IsLadderCandidate|API-MMAPI-Object-IsLadderCandidate]]
 - [[NodeRendererSetSpriteContext|API-MMAPI-Object-NodeRendererSetSpriteContext]]
 - [[ObjectErasedContext|API-MMAPI-Object-ObjectErasedContext]]
+- [[Position|API-MMAPI-Object-Position]]
+- [[SetNodeHitpoints|API-MMAPI-Object-SetNodeHitpoints]]
 
 </details>
 
@@ -530,6 +619,7 @@
 
 - [[Overview|API-MMAPI-Recipe]]
 - [[Enable|API-MMAPI-Recipe-Enable]]
+- [[ForEachComponent|API-MMAPI-Recipe-ForEachComponent]]
 - [[GenerateInfusionsContext|API-MMAPI-Recipe-GenerateInfusionsContext]]
 - [[Hooks::AfterGenerateInfusions|API-MMAPI-Recipe-Hooks-AfterGenerateInfusions]]
 - [[IsUnlocked|API-MMAPI-Recipe-IsUnlocked]]
@@ -567,6 +657,7 @@
 <summary>MMAPI::Cosmetic</summary>
 
 - [[Overview|API-MMAPI-Cosmetic]]
+- [[ForEachCosmetic|API-MMAPI-Cosmetic-ForEachCosmetic]]
 - [[IsEquipped|API-MMAPI-Cosmetic-IsEquipped]]
 - [[IsUnlocked|API-MMAPI-Cosmetic-IsUnlocked]]
 - [[Unlock|API-MMAPI-Cosmetic-Unlock]]
@@ -578,6 +669,7 @@
 
 - [[Overview|API-MMAPI-Cutscene]]
 - [[Enable|API-MMAPI-Cutscene-Enable]]
+- [[IsRunning|API-MMAPI-Cutscene-IsRunning]]
 
 </details>
 
@@ -604,8 +696,10 @@
 - [[Overview|API-MMAPI-Gossip]]
 - [[AfterGetSelectionsContext|API-MMAPI-Gossip-AfterGetSelectionsContext]]
 - [[Enable|API-MMAPI-Gossip-Enable]]
+- [[HasGossipedToday|API-MMAPI-Gossip-HasGossipedToday]]
 - [[Hooks::AfterClose|API-MMAPI-Gossip-Hooks-AfterClose]]
 - [[Hooks::AfterGetSelections|API-MMAPI-Gossip-Hooks-AfterGetSelections]]
+- [[SetHasGossipedToday|API-MMAPI-Gossip-SetHasGossipedToday]]
 
 </details>
 
@@ -642,6 +736,10 @@
 
 - [[Overview|API-MMAPI-Tutorial]]
 - [[ForEachId|API-MMAPI-Tutorial-ForEachId]]
+- [[HasSeen|API-MMAPI-Tutorial-HasSeen]]
+- [[Ids|API-MMAPI-Tutorial-Ids]]
+- [[SetSeen|API-MMAPI-Tutorial-SetSeen]]
+- [[Spawn|API-MMAPI-Tutorial-Spawn]]
 
 </details>
 
@@ -701,20 +799,31 @@
 
 - [[Overview|API-MMAPI-Engine]]
 - [[AssetGetIndex|API-MMAPI-Engine-AssetGetIndex]]
+- [[AssetType|API-MMAPI-Engine-AssetType]]
 - [[AudioIsPlaying|API-MMAPI-Engine-AudioIsPlaying]]
+- [[DrawRectangle|API-MMAPI-Engine-DrawRectangle]]
+- [[DrawSetColor|API-MMAPI-Engine-DrawSetColor]]
+- [[DrawSprite|API-MMAPI-Engine-DrawSprite]]
+- [[GetMouseX|API-MMAPI-Engine-GetMouseX]]
+- [[GetMouseY|API-MMAPI-Engine-GetMouseY]]
 - [[GetWindowHeight|API-MMAPI-Engine-GetWindowHeight]]
 - [[GetWindowWidth|API-MMAPI-Engine-GetWindowWidth]]
 - [[GlobalVariableExists|API-MMAPI-Engine-GlobalVariableExists]]
 - [[GlobalVariableGet|API-MMAPI-Engine-GlobalVariableGet]]
 - [[GlobalVariableSet|API-MMAPI-Engine-GlobalVariableSet]]
+- [[InstanceCreateLayer|API-MMAPI-Engine-InstanceCreateLayer]]
+- [[InstanceVariableGet|API-MMAPI-Engine-InstanceVariableGet]]
+- [[InstanceVariableSet|API-MMAPI-Engine-InstanceVariableSet]]
 - [[IsNumeric|API-MMAPI-Engine-IsNumeric]]
 - [[IsObject|API-MMAPI-Engine-IsObject]]
+- [[LayerExists|API-MMAPI-Engine-LayerExists]]
 - [[PlaySoundEffect|API-MMAPI-Engine-PlaySoundEffect]]
 - [[StopSoundEffect|API-MMAPI-Engine-StopSoundEffect]]
 - [[StructVariableExists|API-MMAPI-Engine-StructVariableExists]]
 - [[StructVariableGet|API-MMAPI-Engine-StructVariableGet]]
 - [[StructVariableRemove|API-MMAPI-Engine-StructVariableRemove]]
 - [[StructVariableSet|API-MMAPI-Engine-StructVariableSet]]
+- [[WindowHasFocus|API-MMAPI-Engine-WindowHasFocus]]
 
 </details>
 
@@ -722,15 +831,22 @@
 <summary>MMAPI::Input</summary>
 
 - [[Overview|API-MMAPI-Input]]
+- [[Actions|API-MMAPI-Input-Actions]]
 - [[CheckValueContext|API-MMAPI-Input-CheckValueContext]]
 - [[Enable|API-MMAPI-Input-Enable]]
+- [[GamepadButtonCheck|API-MMAPI-Input-GamepadButtonCheck]]
 - [[GamepadButtonCheckPressed|API-MMAPI-Input-GamepadButtonCheckPressed]]
 - [[GamepadIsConnected|API-MMAPI-Input-GamepadIsConnected]]
 - [[GetFirstConnectedGamepadSlot|API-MMAPI-Input-GetFirstConnectedGamepadSlot]]
 - [[Hooks::AfterTakePress|API-MMAPI-Input-Hooks-AfterTakePress]]
 - [[Hooks::BeforeCheckValue|API-MMAPI-Input-Hooks-BeforeCheckValue]]
+- [[IsKeybindDown|API-MMAPI-Input-IsKeybindDown]]
+- [[IsKeybindPressed|API-MMAPI-Input-IsKeybindPressed]]
+- [[Keybind|API-MMAPI-Input-Keybind]]
+- [[KeyboardCheck|API-MMAPI-Input-KeyboardCheck]]
 - [[KeyboardCheckPressed|API-MMAPI-Input-KeyboardCheckPressed]]
 - [[TakePressContext|API-MMAPI-Input-TakePressContext]]
+- [[TryParseKeybind|API-MMAPI-Input-TryParseKeybind]]
 
 </details>
 

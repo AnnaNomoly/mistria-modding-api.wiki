@@ -27,3 +27,8 @@ Call `MMAPI::Gossip::Enable()` before using helpers that depend on live game sta
 - [[MMAPI::Gossip::Hooks::AfterClose|API-MMAPI-Gossip-Hooks-AfterClose]]
 - [[MMAPI::Gossip::Hooks::AfterGetSelections|API-MMAPI-Gossip-Hooks-AfterGetSelections]]
 
+### Functions
+
+- [[MMAPI::Gossip::HasGossipedToday|API-MMAPI-Gossip-HasGossipedToday]]
+- [[MMAPI::Gossip::SetHasGossipedToday|API-MMAPI-Gossip-SetHasGossipedToday]]
+

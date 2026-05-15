@@ -1,0 +1,28 @@
+# API: MMAPI::Monster::States::Mimic
+
+Namespace: [[MMAPI::Monster|API-MMAPI-Monster]]
+
+Represents states for mimic-category monsters.
+
+## Syntax
+
+```cpp
+enum class Mimic : int
+{
+    Idle,
+    Attack,
+    Hurt,
+    Gobble,
+    Dying,
+    Fade
+};
+```
+
+## Usage
+
+```cpp
+if (MMAPI::Monster::IsInState(monster, MMAPI::Monster::States::Mimic::Gobble))
+{
+    MMAPI::Log::Info("Mimic is gobbling.");
+}
+```

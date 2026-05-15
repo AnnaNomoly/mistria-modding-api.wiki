@@ -26,3 +26,9 @@ Call `MMAPI::Equipment::Enable()` before using helpers that depend on live game 
 
 - [[MMAPI::Equipment::Hooks::AfterGetEquipmentBonus|API-MMAPI-Equipment-Hooks-AfterGetEquipmentBonus]]
 
+### Functions
+
+- [[MMAPI::Equipment::GetEquippedArmor|API-MMAPI-Equipment-GetEquippedArmor]]
+- [[MMAPI::Equipment::GetEquippedArmorInfusions|API-MMAPI-Equipment-GetEquippedArmorInfusions]]
+- [[MMAPI::Equipment::GetEquippedArmorInternalNames|API-MMAPI-Equipment-GetEquippedArmorInternalNames]]
+

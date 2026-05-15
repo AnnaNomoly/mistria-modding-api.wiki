@@ -1,0 +1,27 @@
+# API: MMAPI::NPC::GetInternalName
+
+Namespace: [[MMAPI::NPC|API-MMAPI-NPC]]
+
+Gets an NPC's game-internal name.
+
+## Syntax
+
+```cpp
+std::string GetInternalName(MMAPI::NPC::Ids npc);
+```
+
+## Parameters
+
+#### npc
+
+The NPC to resolve.
+
+## Usage
+
+```cpp
+std::string name = MMAPI::NPC::GetInternalName(MMAPI::NPC::Ids::Adeline);
+```
+
+## Return Value
+
+The internal name, or an empty string if the NPC ID is out of bounds.

@@ -16,6 +16,7 @@ This namespace does not expose `Enable()`. Use it after `MMAPI::Initialize` when
 
 ### Functions
 
+- [[MMAPI::Cosmetic::ForEachCosmetic|API-MMAPI-Cosmetic-ForEachCosmetic]]
 - [[MMAPI::Cosmetic::IsEquipped|API-MMAPI-Cosmetic-IsEquipped]]
 - [[MMAPI::Cosmetic::IsUnlocked|API-MMAPI-Cosmetic-IsUnlocked]]
 - [[MMAPI::Cosmetic::Unlock|API-MMAPI-Cosmetic-Unlock]]

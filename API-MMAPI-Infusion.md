@@ -14,7 +14,12 @@ This namespace does not expose `Enable()`. Use it after `MMAPI::Initialize` when
 
 ## Pages
 
+### Types And Contexts
+
+- [[MMAPI::Infusion::Ids|API-MMAPI-Infusion-Ids]]
+
 ### Functions
 
 - [[MMAPI::Infusion::ForEachId|API-MMAPI-Infusion-ForEachId]]
+- [[MMAPI::Infusion::GetInternalName|API-MMAPI-Infusion-GetInternalName]]
 

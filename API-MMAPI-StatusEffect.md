@@ -32,8 +32,11 @@ Call `MMAPI::StatusEffect::Enable()` before using helpers that depend on live ga
 ### Functions
 
 - [[MMAPI::StatusEffect::Cancel|API-MMAPI-StatusEffect-Cancel]]
+- [[MMAPI::StatusEffect::CancelAll|API-MMAPI-StatusEffect-CancelAll]]
 - [[MMAPI::StatusEffect::ForEachId|API-MMAPI-StatusEffect-ForEachId]]
+- [[MMAPI::StatusEffect::GetActive|API-MMAPI-StatusEffect-GetActive]]
 - [[MMAPI::StatusEffect::InfiniteDuration|API-MMAPI-StatusEffect-InfiniteDuration]]
+- [[MMAPI::StatusEffect::IsActive|API-MMAPI-StatusEffect-IsActive]]
 - [[MMAPI::StatusEffect::RegisterForDuration|API-MMAPI-StatusEffect-RegisterForDuration]]
 - [[MMAPI::StatusEffect::RegisterPersistent|API-MMAPI-StatusEffect-RegisterPersistent]]
 

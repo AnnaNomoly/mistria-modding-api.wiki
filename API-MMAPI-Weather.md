@@ -47,6 +47,7 @@ if (MMAPI::Weather::TryGetWeather(weather) &&
 
 - [[MMAPI::Weather::AfterGetWeatherContext|API-MMAPI-Weather-AfterGetWeatherContext]]
 - [[MMAPI::Weather::AfterRoomStartContext|API-MMAPI-Weather-AfterRoomStartContext]]
+- [[MMAPI::Weather::Ids|API-MMAPI-Weather-Ids]]
 
 ### Hooks
 
@@ -59,5 +60,6 @@ if (MMAPI::Weather::TryGetWeather(weather) &&
 - [[MMAPI::Weather::ForEachId|API-MMAPI-Weather-ForEachId]]
 - [[MMAPI::Weather::IsSunny|API-MMAPI-Weather-IsSunny]]
 - [[MMAPI::Weather::IsWeather|API-MMAPI-Weather-IsWeather]]
+- [[MMAPI::Weather::TryFromInternalName|API-MMAPI-Weather-TryFromInternalName]]
 - [[MMAPI::Weather::TryGetWeather|API-MMAPI-Weather-TryGetWeather]]
 

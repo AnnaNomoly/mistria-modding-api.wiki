@@ -1,0 +1,31 @@
+# API: MMAPI::Monster::States::Clod
+
+Namespace: [[MMAPI::Monster|API-MMAPI-Monster]]
+
+Represents states for clod-category monsters.
+
+## Syntax
+
+```cpp
+enum class Clod : int
+{
+    Idle,
+    Acknowledgment,
+    Walk,
+    Windup,
+    Attack,
+    Tired,
+    Hurt,
+    Dying,
+    Flying
+};
+```
+
+## Usage
+
+```cpp
+if (MMAPI::Monster::IsInState(monster, MMAPI::Monster::States::Clod::Hurt))
+{
+    MMAPI::Log::Info("Clod is hurt.");
+}
+```

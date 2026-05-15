@@ -20,8 +20,22 @@ Call `MMAPI::Monster::Enable()` before using helpers that depend on live game st
 
 ### Types And Contexts
 
+- [[MMAPI::Monster::Categories|API-MMAPI-Monster-Categories]]
 - [[MMAPI::Monster::Ids|API-MMAPI-Monster-Ids]]
 - [[MMAPI::Monster::SpawnMonsterContext|API-MMAPI-Monster-SpawnMonsterContext]]
+- [[MMAPI::Monster::States::Barrel|API-MMAPI-Monster-States-Barrel]]
+- [[MMAPI::Monster::States::Bat|API-MMAPI-Monster-States-Bat]]
+- [[MMAPI::Monster::States::Cat|API-MMAPI-Monster-States-Cat]]
+- [[MMAPI::Monster::States::Clod|API-MMAPI-Monster-States-Clod]]
+- [[MMAPI::Monster::States::Enchantern|API-MMAPI-Monster-States-Enchantern]]
+- [[MMAPI::Monster::States::Mimic|API-MMAPI-Monster-States-Mimic]]
+- [[MMAPI::Monster::States::Mite|API-MMAPI-Monster-States-Mite]]
+- [[MMAPI::Monster::States::RockStack|API-MMAPI-Monster-States-RockStack]]
+- [[MMAPI::Monster::States::Sap|API-MMAPI-Monster-States-Sap]]
+- [[MMAPI::Monster::States::Shroom|API-MMAPI-Monster-States-Shroom]]
+- [[MMAPI::Monster::States::Spirit|API-MMAPI-Monster-States-Spirit]]
+- [[MMAPI::Monster::States::Statue|API-MMAPI-Monster-States-Statue]]
+- [[MMAPI::Monster::States::Tome|API-MMAPI-Monster-States-Tome]]
 
 ### Hooks
 
@@ -31,5 +45,9 @@ Call `MMAPI::Monster::Enable()` before using helpers that depend on live game st
 ### Functions
 
 - [[MMAPI::Monster::ForEachId|API-MMAPI-Monster-ForEachId]]
+- [[MMAPI::Monster::GetInternalName|API-MMAPI-Monster-GetInternalName]]
+- [[MMAPI::Monster::GetStateId|API-MMAPI-Monster-GetStateId]]
+- [[MMAPI::Monster::IsInState|API-MMAPI-Monster-IsInState]]
 - [[MMAPI::Monster::SpawnMonster|API-MMAPI-Monster-SpawnMonster]]
+- [[MMAPI::Monster::TryFromInternalName|API-MMAPI-Monster-TryFromInternalName]]
 

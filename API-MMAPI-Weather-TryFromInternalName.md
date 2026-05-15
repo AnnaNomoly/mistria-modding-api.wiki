@@ -1,0 +1,33 @@
+# API: MMAPI::Weather::TryFromInternalName
+
+Namespace: [[MMAPI::Weather|API-MMAPI-Weather]]
+
+Resolves a weather ID from its game-internal name.
+
+## Syntax
+
+```cpp
+std::optional<MMAPI::Weather::Ids> TryFromInternalName(
+    const std::string& internal_name
+);
+```
+
+## Parameters
+
+#### internal_name
+
+The game-internal weather name.
+
+## Usage
+
+```cpp
+auto weather = MMAPI::Weather::TryFromInternalName("heavy_inclement");
+if (weather)
+{
+    MMAPI::Log::Info("Resolved weather ID: %d", static_cast<int>(*weather));
+}
+```
+
+## Return Value
+
+The matching `Ids` value, or `std::nullopt` if no weather matches.

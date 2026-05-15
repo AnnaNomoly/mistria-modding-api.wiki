@@ -33,7 +33,14 @@ Call `MMAPI::Location::Enable()` before using helpers that depend on live game s
 ### Functions
 
 - [[MMAPI::Location::ForEachId|API-MMAPI-Location-ForEachId]]
+- [[MMAPI::Location::GetInternalName|API-MMAPI-Location-GetInternalName]]
+- [[MMAPI::Location::IsCurrentLocation|API-MMAPI-Location-IsCurrentLocation]]
+- [[MMAPI::Location::IsCurrentLocationIndoors|API-MMAPI-Location-IsCurrentLocationIndoors]]
+- [[MMAPI::Location::IsCurrentLocationOutdoors|API-MMAPI-Location-IsCurrentLocationOutdoors]]
+- [[MMAPI::Location::IsIndoors|API-MMAPI-Location-IsIndoors]]
+- [[MMAPI::Location::IsOutdoors|API-MMAPI-Location-IsOutdoors]]
 - [[MMAPI::Location::LocationIdToString|API-MMAPI-Location-LocationIdToString]]
 - [[MMAPI::Location::TeleportAri|API-MMAPI-Location-TeleportAri]]
+- [[MMAPI::Location::TryFromInternalName|API-MMAPI-Location-TryFromInternalName]]
 - [[MMAPI::Location::TryGetCurrentLocation|API-MMAPI-Location-TryGetCurrentLocation]]
 

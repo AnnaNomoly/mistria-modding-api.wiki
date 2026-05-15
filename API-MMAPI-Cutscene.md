@@ -18,3 +18,7 @@ Call `MMAPI::Cutscene::Enable()` before using helpers that depend on live game s
 
 - [[MMAPI::Cutscene::Enable|API-MMAPI-Cutscene-Enable]]
 
+### Functions
+
+- [[MMAPI::Cutscene::IsRunning|API-MMAPI-Cutscene-IsRunning]]
+

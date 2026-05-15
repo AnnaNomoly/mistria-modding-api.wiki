@@ -1,0 +1,27 @@
+# API: MMAPI::Tutorial::SetSeen
+
+Namespace: [[MMAPI::Tutorial|API-MMAPI-Tutorial]]
+
+Sets whether Ari has seen a tutorial.
+
+## Syntax
+
+```cpp
+void SetSeen(MMAPI::Tutorial::Ids tutorial, bool seen);
+```
+
+## Parameters
+
+#### tutorial
+
+The tutorial to update.
+
+#### seen
+
+`true` to mark the tutorial seen, or `false` to mark it unseen.
+
+## Usage
+
+```cpp
+MMAPI::Tutorial::SetSeen(MMAPI::Tutorial::Ids::Fishing, false);
+```
