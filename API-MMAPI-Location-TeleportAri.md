@@ -37,10 +37,10 @@ MMAPI::Location::TeleportAri(
 );
 ```
 > [!TIP]
-> See [MMAPI::Location::Ids](API-MMAPI-Location-Ids.md) for the full list of supported locations.
+> See [[MMAPI::Location::Ids|API-MMAPI-Location-Ids]] for the full list of supported locations.
 
 > [!IMPORTANT]
-> Requires [`MMAPI::Location::Enable`](API-MMAPI-Location-Enable.md) to have been called.
+> Requires [[MMAPI::Location::Enable|API-MMAPI-Location-Enable]] to have been called.
 
 ## Return Value
 

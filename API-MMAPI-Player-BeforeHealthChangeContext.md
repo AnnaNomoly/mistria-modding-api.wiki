@@ -1,6 +1,6 @@
 # API: MMAPI::Player::BeforeHealthChangeContext
 
-Context passed to [`MMAPI::Player::Hooks::BeforeHealthChange`](API-MMAPI-Player-Hooks-BeforeHealthChange.md).
+Context passed to [[MMAPI::Player::Hooks::BeforeHealthChange|API-MMAPI-Player-Hooks-BeforeHealthChange]].
 
 ## Header
 

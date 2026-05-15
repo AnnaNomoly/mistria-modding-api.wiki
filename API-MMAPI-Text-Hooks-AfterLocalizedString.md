@@ -12,7 +12,7 @@ MMAPI::Status AfterLocalizedString(
 
 ## Context
 
-The callback receives [`MMAPI::Text::AfterLocalizedStringContext`](API-MMAPI-Text-AfterLocalizedStringContext.md).
+The callback receives [[MMAPI::Text::AfterLocalizedStringContext|API-MMAPI-Text-AfterLocalizedStringContext]].
 
 | Function | Usage |
 | -------- | ----- |
@@ -23,7 +23,7 @@ The callback receives [`MMAPI::Text::AfterLocalizedStringContext`](API-MMAPI-Tex
 ## Parameters
 
 `callback`
-: A function called with a mutable [`MMAPI::Text::AfterLocalizedStringContext`](API-MMAPI-Text-AfterLocalizedStringContext.md) containing the localization key and the resolved string. Use `ctx.SetResolved()` to substitute the string the game receives, useful for placeholder substitution in localized templates.
+: A function called with a mutable [[MMAPI::Text::AfterLocalizedStringContext|API-MMAPI-Text-AfterLocalizedStringContext]] containing the localization key and the resolved string. Use `ctx.SetResolved()` to substitute the string the game receives, useful for placeholder substitution in localized templates.
 
 ## Usage
 

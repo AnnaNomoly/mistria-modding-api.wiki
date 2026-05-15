@@ -1,6 +1,6 @@
 # API: MMAPI::Instance::AttemptInteractContext
 
-Context passed to [`MMAPI::Instance::Hooks::BeforeAttemptInteract`](API-MMAPI-Instance-Hooks-BeforeAttemptInteract.md).
+Context passed to [[MMAPI::Instance::Hooks::BeforeAttemptInteract|API-MMAPI-Instance-Hooks-BeforeAttemptInteract]].
 
 ## Header
 

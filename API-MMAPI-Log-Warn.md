@@ -31,4 +31,4 @@ This function does not return a value.
 
 Use Warn for recoverable problems or unusual state that should be visible during normal troubleshooting.
 
-Warn messages use the active sink bitmask from [`SetSinks`](API-MMAPI-Log-SetSinks.md).
+Warn messages use the active sink bitmask from [[SetSinks|API-MMAPI-Log-SetSinks]].

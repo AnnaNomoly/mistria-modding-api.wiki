@@ -21,4 +21,4 @@ Returns the current file log path.
 
 ## Notes
 
-The default path is resolved lazily from the mod name set by [`MMAPI::Initialize`](API-MMAPI-Initialize.md). Before `Initialize`, this returns the custom path set by [`SetFilePath`](API-MMAPI-Log-SetFilePath.md), or an empty path if no custom path has been set.
+The default path is resolved lazily from the mod name set by [[MMAPI::Initialize|API-MMAPI-Initialize]]. Before `Initialize`, this returns the custom path set by [[SetFilePath|API-MMAPI-Log-SetFilePath]], or an empty path if no custom path has been set.

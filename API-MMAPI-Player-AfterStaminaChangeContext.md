@@ -1,6 +1,6 @@
 # API: MMAPI::Player::AfterStaminaChangeContext
 
-Context passed to [`MMAPI::Player::Hooks::AfterStaminaChange`](API-MMAPI-Player-Hooks-AfterStaminaChange.md).
+Context passed to [[MMAPI::Player::Hooks::AfterStaminaChange|API-MMAPI-Player-Hooks-AfterStaminaChange]].
 
 ## Header
 

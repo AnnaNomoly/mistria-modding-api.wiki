@@ -12,7 +12,7 @@ MMAPI::Status AfterGetDisplayName(
 
 ## Context
 
-The callback receives [`MMAPI::Item::GetDisplayNameContext`](API-MMAPI-Item-GetDisplayNameContext.md).
+The callback receives [[MMAPI::Item::GetDisplayNameContext|API-MMAPI-Item-GetDisplayNameContext]].
 
 | Function | Usage |
 | -------- | ----- |

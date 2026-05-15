@@ -12,7 +12,7 @@ MMAPI::Status AfterHeldItem(
 
 ## Context
 
-The callback receives [`MMAPI::Player::HeldItemContext`](API-MMAPI-Player-HeldItemContext.md).
+The callback receives [[MMAPI::Player::HeldItemContext|API-MMAPI-Player-HeldItemContext]].
 
 | Function | Usage |
 | -------- | ----- |
@@ -21,7 +21,7 @@ The callback receives [`MMAPI::Player::HeldItemContext`](API-MMAPI-Player-HeldIt
 ## Parameters
 
 `callback`
-: A function called with a [`MMAPI::Player::HeldItemContext`](API-MMAPI-Player-HeldItemContext.md). Use `ctx.GetItemId()` to read the held item's item_id (or `-1` if the game's `held_item` script returned an undefined Result or the Result struct lacked an `item_id` member).
+: A function called with a [[MMAPI::Player::HeldItemContext|API-MMAPI-Player-HeldItemContext]]. Use `ctx.GetItemId()` to read the held item's item_id (or `-1` if the game's `held_item` script returned an undefined Result or the Result struct lacked an `item_id` member).
 
 ## Usage
 

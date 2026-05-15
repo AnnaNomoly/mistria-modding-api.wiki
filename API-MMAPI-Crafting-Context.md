@@ -20,6 +20,6 @@ Identifies the crafting station or crafting menu context used by crafting helper
 
 ## Related
 
-- [`MMAPI::Crafting::ForEachContext`](API-MMAPI-Crafting-ForEachContext.md)
-- [`MMAPI::Crafting::TryGetCurrentContext`](API-MMAPI-Crafting-TryGetCurrentContext.md)
-- [`MMAPI::Crafting::TryContextFromInternalName`](API-MMAPI-Crafting-TryContextFromInternalName.md)
+- [[MMAPI::Crafting::ForEachContext|API-MMAPI-Crafting-ForEachContext]]
+- [[MMAPI::Crafting::TryGetCurrentContext|API-MMAPI-Crafting-TryGetCurrentContext]]
+- [[MMAPI::Crafting::TryContextFromInternalName|API-MMAPI-Crafting-TryContextFromInternalName]]

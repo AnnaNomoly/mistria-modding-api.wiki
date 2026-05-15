@@ -35,4 +35,4 @@ This function does not return a value.
 
 `DebugFile` respects the current log level and only writes when the file sink is enabled. It never writes to the console.
 
-Use [`MMAPI::Log::Trace`](API-MMAPI-Log-Trace.md) for high-volume diagnostics that should follow MMAPI's Trace sink policy.
+Use [[MMAPI::Log::Trace|API-MMAPI-Log-Trace]] for high-volume diagnostics that should follow MMAPI's Trace sink policy.

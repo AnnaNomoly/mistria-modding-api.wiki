@@ -1,6 +1,6 @@
 # API: MMAPI::Game::BeforeErrorContext
 
-Context passed to [`MMAPI::Game::Hooks::BeforeError`](API-MMAPI-Game-Hooks-BeforeError.md).
+Context passed to [[MMAPI::Game::Hooks::BeforeError|API-MMAPI-Game-Hooks-BeforeError]].
 
 ## Header
 

@@ -1,6 +1,6 @@
 # API: MMAPI::Gossip::AfterGetSelectionsContext
 
-Context passed to [`MMAPI::Gossip::Hooks::AfterGetSelections`](API-MMAPI-Gossip-Hooks-AfterGetSelections.md).
+Context passed to [[MMAPI::Gossip::Hooks::AfterGetSelections|API-MMAPI-Gossip-Hooks-AfterGetSelections]].
 
 ## Header
 

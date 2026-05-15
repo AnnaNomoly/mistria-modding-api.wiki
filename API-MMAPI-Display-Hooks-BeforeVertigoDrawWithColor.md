@@ -3,7 +3,7 @@
 Registers a callback that runs before the game's `vertigo_draw_with_color` script, the screen-space sprite draw routine used for HUD elements and other UI overlays. Use this hook to dynamically substitute sprites being drawn in screen space.
 
 > [!NOTE]
-> This is the screen-space counterpart to [`Item::Hooks::AfterGetUiIcon`](API-MMAPI-Item-Hooks-AfterGetUiIcon.md). HUD/menu sprites flow through `vertigo_draw_with_color`; world/game-space item sprites flow through `get_ui_icon`. Pick the hook that matches where the sprite is being drawn.
+> This is the screen-space counterpart to [[Item::Hooks::AfterGetUiIcon|API-MMAPI-Item-Hooks-AfterGetUiIcon]]. HUD/menu sprites flow through `vertigo_draw_with_color`; world/game-space item sprites flow through `get_ui_icon`. Pick the hook that matches where the sprite is being drawn.
 
 ## Syntax
 
@@ -15,7 +15,7 @@ MMAPI::Status BeforeVertigoDrawWithColor(
 
 ## Context
 
-The callback receives [`MMAPI::Display::VertigoDrawWithColorContext`](API-MMAPI-Display-VertigoDrawWithColorContext.md).
+The callback receives [[MMAPI::Display::VertigoDrawWithColorContext|API-MMAPI-Display-VertigoDrawWithColorContext]].
 
 | Function | Usage |
 | -------- | ----- |
@@ -25,7 +25,7 @@ The callback receives [`MMAPI::Display::VertigoDrawWithColorContext`](API-MMAPI-
 ## Parameters
 
 `callback`
-: A function called with a mutable [`MMAPI::Display::VertigoDrawWithColorContext`](API-MMAPI-Display-VertigoDrawWithColorContext.md). Use `ctx.GetSpriteName()` to identify the sprite being drawn (empty if `Arguments[0]` isn't a sprite asset), and `ctx.SetSpriteAsset(...)` to override it with a custom sprite (typically `MMAPI::Engine::AssetGetIndex("spr_...")`).
+: A function called with a mutable [[MMAPI::Display::VertigoDrawWithColorContext|API-MMAPI-Display-VertigoDrawWithColorContext]]. Use `ctx.GetSpriteName()` to identify the sprite being drawn (empty if `Arguments[0]` isn't a sprite asset), and `ctx.SetSpriteAsset(...)` to override it with a custom sprite (typically `MMAPI::Engine::AssetGetIndex("spr_...")`).
 
 ## Usage
 

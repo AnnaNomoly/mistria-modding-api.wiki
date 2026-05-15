@@ -1,6 +1,6 @@
 # API: MMAPI::Monster::Enable
 
-Activates Monster utility functions. Cascades to [`MMAPI::Dungeon::Enable`](API-MMAPI-Dungeon-Enable.md) so [`SpawnMonster`](API-MMAPI-Monster-SpawnMonster.md) can use the latched DungeonRunner context.
+Activates Monster utility functions. Cascades to [[MMAPI::Dungeon::Enable|API-MMAPI-Dungeon-Enable]] so [[SpawnMonster|API-MMAPI-Monster-SpawnMonster]] can use the latched DungeonRunner context.
 
 ## Syntax
 
@@ -10,7 +10,7 @@ MMAPI::Status Enable();
 
 ## Usage
 
-Call once from your `ModuleInitialize`, after `MMAPI::Initialize`. Required to use [`SpawnMonster`](API-MMAPI-Monster-SpawnMonster.md).
+Call once from your `ModuleInitialize`, after `MMAPI::Initialize`. Required to use [[SpawnMonster|API-MMAPI-Monster-SpawnMonster]].
 
 ```cpp
 MMAPI::Initialize(g_ModuleInterface, global_instance, Module, "MyMod", "1.0.0");

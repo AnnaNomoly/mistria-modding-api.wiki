@@ -16,20 +16,20 @@ Call `MMAPI::Recipe::Enable()` before using helpers that depend on live game sta
 
 ### Setup
 
-- [`MMAPI::Recipe::Enable`](API-MMAPI-Recipe-Enable.md)
+- [[MMAPI::Recipe::Enable|API-MMAPI-Recipe-Enable]]
 
 ### Types And Contexts
 
-- [`MMAPI::Recipe::GenerateInfusionsContext`](API-MMAPI-Recipe-GenerateInfusionsContext.md)
+- [[MMAPI::Recipe::GenerateInfusionsContext|API-MMAPI-Recipe-GenerateInfusionsContext]]
 
 ### Hooks
 
-- [`MMAPI::Recipe::Hooks::AfterGenerateInfusions`](API-MMAPI-Recipe-Hooks-AfterGenerateInfusions.md)
+- [[MMAPI::Recipe::Hooks::AfterGenerateInfusions|API-MMAPI-Recipe-Hooks-AfterGenerateInfusions]]
 
 ### Functions
 
-- [`MMAPI::Recipe::IsUnlocked`](API-MMAPI-Recipe-IsUnlocked.md)
-- [`MMAPI::Recipe::SetComponentCount`](API-MMAPI-Recipe-SetComponentCount.md)
-- [`MMAPI::Recipe::SetComponentDuration`](API-MMAPI-Recipe-SetComponentDuration.md)
-- [`MMAPI::Recipe::Unlock`](API-MMAPI-Recipe-Unlock.md)
+- [[MMAPI::Recipe::IsUnlocked|API-MMAPI-Recipe-IsUnlocked]]
+- [[MMAPI::Recipe::SetComponentCount|API-MMAPI-Recipe-SetComponentCount]]
+- [[MMAPI::Recipe::SetComponentDuration|API-MMAPI-Recipe-SetComponentDuration]]
+- [[MMAPI::Recipe::Unlock|API-MMAPI-Recipe-Unlock]]
 

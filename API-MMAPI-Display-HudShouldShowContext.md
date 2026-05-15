@@ -1,6 +1,6 @@
 # API: MMAPI::Display::HudShouldShowContext
 
-Context passed to [`MMAPI::Display::Hooks::AfterHudShouldShow`](API-MMAPI-Display-Hooks-AfterHudShouldShow.md).
+Context passed to [[MMAPI::Display::Hooks::AfterHudShouldShow|API-MMAPI-Display-Hooks-AfterHudShouldShow]].
 
 ## Header
 

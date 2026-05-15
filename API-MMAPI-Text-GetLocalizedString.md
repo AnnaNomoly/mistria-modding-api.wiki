@@ -25,7 +25,7 @@ if (text.m_Kind != YYTK::VALUE_UNDEFINED)
 ```
 
 > [!IMPORTANT]
-> Requires [`MMAPI::Text::Enable`](API-MMAPI-Text-Enable.md) to have been called.
+> Requires [[MMAPI::Text::Enable|API-MMAPI-Text-Enable]] to have been called.
 
 ## Return Value
 

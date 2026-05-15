@@ -1,6 +1,6 @@
 # API: MMAPI::Game::LoadGameContext
 
-Context passed to [`MMAPI::Game::Hooks::AfterLoadGame`](API-MMAPI-Game-Hooks-AfterLoadGame.md).
+Context passed to [[MMAPI::Game::Hooks::AfterLoadGame|API-MMAPI-Game-Hooks-AfterLoadGame]].
 
 ## Header
 

@@ -1,6 +1,6 @@
 # API: MMAPI::Text::LocalizedStringContext
 
-Context passed to [`MMAPI::Text::Hooks::BeforeLocalizedString`](API-MMAPI-Text-Hooks-BeforeLocalizedString.md).
+Context passed to [[MMAPI::Text::Hooks::BeforeLocalizedString|API-MMAPI-Text-Hooks-BeforeLocalizedString]].
 
 ## Header
 

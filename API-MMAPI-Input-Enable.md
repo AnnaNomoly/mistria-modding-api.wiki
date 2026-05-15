@@ -10,7 +10,7 @@ MMAPI::Status Enable();
 
 ## Usage
 
-Call once from your `ModuleInitialize`, after `MMAPI::Initialize`. Registering [`Hooks::AfterTakePress`](API-MMAPI-Input-Hooks-AfterTakePress.md) or [`Hooks::BeforeCheckValue`](API-MMAPI-Input-Hooks-BeforeCheckValue.md) enables automatically for you.
+Call once from your `ModuleInitialize`, after `MMAPI::Initialize`. Registering [[Hooks::AfterTakePress|API-MMAPI-Input-Hooks-AfterTakePress]] or [[Hooks::BeforeCheckValue|API-MMAPI-Input-Hooks-BeforeCheckValue]] enables automatically for you.
 
 The pull-style helpers (`KeyboardCheckPressed`, `GamepadIsConnected`, `GetFirstConnectedGamepadSlot`, `GamepadButtonCheckPressed`) do not require Enable.
 

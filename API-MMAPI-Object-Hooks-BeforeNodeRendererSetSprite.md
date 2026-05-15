@@ -12,7 +12,7 @@ MMAPI::Status BeforeNodeRendererSetSprite(
 
 ## Context
 
-The callback receives [`MMAPI::Object::NodeRendererSetSpriteContext`](API-MMAPI-Object-NodeRendererSetSpriteContext.md).
+The callback receives [[MMAPI::Object::NodeRendererSetSpriteContext|API-MMAPI-Object-NodeRendererSetSpriteContext]].
 
 | Function | Usage |
 | -------- | ----- |

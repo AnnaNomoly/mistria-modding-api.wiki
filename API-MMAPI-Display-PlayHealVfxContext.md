@@ -1,6 +1,6 @@
 # API: MMAPI::Display::PlayHealVfxContext
 
-Context passed to [`MMAPI::Display::Hooks::BeforePlayHealVfx`](API-MMAPI-Display-Hooks-BeforePlayHealVfx.md).
+Context passed to [[MMAPI::Display::Hooks::BeforePlayHealVfx|API-MMAPI-Display-Hooks-BeforePlayHealVfx]].
 
 ## Header
 

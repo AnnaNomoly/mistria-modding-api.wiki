@@ -12,7 +12,7 @@ MMAPI::Status BeforePlayHealVfx(
 
 ## Context
 
-The callback receives [`MMAPI::Display::PlayHealVfxContext`](API-MMAPI-Display-PlayHealVfxContext.md).
+The callback receives [[MMAPI::Display::PlayHealVfxContext|API-MMAPI-Display-PlayHealVfxContext]].
 
 | Function | Usage |
 | -------- | ----- |
@@ -21,7 +21,7 @@ The callback receives [`MMAPI::Display::PlayHealVfxContext`](API-MMAPI-Display-P
 ## Parameters
 
 `callback`
-: A function called with a mutable [`MMAPI::Display::PlayHealVfxContext`](API-MMAPI-Display-PlayHealVfxContext.md). Call `ctx.Cancel()` to prevent the game's `play_heal_vfx` script from running this fire.
+: A function called with a mutable [[MMAPI::Display::PlayHealVfxContext|API-MMAPI-Display-PlayHealVfxContext]]. Call `ctx.Cancel()` to prevent the game's `play_heal_vfx` script from running this fire.
 
 ## Usage
 

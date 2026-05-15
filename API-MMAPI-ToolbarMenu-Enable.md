@@ -10,7 +10,7 @@ MMAPI::Status Enable();
 
 ## Usage
 
-Call once from your `ModuleInitialize`, after `MMAPI::Initialize`. Required to use [`ForceUpdate`](API-MMAPI-ToolbarMenu-ForceUpdate.md).
+Call once from your `ModuleInitialize`, after `MMAPI::Initialize`. Required to use [[ForceUpdate|API-MMAPI-ToolbarMenu-ForceUpdate]].
 
 ```cpp
 MMAPI::Initialize(g_ModuleInterface, global_instance, Module, "MyMod", "1.0.0");

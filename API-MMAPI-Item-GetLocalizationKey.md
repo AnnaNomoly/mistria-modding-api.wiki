@@ -25,7 +25,7 @@ if (key.m_Kind == YYTK::VALUE_STRING)
 ```
 
 > [!TIP]
-> If you need the resolved display name directly, use [`MMAPI::Item::GetLocalizedName`](API-MMAPI-Item-GetLocalizedName.md), it combines this lookup with localization in one call.
+> If you need the resolved display name directly, use [[MMAPI::Item::GetLocalizedName|API-MMAPI-Item-GetLocalizedName]], it combines this lookup with localization in one call.
 
 ## Return Value
 

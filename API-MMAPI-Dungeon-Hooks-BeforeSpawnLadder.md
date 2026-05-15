@@ -12,7 +12,7 @@ MMAPI::Status BeforeSpawnLadder(
 
 ## Context
 
-The callback receives [`MMAPI::Dungeon::SpawnLadderContext`](API-MMAPI-Dungeon-SpawnLadderContext.md).
+The callback receives [[MMAPI::Dungeon::SpawnLadderContext|API-MMAPI-Dungeon-SpawnLadderContext]].
 
 | Function | Usage |
 | -------- | ----- |
@@ -21,7 +21,7 @@ The callback receives [`MMAPI::Dungeon::SpawnLadderContext`](API-MMAPI-Dungeon-S
 ## Parameters
 
 `callback`
-: A function called with a mutable [`MMAPI::Dungeon::SpawnLadderContext`](API-MMAPI-Dungeon-SpawnLadderContext.md). Use `ctx.Cancel()` to prevent the ladder from spawning.
+: A function called with a mutable [[MMAPI::Dungeon::SpawnLadderContext|API-MMAPI-Dungeon-SpawnLadderContext]]. Use `ctx.Cancel()` to prevent the ladder from spawning.
 
 ## Usage
 

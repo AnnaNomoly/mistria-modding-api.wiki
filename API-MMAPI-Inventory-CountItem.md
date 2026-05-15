@@ -25,7 +25,7 @@ if (count.m_Kind != YYTK::VALUE_UNDEFINED)
 ```
 
 > [!IMPORTANT]
-> Requires [`MMAPI::Inventory::Enable`](API-MMAPI-Inventory-Enable.md) to have been called.
+> Requires [[MMAPI::Inventory::Enable|API-MMAPI-Inventory-Enable]] to have been called.
 
 ## Return Value
 

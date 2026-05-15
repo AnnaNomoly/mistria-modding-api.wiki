@@ -1,6 +1,6 @@
 # API: MMAPI::Dungeon::DungeonRoomStartContext
 
-Context passed to [`MMAPI::Dungeon::Hooks::AfterDungeonRoomStart`](API-MMAPI-Dungeon-Hooks-AfterDungeonRoomStart.md).
+Context passed to [[MMAPI::Dungeon::Hooks::AfterDungeonRoomStart|API-MMAPI-Dungeon-Hooks-AfterDungeonRoomStart]].
 
 ## Header
 

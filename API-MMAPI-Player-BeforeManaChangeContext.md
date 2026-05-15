@@ -1,6 +1,6 @@
 # API: MMAPI::Player::BeforeManaChangeContext
 
-Context passed to [`MMAPI::Player::Hooks::BeforeManaChange`](API-MMAPI-Player-Hooks-BeforeManaChange.md).
+Context passed to [[MMAPI::Player::Hooks::BeforeManaChange|API-MMAPI-Player-Hooks-BeforeManaChange]].
 
 ## Header
 

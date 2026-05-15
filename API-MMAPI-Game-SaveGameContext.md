@@ -1,6 +1,6 @@
 # API: MMAPI::Game::SaveGameContext
 
-Context passed to [`MMAPI::Game::Hooks::BeforeSaveGame`](API-MMAPI-Game-Hooks-BeforeSaveGame.md).
+Context passed to [[MMAPI::Game::Hooks::BeforeSaveGame|API-MMAPI-Game-Hooks-BeforeSaveGame]].
 
 ## Header
 

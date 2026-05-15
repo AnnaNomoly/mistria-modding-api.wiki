@@ -1,6 +1,6 @@
 # API: MMAPI::Text::PlayTextContext
 
-Context passed to [`MMAPI::Text::Hooks::BeforePlayText`](API-MMAPI-Text-Hooks-BeforePlayText.md).
+Context passed to [[MMAPI::Text::Hooks::BeforePlayText|API-MMAPI-Text-Hooks-BeforePlayText]].
 
 ## Header
 

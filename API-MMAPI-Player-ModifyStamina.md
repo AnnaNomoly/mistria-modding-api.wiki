@@ -15,7 +15,7 @@ Adjusts Ari's current stamina by the given signed amount.
 The amount to add to Ari's current stamina. Negative values reduce stamina.
 
 > [!IMPORTANT]
-> Requires [`MMAPI::Player::Enable`](API-MMAPI-Player-Enable.md) to have been called.
+> Requires [[MMAPI::Player::Enable|API-MMAPI-Player-Enable]] to have been called.
 
 ## Return Value
 

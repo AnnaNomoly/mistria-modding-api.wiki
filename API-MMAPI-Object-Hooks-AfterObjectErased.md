@@ -12,7 +12,7 @@ MMAPI::Status AfterObjectErased(
 
 ## Context
 
-The callback receives [`MMAPI::Object::ObjectErasedContext`](API-MMAPI-Object-ObjectErasedContext.md).
+The callback receives [[MMAPI::Object::ObjectErasedContext|API-MMAPI-Object-ObjectErasedContext]].
 
 | Function | Usage |
 | -------- | ----- |

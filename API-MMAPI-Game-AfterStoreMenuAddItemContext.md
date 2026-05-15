@@ -1,6 +1,6 @@
 # API: MMAPI::Game::AfterStoreMenuAddItemContext
 
-Context passed to [`MMAPI::Game::Hooks::AfterStoreMenuAddItem`](API-MMAPI-Game-Hooks-AfterStoreMenuAddItem.md).
+Context passed to [[MMAPI::Game::Hooks::AfterStoreMenuAddItem|API-MMAPI-Game-Hooks-AfterStoreMenuAddItem]].
 
 ## Header
 

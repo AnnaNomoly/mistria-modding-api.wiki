@@ -1,6 +1,6 @@
 # API: MMAPI::Monster::SpawnMonsterContext
 
-Context passed to [`MMAPI::Monster::Hooks::BeforeMonsterSpawn`](API-MMAPI-Monster-Hooks-BeforeMonsterSpawn.md).
+Context passed to [[MMAPI::Monster::Hooks::BeforeMonsterSpawn|API-MMAPI-Monster-Hooks-BeforeMonsterSpawn]].
 
 ## Header
 

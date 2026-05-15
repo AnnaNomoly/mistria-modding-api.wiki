@@ -12,7 +12,7 @@ MMAPI::Status BeforeManaChange(
 
 ## Context
 
-The callback receives [`MMAPI::Player::BeforeManaChangeContext`](API-MMAPI-Player-BeforeManaChangeContext.md).
+The callback receives [[MMAPI::Player::BeforeManaChangeContext|API-MMAPI-Player-BeforeManaChangeContext]].
 
 | Function | Usage |
 | -------- | ----- |

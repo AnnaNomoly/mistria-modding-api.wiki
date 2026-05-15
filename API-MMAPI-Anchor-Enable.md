@@ -10,7 +10,7 @@ MMAPI::Status Enable();
 
 ## Usage
 
-Call once from your `ModuleInitialize`, after `MMAPI::Initialize`. Registering [`Hooks::BeforeBeginStep`](API-MMAPI-Anchor-Hooks-BeforeBeginStep.md) enables automatically for you.
+Call once from your `ModuleInitialize`, after `MMAPI::Initialize`. Registering [[Hooks::BeforeBeginStep|API-MMAPI-Anchor-Hooks-BeforeBeginStep]] enables automatically for you.
 
 ```cpp
 MMAPI::Initialize(g_ModuleInterface, global_instance, Module, "MyMod", "1.0.0");

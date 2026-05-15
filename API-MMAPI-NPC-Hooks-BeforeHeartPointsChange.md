@@ -12,7 +12,7 @@ MMAPI::Status BeforeHeartPointsChange(
 
 ## Context
 
-The callback receives [`MMAPI::NPC::HeartPointsChangedContext`](API-MMAPI-NPC-HeartPointsChangedContext.md).
+The callback receives [[MMAPI::NPC::HeartPointsChangedContext|API-MMAPI-NPC-HeartPointsChangedContext]].
 
 | Function | Usage |
 | -------- | ----- |

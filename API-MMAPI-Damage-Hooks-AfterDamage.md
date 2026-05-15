@@ -12,7 +12,7 @@ MMAPI::Status AfterDamage(
 
 ## Context
 
-The callback receives [`MMAPI::Damage::AfterDamageContext`](API-MMAPI-Damage-AfterDamageContext.md).
+The callback receives [[MMAPI::Damage::AfterDamageContext|API-MMAPI-Damage-AfterDamageContext]].
 
 | Function | Usage |
 | -------- | ----- |
@@ -28,9 +28,9 @@ The callback receives [`MMAPI::Damage::AfterDamageContext`](API-MMAPI-Damage-Aft
 ## Parameters
 
 `callback`
-: A function called with a [`MMAPI::Damage::AfterDamageContext`](API-MMAPI-Damage-AfterDamageContext.md). It exposes the script's return value plus a read-only view of the damage packet.
+: A function called with a [[MMAPI::Damage::AfterDamageContext|API-MMAPI-Damage-AfterDamageContext]]. It exposes the script's return value plus a read-only view of the damage packet.
 
-The context is intentionally read-only. Modifying damage, critical, or knockback after the script has run has no effect on the in-flight hit. Use [`BeforeDamage`](API-MMAPI-Damage-Hooks-BeforeDamage.md) for mutations, and cache the raw packet there if you need broader struct access after the script returns.
+The context is intentionally read-only. Modifying damage, critical, or knockback after the script has run has no effect on the in-flight hit. Use [[BeforeDamage|API-MMAPI-Damage-Hooks-BeforeDamage]] for mutations, and cache the raw packet there if you need broader struct access after the script returns.
 
 ## Usage
 

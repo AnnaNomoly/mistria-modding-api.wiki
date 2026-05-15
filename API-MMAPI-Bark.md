@@ -16,14 +16,14 @@ Call `MMAPI::Bark::Enable()` before using helpers that depend on live game state
 
 ### Setup
 
-- [`MMAPI::Bark::Enable`](API-MMAPI-Bark-Enable.md)
+- [[MMAPI::Bark::Enable|API-MMAPI-Bark-Enable]]
 
 ### Types And Contexts
 
-- [`MMAPI::Bark::Icons`](API-MMAPI-Bark-Icons.md)
+- [[MMAPI::Bark::Icons|API-MMAPI-Bark-Icons]]
 
 ### Functions
 
-- [`MMAPI::Bark::Emit`](API-MMAPI-Bark-Emit.md)
-- [`MMAPI::Bark::ForEachIcon`](API-MMAPI-Bark-ForEachIcon.md)
+- [[MMAPI::Bark::Emit|API-MMAPI-Bark-Emit]]
+- [[MMAPI::Bark::ForEachIcon|API-MMAPI-Bark-ForEachIcon]]
 

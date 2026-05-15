@@ -25,8 +25,8 @@ This function does not return a value.
 
 ## Notes
 
-The default sink is [`MMAPI::Log::Sinks::Console`](API-MMAPI-Log-Sinks.md).
+The default sink is [[MMAPI::Log::Sinks::Console|API-MMAPI-Log-Sinks]].
 
-Call this before [`MMAPI::Initialize`](API-MMAPI-Initialize.md) if you want the startup banner to be written to the file log.
+Call this before [[MMAPI::Initialize|API-MMAPI-Initialize]] if you want the startup banner to be written to the file log.
 
 `MMAPI::Log::Trace` is always file-only. It never writes to the console, even when the console sink is enabled.

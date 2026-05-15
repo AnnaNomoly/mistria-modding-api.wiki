@@ -1,6 +1,6 @@
 # API: MMAPI::Item::DropItemContext
 
-Context passed to [`MMAPI::Item::Hooks::BeforeDropItem`](API-MMAPI-Item-Hooks-BeforeDropItem.md).
+Context passed to [[MMAPI::Item::Hooks::BeforeDropItem|API-MMAPI-Item-Hooks-BeforeDropItem]].
 
 ## Header
 

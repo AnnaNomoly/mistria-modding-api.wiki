@@ -25,6 +25,6 @@ This function does not return a value.
 
 ## Notes
 
-The default level is [`MMAPI::Log::Level::Info`](API-MMAPI-Log-Level.md).
+The default level is [[MMAPI::Log::Level::Info|API-MMAPI-Log-Level]].
 
-Call this before [`MMAPI::Initialize`](API-MMAPI-Initialize.md) if you want MMAPI startup logs to use the new level.
+Call this before [[MMAPI::Initialize|API-MMAPI-Initialize]] if you want MMAPI startup logs to use the new level.

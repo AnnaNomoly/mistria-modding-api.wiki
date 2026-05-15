@@ -1,6 +1,6 @@
 # API: MMAPI::Player::AfterUseActionContext
 
-Context passed to [`MMAPI::Player::Hooks::AfterUseActionComplete`](API-MMAPI-Player-Hooks-AfterUseActionComplete.md).
+Context passed to [[MMAPI::Player::Hooks::AfterUseActionComplete|API-MMAPI-Player-Hooks-AfterUseActionComplete]].
 
 ## Header
 

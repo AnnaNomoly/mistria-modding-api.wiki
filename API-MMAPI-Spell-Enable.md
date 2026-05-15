@@ -1,6 +1,6 @@
 # API: MMAPI::Spell::Enable
 
-Activates Spell utility functions and installs the can_cast_spell / cast_spell hook callbacks. Cascades to [`MMAPI::Instance::Enable`](API-MMAPI-Instance-Enable.md).
+Activates Spell utility functions and installs the can_cast_spell / cast_spell hook callbacks. Cascades to [[MMAPI::Instance::Enable|API-MMAPI-Instance-Enable]].
 
 ## Syntax
 
@@ -10,7 +10,7 @@ MMAPI::Status Enable();
 
 ## Usage
 
-Call once from your `ModuleInitialize`, after `MMAPI::Initialize`. Required to use [`CanCast`](API-MMAPI-Spell-CanCast.md) and [`Cast`](API-MMAPI-Spell-Cast.md).
+Call once from your `ModuleInitialize`, after `MMAPI::Initialize`. Required to use [[CanCast|API-MMAPI-Spell-CanCast]] and [[Cast|API-MMAPI-Spell-Cast]].
 
 ```cpp
 MMAPI::Initialize(g_ModuleInterface, global_instance, Module, "MyMod", "1.0.0");

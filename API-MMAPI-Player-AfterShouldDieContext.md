@@ -1,6 +1,6 @@
 # API: MMAPI::Player::AfterShouldDieContext
 
-Context passed to [`MMAPI::Player::Hooks::AfterShouldDie`](API-MMAPI-Player-Hooks-AfterShouldDie.md).
+Context passed to [[MMAPI::Player::Hooks::AfterShouldDie|API-MMAPI-Player-Hooks-AfterShouldDie]].
 
 ## Header
 

@@ -29,7 +29,7 @@ void HandleGetWeather()
 MMAPI::Weather::Hooks::BeforeGetWeather(HandleGetWeather);
 ```
 
-Pair with [`Game::Hooks::BeforeSetupMainScreen`](API-MMAPI-Game-Hooks-BeforeSetupMainScreen.md) to reset the flag when the player returns to the title screen.
+Pair with [[Game::Hooks::BeforeSetupMainScreen|API-MMAPI-Game-Hooks-BeforeSetupMainScreen]] to reset the flag when the player returns to the title screen.
 
 ## Return Value
 

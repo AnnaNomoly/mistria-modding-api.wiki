@@ -12,7 +12,7 @@ MMAPI::Status AfterShouldDie(
 
 ## Context
 
-The callback receives [`MMAPI::Player::AfterShouldDieContext`](API-MMAPI-Player-AfterShouldDieContext.md).
+The callback receives [[MMAPI::Player::AfterShouldDieContext|API-MMAPI-Player-AfterShouldDieContext]].
 
 | Function | Usage |
 | -------- | ----- |

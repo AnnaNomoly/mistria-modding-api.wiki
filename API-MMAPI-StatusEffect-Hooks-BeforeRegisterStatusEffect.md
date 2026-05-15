@@ -12,7 +12,7 @@ MMAPI::Status BeforeRegisterStatusEffect(
 
 ## Context
 
-The callback receives [`MMAPI::StatusEffect::RegisterStatusEffectContext`](API-MMAPI-StatusEffect-RegisterStatusEffectContext.md).
+The callback receives [[MMAPI::StatusEffect::RegisterStatusEffectContext|API-MMAPI-StatusEffect-RegisterStatusEffectContext]].
 
 | Function | Usage |
 | -------- | ----- |
@@ -27,7 +27,7 @@ The callback receives [`MMAPI::StatusEffect::RegisterStatusEffectContext`](API-M
 ## Parameters
 
 `callback`
-: A function called with a mutable [`MMAPI::StatusEffect::RegisterStatusEffectContext`](API-MMAPI-StatusEffect-RegisterStatusEffectContext.md). Use `ctx.SetAmount()` to modify the magnitude, `ctx.SetFinish()` to adjust the end time, or `ctx.Cancel()` to prevent registration entirely.
+: A function called with a mutable [[MMAPI::StatusEffect::RegisterStatusEffectContext|API-MMAPI-StatusEffect-RegisterStatusEffectContext]]. Use `ctx.SetAmount()` to modify the magnitude, `ctx.SetFinish()` to adjust the end time, or `ctx.Cancel()` to prevent registration entirely.
 
 Reading from the context does not rewrite the game's original arguments. Only values changed with `ctx.SetAmount()` or `ctx.SetFinish()` are written back before registration continues.
 

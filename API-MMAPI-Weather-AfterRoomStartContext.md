@@ -1,6 +1,6 @@
 # API: MMAPI::Weather::AfterRoomStartContext
 
-Context passed to [`MMAPI::Weather::Hooks::AfterRoomStart`](API-MMAPI-Weather-Hooks-AfterRoomStart.md).
+Context passed to [[MMAPI::Weather::Hooks::AfterRoomStart|API-MMAPI-Weather-Hooks-AfterRoomStart]].
 
 ## Header
 

@@ -12,7 +12,7 @@ MMAPI::Status AfterHealthChange(
 
 ## Context
 
-The callback receives [`MMAPI::Player::AfterHealthChangeContext`](API-MMAPI-Player-AfterHealthChangeContext.md).
+The callback receives [[MMAPI::Player::AfterHealthChangeContext|API-MMAPI-Player-AfterHealthChangeContext]].
 
 | Function | Usage |
 | -------- | ----- |
@@ -21,7 +21,7 @@ The callback receives [`MMAPI::Player::AfterHealthChangeContext`](API-MMAPI-Play
 ## Parameters
 
 `callback`
-: A function called with a [`MMAPI::Player::AfterHealthChangeContext`](API-MMAPI-Player-AfterHealthChangeContext.md). Read `ctx.GetAmount()` for the final delta the game applied, already includes any `BeforeHealthChange` mutations. Negative values are damage; positive values are healing.
+: A function called with a [[MMAPI::Player::AfterHealthChangeContext|API-MMAPI-Player-AfterHealthChangeContext]]. Read `ctx.GetAmount()` for the final delta the game applied, already includes any `BeforeHealthChange` mutations. Negative values are damage; positive values are healing.
 
 ## Usage
 

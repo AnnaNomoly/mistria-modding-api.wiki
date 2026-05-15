@@ -25,7 +25,7 @@ MMAPI::Dungeon::SpawnLadder(ari_x, ari_y);
 ```
 
 > [!IMPORTANT]
-> Requires [`MMAPI::Dungeon::Enable`](API-MMAPI-Dungeon-Enable.md) to have been called and at least one dungeon room to have been entered this session (the DungeonRunner is latched from the on_room_start hook).
+> Requires [[MMAPI::Dungeon::Enable|API-MMAPI-Dungeon-Enable]] to have been called and at least one dungeon room to have been entered this session (the DungeonRunner is latched from the on_room_start hook).
 
 ## Return Value
 

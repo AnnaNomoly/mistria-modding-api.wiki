@@ -12,7 +12,7 @@ MMAPI::Status AfterStaminaChange(
 
 ## Context
 
-The callback receives [`MMAPI::Player::AfterStaminaChangeContext`](API-MMAPI-Player-AfterStaminaChangeContext.md).
+The callback receives [[MMAPI::Player::AfterStaminaChangeContext|API-MMAPI-Player-AfterStaminaChangeContext]].
 
 | Function | Usage |
 | -------- | ----- |

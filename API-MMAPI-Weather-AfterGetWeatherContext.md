@@ -1,6 +1,6 @@
 # API: MMAPI::Weather::AfterGetWeatherContext
 
-Context passed to [`MMAPI::Weather::Hooks::AfterGetWeather`](API-MMAPI-Weather-Hooks-AfterGetWeather.md).
+Context passed to [[MMAPI::Weather::Hooks::AfterGetWeather|API-MMAPI-Weather-Hooks-AfterGetWeather]].
 
 ## Header
 

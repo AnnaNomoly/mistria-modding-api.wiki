@@ -12,7 +12,7 @@ MMAPI::Status AfterGetUiIcon(
 
 ## Context
 
-The callback receives [`MMAPI::Item::GetUiIconContext`](API-MMAPI-Item-GetUiIconContext.md).
+The callback receives [[MMAPI::Item::GetUiIconContext|API-MMAPI-Item-GetUiIconContext]].
 
 | Function | Usage |
 | -------- | ----- |
@@ -24,7 +24,7 @@ The callback receives [`MMAPI::Item::GetUiIconContext`](API-MMAPI-Item-GetUiIcon
 ## Parameters
 
 `callback`
-: A function called with a mutable [`MMAPI::Item::GetUiIconContext`](API-MMAPI-Item-GetUiIconContext.md). Use `ctx.GetSelf()` to read the live item instance, `ctx.GetItemId()` to identify the item (or `-1` if Self is null or the live item struct lacks an `item_id` member), `ctx.GetSpriteAsset()` to see the sprite asset the game computed, and `ctx.SetSpriteAsset(...)` to override it.
+: A function called with a mutable [[MMAPI::Item::GetUiIconContext|API-MMAPI-Item-GetUiIconContext]]. Use `ctx.GetSelf()` to read the live item instance, `ctx.GetItemId()` to identify the item (or `-1` if Self is null or the live item struct lacks an `item_id` member), `ctx.GetSpriteAsset()` to see the sprite asset the game computed, and `ctx.SetSpriteAsset(...)` to override it.
 
 ## Usage
 

@@ -12,7 +12,7 @@ MMAPI::Status AfterGetDisplayDescription(
 
 ## Context
 
-The callback receives [`MMAPI::Item::GetDisplayDescriptionContext`](API-MMAPI-Item-GetDisplayDescriptionContext.md).
+The callback receives [[MMAPI::Item::GetDisplayDescriptionContext|API-MMAPI-Item-GetDisplayDescriptionContext]].
 
 | Function | Usage |
 | -------- | ----- |

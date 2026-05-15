@@ -32,4 +32,4 @@ This function does not return a value.
 
 Debug messages are dropped when the active level is `Info`, `Warn`, or `Error`.
 
-Debug messages use the active sink bitmask from [`SetSinks`](API-MMAPI-Log-SetSinks.md).
+Debug messages use the active sink bitmask from [[SetSinks|API-MMAPI-Log-SetSinks]].

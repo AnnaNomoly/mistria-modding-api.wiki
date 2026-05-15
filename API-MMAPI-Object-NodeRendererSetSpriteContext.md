@@ -1,6 +1,6 @@
 # API: MMAPI::Object::NodeRendererSetSpriteContext
 
-Context passed to [`MMAPI::Object::Hooks::BeforeNodeRendererSetSprite`](API-MMAPI-Object-Hooks-BeforeNodeRendererSetSprite.md).
+Context passed to [[MMAPI::Object::Hooks::BeforeNodeRendererSetSprite|API-MMAPI-Object-Hooks-BeforeNodeRendererSetSprite]].
 
 ## Header
 

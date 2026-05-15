@@ -31,14 +31,14 @@ Registering an `MMAPI::Item::Hooks::*` callback also enables the Item namespace 
 
 | Hook | Purpose |
 | ---- | ------- |
-| [`BeforeUseItem`](API-MMAPI-Item-Hooks-BeforeUseItem.md) | Observe or cancel item usage. |
-| [`BeforeDropItem`](API-MMAPI-Item-Hooks-BeforeDropItem.md) | Observe or cancel item drops. |
-| [`BeforeGiveItem`](API-MMAPI-Item-Hooks-BeforeGiveItem.md) | Observe or modify items being given. |
-| [`AfterGetUiIcon`](API-MMAPI-Item-Hooks-AfterGetUiIcon.md) | Replace item UI icons. |
-| [`AfterGetDisplayName`](API-MMAPI-Item-Hooks-AfterGetDisplayName.md) | Replace item display names. |
-| [`AfterGetDisplayDescription`](API-MMAPI-Item-Hooks-AfterGetDisplayDescription.md) | Replace item display descriptions. |
-| [`AfterCreateItemPrototypes`](API-MMAPI-Item-Hooks-AfterCreateItemPrototypes.md) | Read the item prototype array after the game creates it. |
-| [`BeforeGetTreasure`](API-MMAPI-Item-Hooks-BeforeGetTreasure.md) | Observe treasure source information before treasure is rolled. |
+| [[BeforeUseItem|API-MMAPI-Item-Hooks-BeforeUseItem]] | Observe or cancel item usage. |
+| [[BeforeDropItem|API-MMAPI-Item-Hooks-BeforeDropItem]] | Observe or cancel item drops. |
+| [[BeforeGiveItem|API-MMAPI-Item-Hooks-BeforeGiveItem]] | Observe or modify items being given. |
+| [[AfterGetUiIcon|API-MMAPI-Item-Hooks-AfterGetUiIcon]] | Replace item UI icons. |
+| [[AfterGetDisplayName|API-MMAPI-Item-Hooks-AfterGetDisplayName]] | Replace item display names. |
+| [[AfterGetDisplayDescription|API-MMAPI-Item-Hooks-AfterGetDisplayDescription]] | Replace item display descriptions. |
+| [[AfterCreateItemPrototypes|API-MMAPI-Item-Hooks-AfterCreateItemPrototypes]] | Read the item prototype array after the game creates it. |
+| [[BeforeGetTreasure|API-MMAPI-Item-Hooks-BeforeGetTreasure]] | Observe treasure source information before treasure is rolled. |
 
 ## Dependencies
 
@@ -46,8 +46,8 @@ Registering an `MMAPI::Item::Hooks::*` callback also enables the Item namespace 
 
 | Namespace | Why |
 | --------- | --- |
-| [`MMAPI::Instance`](API-MMAPI-Instance-Enable.md) | Required for Ari context used by Item helpers such as `Drop`. |
-| [`MMAPI::Text`](API-MMAPI-Text-Enable.md) | Required for localized item names. |
+| [[MMAPI::Instance|API-MMAPI-Instance-Enable]] | Required for Ari context used by Item helpers such as `Drop`. |
+| [[MMAPI::Text|API-MMAPI-Text-Enable]] | Required for localized item names. |
 
 ## Return Value
 

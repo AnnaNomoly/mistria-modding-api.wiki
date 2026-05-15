@@ -12,7 +12,7 @@ MMAPI::Status AfterGetWeather(
 
 ## Context
 
-The callback receives [`MMAPI::Weather::AfterGetWeatherContext`](API-MMAPI-Weather-AfterGetWeatherContext.md).
+The callback receives [[MMAPI::Weather::AfterGetWeatherContext|API-MMAPI-Weather-AfterGetWeatherContext]].
 
 | Function | Usage |
 | -------- | ----- |

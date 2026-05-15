@@ -16,7 +16,7 @@ MMAPI::Text::CloseTextbox();
 ```
 
 > [!IMPORTANT]
-> Requires [`MMAPI::Text::Enable`](API-MMAPI-Text-Enable.md) to have been called, and at least one textbox to have been played by the game (the latch is populated from the `play_text` hook the first time any textbox displays).
+> Requires [[MMAPI::Text::Enable|API-MMAPI-Text-Enable]] to have been called, and at least one textbox to have been played by the game (the latch is populated from the `play_text` hook the first time any textbox displays).
 
 ## Return Value
 

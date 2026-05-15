@@ -22,7 +22,7 @@ MMAPI::Player::ModifyRenown(-1);
 ```
 
 > [!IMPORTANT]
-> Requires [`MMAPI::Player::Enable`](API-MMAPI-Player-Enable.md) to have been called.
+> Requires [[MMAPI::Player::Enable|API-MMAPI-Player-Enable]] to have been called.
 
 ## Return Value
 

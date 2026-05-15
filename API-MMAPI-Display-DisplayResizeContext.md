@@ -1,6 +1,6 @@
 # API: MMAPI::Display::DisplayResizeContext
 
-Context passed to [`MMAPI::Display::Hooks::AfterDisplayResize`](API-MMAPI-Display-Hooks-AfterDisplayResize.md).
+Context passed to [[MMAPI::Display::Hooks::AfterDisplayResize|API-MMAPI-Display-Hooks-AfterDisplayResize]].
 
 ## Header
 

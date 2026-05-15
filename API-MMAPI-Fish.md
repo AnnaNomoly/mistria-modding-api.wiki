@@ -16,10 +16,10 @@ Call `MMAPI::Fish::Enable()` before using helpers that depend on live game state
 
 ### Setup
 
-- [`MMAPI::Fish::Enable`](API-MMAPI-Fish-Enable.md)
+- [[MMAPI::Fish::Enable|API-MMAPI-Fish-Enable]]
 
 ### Hooks
 
-- [`MMAPI::Fish::Hooks::AfterDiveCelebration`](API-MMAPI-Fish-Hooks-AfterDiveCelebration.md)
-- [`MMAPI::Fish::Hooks::AfterFishCelebration`](API-MMAPI-Fish-Hooks-AfterFishCelebration.md)
+- [[MMAPI::Fish::Hooks::AfterDiveCelebration|API-MMAPI-Fish-Hooks-AfterDiveCelebration]]
+- [[MMAPI::Fish::Hooks::AfterFishCelebration|API-MMAPI-Fish-Hooks-AfterFishCelebration]]
 

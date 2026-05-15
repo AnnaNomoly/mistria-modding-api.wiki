@@ -1,6 +1,6 @@
 # API: MMAPI::Object::FurniturePlacedContext
 
-Context passed to [`MMAPI::Object::Hooks::AfterFurniturePlaced`](API-MMAPI-Object-Hooks-AfterFurniturePlaced.md).
+Context passed to [[MMAPI::Object::Hooks::AfterFurniturePlaced|API-MMAPI-Object-Hooks-AfterFurniturePlaced]].
 
 ## Header
 

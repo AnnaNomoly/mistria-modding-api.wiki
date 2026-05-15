@@ -1,6 +1,6 @@
 # API: MMAPI::Item::GetDisplayNameContext
 
-Context passed to [`MMAPI::Item::Hooks::AfterGetDisplayName`](API-MMAPI-Item-Hooks-AfterGetDisplayName.md).
+Context passed to [[MMAPI::Item::Hooks::AfterGetDisplayName|API-MMAPI-Item-Hooks-AfterGetDisplayName]].
 
 ## Header
 

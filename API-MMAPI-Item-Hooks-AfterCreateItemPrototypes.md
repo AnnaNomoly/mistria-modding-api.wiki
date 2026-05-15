@@ -15,7 +15,7 @@ MMAPI::Status AfterCreateItemPrototypes(
 ## Parameters
 
 `callback`
-: A function called with [`MMAPI::Item::CreateItemPrototypesContext`](API-MMAPI-Item-CreateItemPrototypesContext.md).
+: A function called with [[MMAPI::Item::CreateItemPrototypesContext|API-MMAPI-Item-CreateItemPrototypesContext]].
 
 ## Context
 

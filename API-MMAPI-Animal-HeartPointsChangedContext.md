@@ -1,6 +1,6 @@
 # API: MMAPI::Animal::HeartPointsChangedContext
 
-Context passed to [`MMAPI::Animal::Hooks::BeforeHeartPointsChange`](API-MMAPI-Animal-Hooks-BeforeHeartPointsChange.md).
+Context passed to [[MMAPI::Animal::Hooks::BeforeHeartPointsChange|API-MMAPI-Animal-Hooks-BeforeHeartPointsChange]].
 
 ## Header
 

@@ -1,8 +1,8 @@
 # API: MMAPI::VitalsMenu::SetMaxHealth
 
-Updates the HUD health bar's displayed maximum value. **Does not modify Ari's actual max health.** Only the rendered bar's max changes. Typically paired with [`SetHealth`](API-MMAPI-VitalsMenu-SetHealth.md) so the current-fill stays consistent with the new max.
+Updates the HUD health bar's displayed maximum value. **Does not modify Ari's actual max health.** Only the rendered bar's max changes. Typically paired with [[SetHealth|API-MMAPI-VitalsMenu-SetHealth]] so the current-fill stays consistent with the new max.
 
-MMAPI uses the live VitalsMenu observed by [`MMAPI::VitalsMenu::Enable`](API-MMAPI-VitalsMenu-Enable.md), so callers do not need to pass Self/Other.
+MMAPI uses the live VitalsMenu observed by [[MMAPI::VitalsMenu::Enable|API-MMAPI-VitalsMenu-Enable]], so callers do not need to pass Self/Other.
 
 ## Syntax
 
@@ -24,7 +24,7 @@ MMAPI::VitalsMenu::SetHealth(current_health, 200);
 ```
 
 > [!IMPORTANT]
-> Requires [`MMAPI::VitalsMenu::Enable`](API-MMAPI-VitalsMenu-Enable.md) to have been called, and at least one `set_max_health` call to have been observed (i.e. the player is past the title screen and the HUD has initialized at least once).
+> Requires [[MMAPI::VitalsMenu::Enable|API-MMAPI-VitalsMenu-Enable]] to have been called, and at least one `set_max_health` call to have been observed (i.e. the player is past the title screen and the HUD has initialized at least once).
 
 ## Return Value
 

@@ -12,7 +12,7 @@ MMAPI::Status AfterGetSelections(
 
 ## Context
 
-The callback receives [`MMAPI::Gossip::AfterGetSelectionsContext`](API-MMAPI-Gossip-AfterGetSelectionsContext.md).
+The callback receives [[MMAPI::Gossip::AfterGetSelectionsContext|API-MMAPI-Gossip-AfterGetSelectionsContext]].
 
 | Function | Usage |
 | -------- | ----- |

@@ -16,19 +16,19 @@ This namespace does not expose `Enable()`. Use it after `MMAPI::Initialize` when
 
 ### Functions
 
-- [`MMAPI::Engine::AssetGetIndex`](API-MMAPI-Engine-AssetGetIndex.md)
-- [`MMAPI::Engine::AudioIsPlaying`](API-MMAPI-Engine-AudioIsPlaying.md)
-- [`MMAPI::Engine::GetWindowHeight`](API-MMAPI-Engine-GetWindowHeight.md)
-- [`MMAPI::Engine::GetWindowWidth`](API-MMAPI-Engine-GetWindowWidth.md)
-- [`MMAPI::Engine::GlobalVariableExists`](API-MMAPI-Engine-GlobalVariableExists.md)
-- [`MMAPI::Engine::GlobalVariableGet`](API-MMAPI-Engine-GlobalVariableGet.md)
-- [`MMAPI::Engine::GlobalVariableSet`](API-MMAPI-Engine-GlobalVariableSet.md)
-- [`MMAPI::Engine::IsNumeric`](API-MMAPI-Engine-IsNumeric.md)
-- [`MMAPI::Engine::IsObject`](API-MMAPI-Engine-IsObject.md)
-- [`MMAPI::Engine::PlaySoundEffect`](API-MMAPI-Engine-PlaySoundEffect.md)
-- [`MMAPI::Engine::StopSoundEffect`](API-MMAPI-Engine-StopSoundEffect.md)
-- [`MMAPI::Engine::StructVariableExists`](API-MMAPI-Engine-StructVariableExists.md)
-- [`MMAPI::Engine::StructVariableGet`](API-MMAPI-Engine-StructVariableGet.md)
-- [`MMAPI::Engine::StructVariableRemove`](API-MMAPI-Engine-StructVariableRemove.md)
-- [`MMAPI::Engine::StructVariableSet`](API-MMAPI-Engine-StructVariableSet.md)
+- [[MMAPI::Engine::AssetGetIndex|API-MMAPI-Engine-AssetGetIndex]]
+- [[MMAPI::Engine::AudioIsPlaying|API-MMAPI-Engine-AudioIsPlaying]]
+- [[MMAPI::Engine::GetWindowHeight|API-MMAPI-Engine-GetWindowHeight]]
+- [[MMAPI::Engine::GetWindowWidth|API-MMAPI-Engine-GetWindowWidth]]
+- [[MMAPI::Engine::GlobalVariableExists|API-MMAPI-Engine-GlobalVariableExists]]
+- [[MMAPI::Engine::GlobalVariableGet|API-MMAPI-Engine-GlobalVariableGet]]
+- [[MMAPI::Engine::GlobalVariableSet|API-MMAPI-Engine-GlobalVariableSet]]
+- [[MMAPI::Engine::IsNumeric|API-MMAPI-Engine-IsNumeric]]
+- [[MMAPI::Engine::IsObject|API-MMAPI-Engine-IsObject]]
+- [[MMAPI::Engine::PlaySoundEffect|API-MMAPI-Engine-PlaySoundEffect]]
+- [[MMAPI::Engine::StopSoundEffect|API-MMAPI-Engine-StopSoundEffect]]
+- [[MMAPI::Engine::StructVariableExists|API-MMAPI-Engine-StructVariableExists]]
+- [[MMAPI::Engine::StructVariableGet|API-MMAPI-Engine-StructVariableGet]]
+- [[MMAPI::Engine::StructVariableRemove|API-MMAPI-Engine-StructVariableRemove]]
+- [[MMAPI::Engine::StructVariableSet|API-MMAPI-Engine-StructVariableSet]]
 

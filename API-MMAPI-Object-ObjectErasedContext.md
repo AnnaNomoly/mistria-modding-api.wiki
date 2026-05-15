@@ -1,6 +1,6 @@
 # API: MMAPI::Object::ObjectErasedContext
 
-Context passed to [`MMAPI::Object::Hooks::AfterObjectErased`](API-MMAPI-Object-Hooks-AfterObjectErased.md).
+Context passed to [[MMAPI::Object::Hooks::AfterObjectErased|API-MMAPI-Object-Hooks-AfterObjectErased]].
 
 ## Header
 

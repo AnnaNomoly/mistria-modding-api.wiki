@@ -17,7 +17,7 @@ bool SpawnMonster(int room_x, int room_y, MMAPI::Monster::Ids monster);
 : The Y position in room coordinates where the monster should spawn.
 
 `monster`
-: The monster type to spawn. Use one of the values from [`MMAPI::Monster::Ids`](API-MMAPI-Monster-Ids.md).
+: The monster type to spawn. Use one of the values from [[MMAPI::Monster::Ids|API-MMAPI-Monster-Ids]].
 
 ## Usage
 
@@ -26,7 +26,7 @@ MMAPI::Monster::SpawnMonster(200, 160, MMAPI::Monster::Ids::RockclodBlue);
 ```
 
 > [!IMPORTANT]
-> Requires [`MMAPI::Monster::Enable`](API-MMAPI-Monster-Enable.md) to have been called and at least one dungeon room to have been entered this session (the DungeonRunner is latched from the on_room_start hook).
+> Requires [[MMAPI::Monster::Enable|API-MMAPI-Monster-Enable]] to have been called and at least one dungeon room to have been entered this session (the DungeonRunner is latched from the on_room_start hook).
 
 ## Return Value
 

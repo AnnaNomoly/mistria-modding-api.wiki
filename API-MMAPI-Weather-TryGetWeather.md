@@ -29,7 +29,7 @@ if (MMAPI::Weather::TryGetWeather(weather))
 ```
 
 > [!IMPORTANT]
-> Requires [`MMAPI::Weather::Enable`](API-MMAPI-Weather-Enable.md) to have been called.
+> Requires [[MMAPI::Weather::Enable|API-MMAPI-Weather-Enable]] to have been called.
 
 ## Return Value
 

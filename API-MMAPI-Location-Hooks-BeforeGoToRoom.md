@@ -12,7 +12,7 @@ MMAPI::Status BeforeGoToRoom(
 
 ## Context
 
-The callback receives [`MMAPI::Location::BeforeGoToRoomContext`](API-MMAPI-Location-BeforeGoToRoomContext.md).
+The callback receives [[MMAPI::Location::BeforeGoToRoomContext|API-MMAPI-Location-BeforeGoToRoomContext]].
 
 | Function | Usage |
 | -------- | ----- |
@@ -22,7 +22,7 @@ The callback receives [`MMAPI::Location::BeforeGoToRoomContext`](API-MMAPI-Locat
 ## Parameters
 
 `callback`
-: A function called with a mutable [`MMAPI::Location::BeforeGoToRoomContext`](API-MMAPI-Location-BeforeGoToRoomContext.md).
+: A function called with a mutable [[MMAPI::Location::BeforeGoToRoomContext|API-MMAPI-Location-BeforeGoToRoomContext]].
 
 ## Usage
 

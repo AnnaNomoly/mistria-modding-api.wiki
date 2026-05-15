@@ -16,9 +16,9 @@ Call `MMAPI::T2::Enable()` before using helpers that depend on live game state. 
 
 ### Setup
 
-- [`MMAPI::T2::Enable`](API-MMAPI-T2-Enable.md)
+- [[MMAPI::T2::Enable|API-MMAPI-T2-Enable]]
 
 ### Functions
 
-- [`MMAPI::T2::Read`](API-MMAPI-T2-Read.md)
+- [[MMAPI::T2::Read|API-MMAPI-T2-Read]]
 

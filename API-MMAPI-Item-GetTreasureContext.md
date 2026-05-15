@@ -1,6 +1,6 @@
 # API: MMAPI::Item::GetTreasureContext
 
-Context passed to [`MMAPI::Item::Hooks::BeforeGetTreasure`](API-MMAPI-Item-Hooks-BeforeGetTreasure.md).
+Context passed to [[MMAPI::Item::Hooks::BeforeGetTreasure|API-MMAPI-Item-Hooks-BeforeGetTreasure]].
 
 ## Header
 

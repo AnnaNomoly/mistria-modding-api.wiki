@@ -12,7 +12,7 @@ MMAPI::Status BeforeCancelStatusEffect(
 
 ## Context
 
-The callback receives [`MMAPI::StatusEffect::CancelStatusEffectContext`](API-MMAPI-StatusEffect-CancelStatusEffectContext.md).
+The callback receives [[MMAPI::StatusEffect::CancelStatusEffectContext|API-MMAPI-StatusEffect-CancelStatusEffectContext]].
 
 | Function | Usage |
 | -------- | ----- |
@@ -22,7 +22,7 @@ The callback receives [`MMAPI::StatusEffect::CancelStatusEffectContext`](API-MMA
 ## Parameters
 
 `callback`
-: A function called with a mutable [`MMAPI::StatusEffect::CancelStatusEffectContext`](API-MMAPI-StatusEffect-CancelStatusEffectContext.md). Call `ctx.Cancel()` to prevent the status effect from being removed.
+: A function called with a mutable [[MMAPI::StatusEffect::CancelStatusEffectContext|API-MMAPI-StatusEffect-CancelStatusEffectContext]]. Call `ctx.Cancel()` to prevent the status effect from being removed.
 
 ## Usage
 

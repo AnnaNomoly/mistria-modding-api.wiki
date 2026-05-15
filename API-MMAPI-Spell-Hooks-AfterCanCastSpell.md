@@ -12,7 +12,7 @@ MMAPI::Status AfterCanCastSpell(
 
 ## Context
 
-The callback receives [`MMAPI::Spell::CanCastSpellContext`](API-MMAPI-Spell-CanCastSpellContext.md).
+The callback receives [[MMAPI::Spell::CanCastSpellContext|API-MMAPI-Spell-CanCastSpellContext]].
 
 | Function | Usage |
 | -------- | ----- |
@@ -23,7 +23,7 @@ The callback receives [`MMAPI::Spell::CanCastSpellContext`](API-MMAPI-Spell-CanC
 ## Parameters
 
 `callback`
-: A function called with a mutable [`MMAPI::Spell::CanCastSpellContext`](API-MMAPI-Spell-CanCastSpellContext.md) containing the spell ID and the game's computed result.
+: A function called with a mutable [[MMAPI::Spell::CanCastSpellContext|API-MMAPI-Spell-CanCastSpellContext]] containing the spell ID and the game's computed result.
 
 ## Usage
 

@@ -16,24 +16,24 @@ Call `MMAPI::Location::Enable()` before using helpers that depend on live game s
 
 ### Setup
 
-- [`MMAPI::Location::Enable`](API-MMAPI-Location-Enable.md)
+- [[MMAPI::Location::Enable|API-MMAPI-Location-Enable]]
 
 ### Types And Contexts
 
-- [`MMAPI::Location::AfterGoToRoomContext`](API-MMAPI-Location-AfterGoToRoomContext.md)
-- [`MMAPI::Location::BeforeGoToRoomContext`](API-MMAPI-Location-BeforeGoToRoomContext.md)
-- [`MMAPI::Location::Ids`](API-MMAPI-Location-Ids.md)
+- [[MMAPI::Location::AfterGoToRoomContext|API-MMAPI-Location-AfterGoToRoomContext]]
+- [[MMAPI::Location::BeforeGoToRoomContext|API-MMAPI-Location-BeforeGoToRoomContext]]
+- [[MMAPI::Location::Ids|API-MMAPI-Location-Ids]]
 
 ### Hooks
 
-- [`MMAPI::Location::Hooks::AfterGoToRoom`](API-MMAPI-Location-Hooks-AfterGoToRoom.md)
-- [`MMAPI::Location::Hooks::AfterShowRoomTitle`](API-MMAPI-Location-Hooks-AfterShowRoomTitle.md)
-- [`MMAPI::Location::Hooks::BeforeGoToRoom`](API-MMAPI-Location-Hooks-BeforeGoToRoom.md)
+- [[MMAPI::Location::Hooks::AfterGoToRoom|API-MMAPI-Location-Hooks-AfterGoToRoom]]
+- [[MMAPI::Location::Hooks::AfterShowRoomTitle|API-MMAPI-Location-Hooks-AfterShowRoomTitle]]
+- [[MMAPI::Location::Hooks::BeforeGoToRoom|API-MMAPI-Location-Hooks-BeforeGoToRoom]]
 
 ### Functions
 
-- [`MMAPI::Location::ForEachId`](API-MMAPI-Location-ForEachId.md)
-- [`MMAPI::Location::LocationIdToString`](API-MMAPI-Location-LocationIdToString.md)
-- [`MMAPI::Location::TeleportAri`](API-MMAPI-Location-TeleportAri.md)
-- [`MMAPI::Location::TryGetCurrentLocation`](API-MMAPI-Location-TryGetCurrentLocation.md)
+- [[MMAPI::Location::ForEachId|API-MMAPI-Location-ForEachId]]
+- [[MMAPI::Location::LocationIdToString|API-MMAPI-Location-LocationIdToString]]
+- [[MMAPI::Location::TeleportAri|API-MMAPI-Location-TeleportAri]]
+- [[MMAPI::Location::TryGetCurrentLocation|API-MMAPI-Location-TryGetCurrentLocation]]
 

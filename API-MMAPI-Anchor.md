@@ -16,9 +16,9 @@ Call `MMAPI::Anchor::Enable()` before using helpers that depend on live game sta
 
 ### Setup
 
-- [`MMAPI::Anchor::Enable`](API-MMAPI-Anchor-Enable.md)
+- [[MMAPI::Anchor::Enable|API-MMAPI-Anchor-Enable]]
 
 ### Hooks
 
-- [`MMAPI::Anchor::Hooks::BeforeBeginStep`](API-MMAPI-Anchor-Hooks-BeforeBeginStep.md)
+- [[MMAPI::Anchor::Hooks::BeforeBeginStep|API-MMAPI-Anchor-Hooks-BeforeBeginStep]]
 

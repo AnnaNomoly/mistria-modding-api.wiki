@@ -12,7 +12,7 @@ MMAPI::Status AfterSpellCast(
 
 ## Context
 
-The callback receives [`MMAPI::Spell::AfterSpellCastContext`](API-MMAPI-Spell-AfterSpellCastContext.md).
+The callback receives [[MMAPI::Spell::AfterSpellCastContext|API-MMAPI-Spell-AfterSpellCastContext]].
 
 | Function | Usage |
 | -------- | ----- |
@@ -21,7 +21,7 @@ The callback receives [`MMAPI::Spell::AfterSpellCastContext`](API-MMAPI-Spell-Af
 ## Parameters
 
 `callback`
-: A function called with a [`MMAPI::Spell::AfterSpellCastContext`](API-MMAPI-Spell-AfterSpellCastContext.md). Use `ctx.GetSpell()` to identify the spell that was cast (`MMAPI::Spell::Ids` enum).
+: A function called with a [[MMAPI::Spell::AfterSpellCastContext|API-MMAPI-Spell-AfterSpellCastContext]]. Use `ctx.GetSpell()` to identify the spell that was cast (`MMAPI::Spell::Ids` enum).
 
 ## Usage
 

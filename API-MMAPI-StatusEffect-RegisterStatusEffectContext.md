@@ -1,6 +1,6 @@
 # API: MMAPI::StatusEffect::RegisterStatusEffectContext
 
-Context passed to [`MMAPI::StatusEffect::Hooks::BeforeRegisterStatusEffect`](API-MMAPI-StatusEffect-Hooks-BeforeRegisterStatusEffect.md).
+Context passed to [[MMAPI::StatusEffect::Hooks::BeforeRegisterStatusEffect|API-MMAPI-StatusEffect-Hooks-BeforeRegisterStatusEffect]].
 
 ## Header
 

@@ -1,6 +1,6 @@
 # API: MMAPI::Spell::BeforeSpellCastContext
 
-Context passed to [`MMAPI::Spell::Hooks::BeforeSpellCast`](API-MMAPI-Spell-Hooks-BeforeSpellCast.md).
+Context passed to [[MMAPI::Spell::Hooks::BeforeSpellCast|API-MMAPI-Spell-Hooks-BeforeSpellCast]].
 
 ## Header
 

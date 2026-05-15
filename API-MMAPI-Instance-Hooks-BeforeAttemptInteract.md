@@ -12,7 +12,7 @@ MMAPI::Status BeforeAttemptInteract(
 
 ## Context
 
-The callback receives [`MMAPI::Instance::AttemptInteractContext`](API-MMAPI-Instance-AttemptInteractContext.md).
+The callback receives [[MMAPI::Instance::AttemptInteractContext|API-MMAPI-Instance-AttemptInteractContext]].
 
 | Function | Usage |
 | -------- | ----- |
@@ -22,7 +22,7 @@ The callback receives [`MMAPI::Instance::AttemptInteractContext`](API-MMAPI-Inst
 ## Parameters
 
 `callback`
-: A function called with a [`MMAPI::Instance::AttemptInteractContext`](API-MMAPI-Instance-AttemptInteractContext.md). Use `ctx.GetSelf()` to read the interactable instance and `ctx.GetObjectName()` to read its GameMaker object name. `GetObjectName()` returns an empty `string_view` if the instance, its object, or its name pointer is unavailable.
+: A function called with a [[MMAPI::Instance::AttemptInteractContext|API-MMAPI-Instance-AttemptInteractContext]]. Use `ctx.GetSelf()` to read the interactable instance and `ctx.GetObjectName()` to read its GameMaker object name. `GetObjectName()` returns an empty `string_view` if the instance, its object, or its name pointer is unavailable.
 
 ## Usage
 

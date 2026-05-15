@@ -12,7 +12,7 @@ MMAPI::Status BeforeInteract(
 
 ## Context
 
-The callback receives [`MMAPI::Instance::InteractContext`](API-MMAPI-Instance-InteractContext.md).
+The callback receives [[MMAPI::Instance::InteractContext|API-MMAPI-Instance-InteractContext]].
 
 | Function | Usage |
 | -------- | ----- |

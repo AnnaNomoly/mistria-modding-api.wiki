@@ -12,7 +12,7 @@ MMAPI::Status AfterCheckItemCraftable(
 
 ## Context
 
-The callback receives [`MMAPI::Crafting::AfterCheckItemCraftableContext`](API-MMAPI-Crafting-AfterCheckItemCraftableContext.md).
+The callback receives [[MMAPI::Crafting::AfterCheckItemCraftableContext|API-MMAPI-Crafting-AfterCheckItemCraftableContext]].
 
 | Function | Usage |
 | -------- | ----- |

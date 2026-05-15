@@ -25,7 +25,7 @@ if (MMAPI::Location::TryGetCurrentLocation(location) &&
 ```
 
 > [!IMPORTANT]
-> Requires [`MMAPI::Location::Enable`](API-MMAPI-Location-Enable.md) to have been called.
+> Requires [[MMAPI::Location::Enable|API-MMAPI-Location-Enable]] to have been called.
 
 ## Return Value
 

@@ -1,6 +1,6 @@
 # API: MMAPI::Input::TakePressContext
 
-Context passed to [`MMAPI::Input::Hooks::AfterTakePress`](API-MMAPI-Input-Hooks-AfterTakePress.md).
+Context passed to [[MMAPI::Input::Hooks::AfterTakePress|API-MMAPI-Input-Hooks-AfterTakePress]].
 
 ## Header
 

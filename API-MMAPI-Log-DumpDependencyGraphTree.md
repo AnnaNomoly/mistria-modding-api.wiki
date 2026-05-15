@@ -29,6 +29,6 @@ Output is written to the file sink only and only when the active log level allow
 
 The tree format expands dependencies depth-first. If a shared dependency has already been shown, the later entry is marked as already enabled.
 
-Use [`DumpDependencyGraphFlat`](API-MMAPI-Log-DumpDependencyGraphFlat.md) when you only want each caller's direct dependencies.
+Use [[DumpDependencyGraphFlat|API-MMAPI-Log-DumpDependencyGraphFlat]] when you only want each caller's direct dependencies.
 
 Call this after your mod's MMAPI setup has finished so the dependency graph contains the modules and hooks you registered.

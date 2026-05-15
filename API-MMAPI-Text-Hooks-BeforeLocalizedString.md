@@ -12,7 +12,7 @@ MMAPI::Status BeforeLocalizedString(
 
 ## Context
 
-The callback receives [`MMAPI::Text::LocalizedStringContext`](API-MMAPI-Text-LocalizedStringContext.md).
+The callback receives [[MMAPI::Text::LocalizedStringContext|API-MMAPI-Text-LocalizedStringContext]].
 
 | Function | Usage |
 | -------- | ----- |
@@ -22,7 +22,7 @@ The callback receives [`MMAPI::Text::LocalizedStringContext`](API-MMAPI-Text-Loc
 ## Parameters
 
 `callback`
-: A function called with a mutable [`MMAPI::Text::LocalizedStringContext`](API-MMAPI-Text-LocalizedStringContext.md). Use `ctx.SetKey()` to redirect to a different localization key.
+: A function called with a mutable [[MMAPI::Text::LocalizedStringContext|API-MMAPI-Text-LocalizedStringContext]]. Use `ctx.SetKey()` to redirect to a different localization key.
 
 ## Usage
 

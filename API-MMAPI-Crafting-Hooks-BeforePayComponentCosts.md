@@ -12,7 +12,7 @@ MMAPI::Status BeforePayComponentCosts(
 
 ## Context
 
-The callback receives [`MMAPI::Crafting::BeforePayComponentCostsContext`](API-MMAPI-Crafting-BeforePayComponentCostsContext.md).
+The callback receives [[MMAPI::Crafting::BeforePayComponentCostsContext|API-MMAPI-Crafting-BeforePayComponentCostsContext]].
 
 | Function | Usage |
 | -------- | ----- |

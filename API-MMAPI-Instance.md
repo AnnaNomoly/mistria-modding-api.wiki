@@ -16,21 +16,21 @@ Call `MMAPI::Instance::Enable()` before using helpers that depend on live game s
 
 ### Setup
 
-- [`MMAPI::Instance::Enable`](API-MMAPI-Instance-Enable.md)
+- [[MMAPI::Instance::Enable|API-MMAPI-Instance-Enable]]
 
 ### Types And Contexts
 
-- [`MMAPI::Instance::AttemptInteractContext`](API-MMAPI-Instance-AttemptInteractContext.md)
-- [`MMAPI::Instance::InteractContext`](API-MMAPI-Instance-InteractContext.md)
-- [`MMAPI::Instance::Objects`](API-MMAPI-Instance-Objects.md)
+- [[MMAPI::Instance::AttemptInteractContext|API-MMAPI-Instance-AttemptInteractContext]]
+- [[MMAPI::Instance::InteractContext|API-MMAPI-Instance-InteractContext]]
+- [[MMAPI::Instance::Objects|API-MMAPI-Instance-Objects]]
 
 ### Hooks
 
-- [`MMAPI::Instance::Hooks::BeforeAttemptInteract`](API-MMAPI-Instance-Hooks-BeforeAttemptInteract.md)
-- [`MMAPI::Instance::Hooks::BeforeInteract`](API-MMAPI-Instance-Hooks-BeforeInteract.md)
-- [`MMAPI::Instance::Hooks::OnObjectCall`](API-MMAPI-Instance-Hooks-OnObjectCall.md)
+- [[MMAPI::Instance::Hooks::BeforeAttemptInteract|API-MMAPI-Instance-Hooks-BeforeAttemptInteract]]
+- [[MMAPI::Instance::Hooks::BeforeInteract|API-MMAPI-Instance-Hooks-BeforeInteract]]
+- [[MMAPI::Instance::Hooks::OnObjectCall|API-MMAPI-Instance-Hooks-OnObjectCall]]
 
 ### Functions
 
-- [`MMAPI::Instance::IsNamed`](API-MMAPI-Instance-IsNamed.md)
+- [[MMAPI::Instance::IsNamed|API-MMAPI-Instance-IsNamed]]
 

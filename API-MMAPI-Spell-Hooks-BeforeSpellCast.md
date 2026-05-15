@@ -12,7 +12,7 @@ MMAPI::Status BeforeSpellCast(
 
 ## Context
 
-The callback receives [`MMAPI::Spell::BeforeSpellCastContext`](API-MMAPI-Spell-BeforeSpellCastContext.md).
+The callback receives [[MMAPI::Spell::BeforeSpellCastContext|API-MMAPI-Spell-BeforeSpellCastContext]].
 
 | Function | Usage |
 | -------- | ----- |
@@ -23,7 +23,7 @@ The callback receives [`MMAPI::Spell::BeforeSpellCastContext`](API-MMAPI-Spell-B
 ## Parameters
 
 `callback`
-: A function called with a mutable [`MMAPI::Spell::BeforeSpellCastContext`](API-MMAPI-Spell-BeforeSpellCastContext.md) describing the spell about to be cast.
+: A function called with a mutable [[MMAPI::Spell::BeforeSpellCastContext|API-MMAPI-Spell-BeforeSpellCastContext]] describing the spell about to be cast.
 
 ## Usage
 

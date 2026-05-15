@@ -24,10 +24,10 @@ if (MMAPI::Spell::CanCast(MMAPI::Spell::Ids::FireBreath))
 ```
 
 > [!TIP]
-> See [MMAPI::Spell::Ids](API-MMAPI-Spell-Ids.md) for the full list of supported spells.
+> See [[MMAPI::Spell::Ids|API-MMAPI-Spell-Ids]] for the full list of supported spells.
 
 > [!IMPORTANT]
-> Requires [`MMAPI::Spell::Enable`](API-MMAPI-Spell-Enable.md) to have been called.
+> Requires [[MMAPI::Spell::Enable|API-MMAPI-Spell-Enable]] to have been called.
 
 ## Return Value
 

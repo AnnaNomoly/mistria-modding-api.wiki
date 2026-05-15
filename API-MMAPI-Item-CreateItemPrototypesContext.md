@@ -1,6 +1,6 @@
 # API: MMAPI::Item::CreateItemPrototypesContext
 
-Context passed to [`MMAPI::Item::Hooks::AfterCreateItemPrototypes`](API-MMAPI-Item-Hooks-AfterCreateItemPrototypes.md).
+Context passed to [[MMAPI::Item::Hooks::AfterCreateItemPrototypes|API-MMAPI-Item-Hooks-AfterCreateItemPrototypes]].
 
 ## Header
 

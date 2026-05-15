@@ -12,7 +12,7 @@ MMAPI::Status BeforeSaveGame(
 
 ## Context
 
-The callback receives [`MMAPI::Game::SaveGameContext`](API-MMAPI-Game-SaveGameContext.md).
+The callback receives [[MMAPI::Game::SaveGameContext|API-MMAPI-Game-SaveGameContext]].
 
 | Function | Usage |
 | -------- | ----- |
@@ -23,7 +23,7 @@ The callback receives [`MMAPI::Game::SaveGameContext`](API-MMAPI-Game-SaveGameCo
 ## Parameters
 
 `callback`
-: A function called with a mutable [`MMAPI::Game::SaveGameContext`](API-MMAPI-Game-SaveGameContext.md). Use `ctx.Cancel()` to prevent the save from happening.
+: A function called with a mutable [[MMAPI::Game::SaveGameContext|API-MMAPI-Game-SaveGameContext]]. Use `ctx.Cancel()` to prevent the save from happening.
 
 ## Usage
 

@@ -16,13 +16,13 @@ Call `MMAPI::Equipment::Enable()` before using helpers that depend on live game 
 
 ### Setup
 
-- [`MMAPI::Equipment::Enable`](API-MMAPI-Equipment-Enable.md)
+- [[MMAPI::Equipment::Enable|API-MMAPI-Equipment-Enable]]
 
 ### Types And Contexts
 
-- [`MMAPI::Equipment::EquipmentBonusContext`](API-MMAPI-Equipment-EquipmentBonusContext.md)
+- [[MMAPI::Equipment::EquipmentBonusContext|API-MMAPI-Equipment-EquipmentBonusContext]]
 
 ### Hooks
 
-- [`MMAPI::Equipment::Hooks::AfterGetEquipmentBonus`](API-MMAPI-Equipment-Hooks-AfterGetEquipmentBonus.md)
+- [[MMAPI::Equipment::Hooks::AfterGetEquipmentBonus|API-MMAPI-Equipment-Hooks-AfterGetEquipmentBonus]]
 

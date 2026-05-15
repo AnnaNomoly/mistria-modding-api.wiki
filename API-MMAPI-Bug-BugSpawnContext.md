@@ -1,6 +1,6 @@
 # API: MMAPI::Bug::BugSpawnContext
 
-Context passed to [`MMAPI::Bug::Hooks::AfterBugSpawn`](API-MMAPI-Bug-Hooks-AfterBugSpawn.md).
+Context passed to [[MMAPI::Bug::Hooks::AfterBugSpawn|API-MMAPI-Bug-Hooks-AfterBugSpawn]].
 
 ## Header
 

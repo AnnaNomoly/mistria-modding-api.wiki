@@ -12,7 +12,7 @@ MMAPI::Status BeforeFurniturePlaced(
 
 ## Context
 
-The callback receives [`MMAPI::Object::BeforeFurniturePlacedContext`](API-MMAPI-Object-BeforeFurniturePlacedContext.md).
+The callback receives [[MMAPI::Object::BeforeFurniturePlacedContext|API-MMAPI-Object-BeforeFurniturePlacedContext]].
 
 | Function | Usage |
 | -------- | ----- |

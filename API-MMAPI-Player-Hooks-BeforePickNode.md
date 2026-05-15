@@ -12,7 +12,7 @@ MMAPI::Status BeforePickNode(
 
 ## Context
 
-The callback receives [`MMAPI::Player::NodeInteractionContext`](API-MMAPI-Player-NodeInteractionContext.md).
+The callback receives [[MMAPI::Player::NodeInteractionContext|API-MMAPI-Player-NodeInteractionContext]].
 
 | Function | Usage |
 | -------- | ----- |

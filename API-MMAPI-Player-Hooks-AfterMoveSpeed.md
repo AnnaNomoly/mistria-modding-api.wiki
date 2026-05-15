@@ -12,7 +12,7 @@ MMAPI::Status AfterMoveSpeed(
 
 ## Context
 
-The callback receives [`MMAPI::Player::MoveSpeedContext`](API-MMAPI-Player-MoveSpeedContext.md).
+The callback receives [[MMAPI::Player::MoveSpeedContext|API-MMAPI-Player-MoveSpeedContext]].
 
 | Function | Usage |
 | -------- | ----- |
@@ -23,7 +23,7 @@ The callback receives [`MMAPI::Player::MoveSpeedContext`](API-MMAPI-Player-MoveS
 ## Parameters
 
 `callback`
-: A function called with a mutable [`MMAPI::Player::MoveSpeedContext`](API-MMAPI-Player-MoveSpeedContext.md) containing the game's computed speed. Use `ctx.AddModifier()` to add a signed offset, or `ctx.SetOverride()` to force a specific value.
+: A function called with a mutable [[MMAPI::Player::MoveSpeedContext|API-MMAPI-Player-MoveSpeedContext]] containing the game's computed speed. Use `ctx.AddModifier()` to add a signed offset, or `ctx.SetOverride()` to force a specific value.
 
 ## Usage
 

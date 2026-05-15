@@ -16,14 +16,14 @@ Call `MMAPI::Skill::Enable()` before using helpers that depend on live game stat
 
 ### Setup
 
-- [`MMAPI::Skill::Enable`](API-MMAPI-Skill-Enable.md)
+- [[MMAPI::Skill::Enable|API-MMAPI-Skill-Enable]]
 
 ### Types And Contexts
 
-- [`MMAPI::Skill::Ids`](API-MMAPI-Skill-Ids.md)
+- [[MMAPI::Skill::Ids|API-MMAPI-Skill-Ids]]
 
 ### Functions
 
-- [`MMAPI::Skill::ForEachId`](API-MMAPI-Skill-ForEachId.md)
-- [`MMAPI::Skill::GainExperience`](API-MMAPI-Skill-GainExperience.md)
+- [[MMAPI::Skill::ForEachId|API-MMAPI-Skill-ForEachId]]
+- [[MMAPI::Skill::GainExperience|API-MMAPI-Skill-GainExperience]]
 

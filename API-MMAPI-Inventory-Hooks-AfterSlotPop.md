@@ -12,7 +12,7 @@ MMAPI::Status AfterSlotPop(
 
 ## Context
 
-The callback receives [`MMAPI::Inventory::AfterSlotPopContext`](API-MMAPI-Inventory-AfterSlotPopContext.md).
+The callback receives [[MMAPI::Inventory::AfterSlotPopContext|API-MMAPI-Inventory-AfterSlotPopContext]].
 
 | Function | Usage |
 | -------- | ----- |

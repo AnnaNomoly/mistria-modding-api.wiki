@@ -1,6 +1,6 @@
 # API: MMAPI::Item::GiveItemContext
 
-Context passed to [`MMAPI::Item::Hooks::BeforeGiveItem`](API-MMAPI-Item-Hooks-BeforeGiveItem.md).
+Context passed to [[MMAPI::Item::Hooks::BeforeGiveItem|API-MMAPI-Item-Hooks-BeforeGiveItem]].
 
 ## Header
 

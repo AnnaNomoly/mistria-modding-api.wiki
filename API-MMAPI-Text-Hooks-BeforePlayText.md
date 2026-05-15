@@ -12,7 +12,7 @@ MMAPI::Status BeforePlayText(
 
 ## Context
 
-The callback receives [`MMAPI::Text::PlayTextContext`](API-MMAPI-Text-PlayTextContext.md).
+The callback receives [[MMAPI::Text::PlayTextContext|API-MMAPI-Text-PlayTextContext]].
 
 | Function | Usage |
 | -------- | ----- |
@@ -23,7 +23,7 @@ The callback receives [`MMAPI::Text::PlayTextContext`](API-MMAPI-Text-PlayTextCo
 ## Parameters
 
 `callback`
-: A function called with a mutable [`MMAPI::Text::PlayTextContext`](API-MMAPI-Text-PlayTextContext.md). Use `ctx.SetKey()` to redirect to a different textbox key, or `ctx.Cancel()` to suppress it.
+: A function called with a mutable [[MMAPI::Text::PlayTextContext|API-MMAPI-Text-PlayTextContext]]. Use `ctx.SetKey()` to redirect to a different textbox key, or `ctx.Cancel()` to suppress it.
 
 ## Usage
 

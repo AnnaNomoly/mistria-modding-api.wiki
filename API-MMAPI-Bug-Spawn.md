@@ -23,7 +23,7 @@ YYTK::RValue bug = MMAPI::Bug::Spawn(145, 128);
 ```
 
 > [!IMPORTANT]
-> Requires [`MMAPI::Bug::Enable`](API-MMAPI-Bug-Enable.md) to have been called, and `obj_ari` to have been registered (happens automatically once Ari ticks after game-load).
+> Requires [[MMAPI::Bug::Enable|API-MMAPI-Bug-Enable]] to have been called, and `obj_ari` to have been registered (happens automatically once Ari ticks after game-load).
 
 ## Return Value
 

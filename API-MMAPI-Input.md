@@ -16,22 +16,22 @@ Call `MMAPI::Input::Enable()` before using helpers that depend on live game stat
 
 ### Setup
 
-- [`MMAPI::Input::Enable`](API-MMAPI-Input-Enable.md)
+- [[MMAPI::Input::Enable|API-MMAPI-Input-Enable]]
 
 ### Types And Contexts
 
-- [`MMAPI::Input::CheckValueContext`](API-MMAPI-Input-CheckValueContext.md)
-- [`MMAPI::Input::TakePressContext`](API-MMAPI-Input-TakePressContext.md)
+- [[MMAPI::Input::CheckValueContext|API-MMAPI-Input-CheckValueContext]]
+- [[MMAPI::Input::TakePressContext|API-MMAPI-Input-TakePressContext]]
 
 ### Hooks
 
-- [`MMAPI::Input::Hooks::AfterTakePress`](API-MMAPI-Input-Hooks-AfterTakePress.md)
-- [`MMAPI::Input::Hooks::BeforeCheckValue`](API-MMAPI-Input-Hooks-BeforeCheckValue.md)
+- [[MMAPI::Input::Hooks::AfterTakePress|API-MMAPI-Input-Hooks-AfterTakePress]]
+- [[MMAPI::Input::Hooks::BeforeCheckValue|API-MMAPI-Input-Hooks-BeforeCheckValue]]
 
 ### Functions
 
-- [`MMAPI::Input::GamepadButtonCheckPressed`](API-MMAPI-Input-GamepadButtonCheckPressed.md)
-- [`MMAPI::Input::GamepadIsConnected`](API-MMAPI-Input-GamepadIsConnected.md)
-- [`MMAPI::Input::GetFirstConnectedGamepadSlot`](API-MMAPI-Input-GetFirstConnectedGamepadSlot.md)
-- [`MMAPI::Input::KeyboardCheckPressed`](API-MMAPI-Input-KeyboardCheckPressed.md)
+- [[MMAPI::Input::GamepadButtonCheckPressed|API-MMAPI-Input-GamepadButtonCheckPressed]]
+- [[MMAPI::Input::GamepadIsConnected|API-MMAPI-Input-GamepadIsConnected]]
+- [[MMAPI::Input::GetFirstConnectedGamepadSlot|API-MMAPI-Input-GetFirstConnectedGamepadSlot]]
+- [[MMAPI::Input::KeyboardCheckPressed|API-MMAPI-Input-KeyboardCheckPressed]]
 

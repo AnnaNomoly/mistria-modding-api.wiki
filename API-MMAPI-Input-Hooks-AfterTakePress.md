@@ -12,7 +12,7 @@ MMAPI::Status AfterTakePress(
 
 ## Context
 
-The callback receives [`MMAPI::Input::TakePressContext`](API-MMAPI-Input-TakePressContext.md).
+The callback receives [[MMAPI::Input::TakePressContext|API-MMAPI-Input-TakePressContext]].
 
 | Function | Usage |
 | -------- | ----- |
@@ -23,7 +23,7 @@ The callback receives [`MMAPI::Input::TakePressContext`](API-MMAPI-Input-TakePre
 ## Parameters
 
 `callback`
-: A function called with a mutable [`MMAPI::Input::TakePressContext`](API-MMAPI-Input-TakePressContext.md). Use `ctx.GetAction()` to identify which input was checked, `ctx.GetResult()` to read the game-computed pressed state, and `ctx.SetResult(false)` to suppress the press.
+: A function called with a mutable [[MMAPI::Input::TakePressContext|API-MMAPI-Input-TakePressContext]]. Use `ctx.GetAction()` to identify which input was checked, `ctx.GetResult()` to read the game-computed pressed state, and `ctx.SetResult(false)` to suppress the press.
 
 ## Usage
 

@@ -16,26 +16,26 @@ Call `MMAPI::Spell::Enable()` before using helpers that depend on live game stat
 
 ### Setup
 
-- [`MMAPI::Spell::Enable`](API-MMAPI-Spell-Enable.md)
+- [[MMAPI::Spell::Enable|API-MMAPI-Spell-Enable]]
 
 ### Types And Contexts
 
-- [`MMAPI::Spell::AfterSpellCastContext`](API-MMAPI-Spell-AfterSpellCastContext.md)
-- [`MMAPI::Spell::BeforeSpellCastContext`](API-MMAPI-Spell-BeforeSpellCastContext.md)
-- [`MMAPI::Spell::CanCastSpellContext`](API-MMAPI-Spell-CanCastSpellContext.md)
-- [`MMAPI::Spell::Ids`](API-MMAPI-Spell-Ids.md)
+- [[MMAPI::Spell::AfterSpellCastContext|API-MMAPI-Spell-AfterSpellCastContext]]
+- [[MMAPI::Spell::BeforeSpellCastContext|API-MMAPI-Spell-BeforeSpellCastContext]]
+- [[MMAPI::Spell::CanCastSpellContext|API-MMAPI-Spell-CanCastSpellContext]]
+- [[MMAPI::Spell::Ids|API-MMAPI-Spell-Ids]]
 
 ### Hooks
 
-- [`MMAPI::Spell::Hooks::AfterCanCastSpell`](API-MMAPI-Spell-Hooks-AfterCanCastSpell.md)
-- [`MMAPI::Spell::Hooks::AfterSpellCast`](API-MMAPI-Spell-Hooks-AfterSpellCast.md)
-- [`MMAPI::Spell::Hooks::BeforeSpellCast`](API-MMAPI-Spell-Hooks-BeforeSpellCast.md)
+- [[MMAPI::Spell::Hooks::AfterCanCastSpell|API-MMAPI-Spell-Hooks-AfterCanCastSpell]]
+- [[MMAPI::Spell::Hooks::AfterSpellCast|API-MMAPI-Spell-Hooks-AfterSpellCast]]
+- [[MMAPI::Spell::Hooks::BeforeSpellCast|API-MMAPI-Spell-Hooks-BeforeSpellCast]]
 
 ### Functions
 
-- [`MMAPI::Spell::CanCast`](API-MMAPI-Spell-CanCast.md)
-- [`MMAPI::Spell::Cast`](API-MMAPI-Spell-Cast.md)
-- [`MMAPI::Spell::ForEachId`](API-MMAPI-Spell-ForEachId.md)
-- [`MMAPI::Spell::GetCost`](API-MMAPI-Spell-GetCost.md)
-- [`MMAPI::Spell::SetCost`](API-MMAPI-Spell-SetCost.md)
+- [[MMAPI::Spell::CanCast|API-MMAPI-Spell-CanCast]]
+- [[MMAPI::Spell::Cast|API-MMAPI-Spell-Cast]]
+- [[MMAPI::Spell::ForEachId|API-MMAPI-Spell-ForEachId]]
+- [[MMAPI::Spell::GetCost|API-MMAPI-Spell-GetCost]]
+- [[MMAPI::Spell::SetCost|API-MMAPI-Spell-SetCost]]
 

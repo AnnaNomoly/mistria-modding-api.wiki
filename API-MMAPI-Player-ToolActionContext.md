@@ -1,6 +1,6 @@
 # API: MMAPI::Player::ToolActionContext
 
-Context passed to [`MMAPI::Player::Hooks::AfterToolAction`](API-MMAPI-Player-Hooks-AfterToolAction.md), [`MMAPI::Player::Hooks::BeforeToolAction`](API-MMAPI-Player-Hooks-BeforeToolAction.md).
+Context passed to [[MMAPI::Player::Hooks::AfterToolAction|API-MMAPI-Player-Hooks-AfterToolAction]], [[MMAPI::Player::Hooks::BeforeToolAction|API-MMAPI-Player-Hooks-BeforeToolAction]].
 
 ## Header
 

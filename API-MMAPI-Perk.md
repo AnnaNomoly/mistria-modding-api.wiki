@@ -16,14 +16,14 @@ Call `MMAPI::Perk::Enable()` before using helpers that depend on live game state
 
 ### Setup
 
-- [`MMAPI::Perk::Enable`](API-MMAPI-Perk-Enable.md)
+- [[MMAPI::Perk::Enable|API-MMAPI-Perk-Enable]]
 
 ### Types And Contexts
 
-- [`MMAPI::Perk::Ids`](API-MMAPI-Perk-Ids.md)
+- [[MMAPI::Perk::Ids|API-MMAPI-Perk-Ids]]
 
 ### Functions
 
-- [`MMAPI::Perk::ForEachId`](API-MMAPI-Perk-ForEachId.md)
-- [`MMAPI::Perk::IsActive`](API-MMAPI-Perk-IsActive.md)
+- [[MMAPI::Perk::ForEachId|API-MMAPI-Perk-ForEachId]]
+- [[MMAPI::Perk::IsActive|API-MMAPI-Perk-IsActive]]
 

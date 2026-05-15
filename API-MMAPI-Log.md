@@ -35,7 +35,7 @@ MMAPI log levels are ordered from most verbose to least verbose:
 | `MMAPI::Log::Level::Warn` | Recoverable problems or unusual state. |
 | `MMAPI::Log::Level::Error` | Errors that prevent expected behavior. |
 
-`Debug`, `Info`, `Warn`, and `Error` use the active sink bitmask from [`SetSinks`](API-MMAPI-Log-SetSinks.md).
+`Debug`, `Info`, `Warn`, and `Error` use the active sink bitmask from [[SetSinks|API-MMAPI-Log-SetSinks]].
 
 `Trace` is always file-only. Trace messages are never written to the console, even when `MMAPI::Log::Sinks::Console` is enabled. If Trace logging is active but the file sink is disabled, MMAPI reports that once to the console and drops Trace messages.
 
@@ -54,31 +54,31 @@ Console output includes the mod name, mod version, and level. File output includ
 
 ### Types
 
-- [`MMAPI::Log::Level`](API-MMAPI-Log-Level.md)
-- [`MMAPI::Log::Sinks`](API-MMAPI-Log-Sinks.md)
+- [[MMAPI::Log::Level|API-MMAPI-Log-Level]]
+- [[MMAPI::Log::Sinks|API-MMAPI-Log-Sinks]]
 
 ### Configuration
 
-- [`MMAPI::Log::SetLevel`](API-MMAPI-Log-SetLevel.md)
-- [`MMAPI::Log::GetLevel`](API-MMAPI-Log-GetLevel.md)
-- [`MMAPI::Log::SetSinks`](API-MMAPI-Log-SetSinks.md)
-- [`MMAPI::Log::GetSinks`](API-MMAPI-Log-GetSinks.md)
-- [`MMAPI::Log::SetFilePath`](API-MMAPI-Log-SetFilePath.md)
-- [`MMAPI::Log::GetFilePath`](API-MMAPI-Log-GetFilePath.md)
+- [[MMAPI::Log::SetLevel|API-MMAPI-Log-SetLevel]]
+- [[MMAPI::Log::GetLevel|API-MMAPI-Log-GetLevel]]
+- [[MMAPI::Log::SetSinks|API-MMAPI-Log-SetSinks]]
+- [[MMAPI::Log::GetSinks|API-MMAPI-Log-GetSinks]]
+- [[MMAPI::Log::SetFilePath|API-MMAPI-Log-SetFilePath]]
+- [[MMAPI::Log::GetFilePath|API-MMAPI-Log-GetFilePath]]
 
 ### Messages
 
-- [`MMAPI::Log::Trace`](API-MMAPI-Log-Trace.md)
-- [`MMAPI::Log::Debug`](API-MMAPI-Log-Debug.md)
-- [`MMAPI::Log::DebugFile`](API-MMAPI-Log-DebugFile.md)
-- [`MMAPI::Log::Info`](API-MMAPI-Log-Info.md)
-- [`MMAPI::Log::Warn`](API-MMAPI-Log-Warn.md)
-- [`MMAPI::Log::Error`](API-MMAPI-Log-Error.md)
+- [[MMAPI::Log::Trace|API-MMAPI-Log-Trace]]
+- [[MMAPI::Log::Debug|API-MMAPI-Log-Debug]]
+- [[MMAPI::Log::DebugFile|API-MMAPI-Log-DebugFile]]
+- [[MMAPI::Log::Info|API-MMAPI-Log-Info]]
+- [[MMAPI::Log::Warn|API-MMAPI-Log-Warn]]
+- [[MMAPI::Log::Error|API-MMAPI-Log-Error]]
 
 ### Diagnostics
 
-- [`MMAPI::Log::DumpDependencyGraphTree`](API-MMAPI-Log-DumpDependencyGraphTree.md)
-- [`MMAPI::Log::DumpDependencyGraphFlat`](API-MMAPI-Log-DumpDependencyGraphFlat.md)
+- [[MMAPI::Log::DumpDependencyGraphTree|API-MMAPI-Log-DumpDependencyGraphTree]]
+- [[MMAPI::Log::DumpDependencyGraphFlat|API-MMAPI-Log-DumpDependencyGraphFlat]]
 
 ## Notes
 

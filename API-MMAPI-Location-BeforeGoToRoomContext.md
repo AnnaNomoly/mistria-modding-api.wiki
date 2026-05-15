@@ -1,6 +1,6 @@
 # API: MMAPI::Location::BeforeGoToRoomContext
 
-Context passed to [`MMAPI::Location::Hooks::BeforeGoToRoom`](API-MMAPI-Location-Hooks-BeforeGoToRoom.md).
+Context passed to [[MMAPI::Location::Hooks::BeforeGoToRoom|API-MMAPI-Location-Hooks-BeforeGoToRoom]].
 
 ## Header
 

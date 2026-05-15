@@ -12,7 +12,7 @@ MMAPI::Status BeforeCheckValue(
 
 ## Context
 
-The callback receives [`MMAPI::Input::CheckValueContext`](API-MMAPI-Input-CheckValueContext.md).
+The callback receives [[MMAPI::Input::CheckValueContext|API-MMAPI-Input-CheckValueContext]].
 
 | Function | Usage |
 | -------- | ----- |
@@ -22,7 +22,7 @@ The callback receives [`MMAPI::Input::CheckValueContext`](API-MMAPI-Input-CheckV
 ## Parameters
 
 `callback`
-: A function called with a mutable [`MMAPI::Input::CheckValueContext`](API-MMAPI-Input-CheckValueContext.md). Use `ctx.GetAction()` to read the action the game is about to check, and `ctx.SetAction(action)` to substitute a different one.
+: A function called with a mutable [[MMAPI::Input::CheckValueContext|API-MMAPI-Input-CheckValueContext]]. Use `ctx.GetAction()` to read the action the game is about to check, and `ctx.SetAction(action)` to substitute a different one.
 
 ## Usage
 

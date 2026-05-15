@@ -16,22 +16,22 @@ Call `MMAPI::Dungeon::Enable()` before using helpers that depend on live game st
 
 ### Setup
 
-- [`MMAPI::Dungeon::Enable`](API-MMAPI-Dungeon-Enable.md)
+- [[MMAPI::Dungeon::Enable|API-MMAPI-Dungeon-Enable]]
 
 ### Types And Contexts
 
-- [`MMAPI::Dungeon::DungeonRoomStartContext`](API-MMAPI-Dungeon-DungeonRoomStartContext.md)
-- [`MMAPI::Dungeon::SpawnLadderContext`](API-MMAPI-Dungeon-SpawnLadderContext.md)
+- [[MMAPI::Dungeon::DungeonRoomStartContext|API-MMAPI-Dungeon-DungeonRoomStartContext]]
+- [[MMAPI::Dungeon::SpawnLadderContext|API-MMAPI-Dungeon-SpawnLadderContext]]
 
 ### Hooks
 
-- [`MMAPI::Dungeon::Hooks::AfterDungeonRoomStart`](API-MMAPI-Dungeon-Hooks-AfterDungeonRoomStart.md)
-- [`MMAPI::Dungeon::Hooks::BeforeSpawnLadder`](API-MMAPI-Dungeon-Hooks-BeforeSpawnLadder.md)
+- [[MMAPI::Dungeon::Hooks::AfterDungeonRoomStart|API-MMAPI-Dungeon-Hooks-AfterDungeonRoomStart]]
+- [[MMAPI::Dungeon::Hooks::BeforeSpawnLadder|API-MMAPI-Dungeon-Hooks-BeforeSpawnLadder]]
 
 ### Functions
 
-- [`MMAPI::Dungeon::EnterDungeon`](API-MMAPI-Dungeon-EnterDungeon.md)
-- [`MMAPI::Dungeon::GetFloorNumber`](API-MMAPI-Dungeon-GetFloorNumber.md)
-- [`MMAPI::Dungeon::IsCurrentRoomDungeonFloor`](API-MMAPI-Dungeon-IsCurrentRoomDungeonFloor.md)
-- [`MMAPI::Dungeon::IsDungeonRoom`](API-MMAPI-Dungeon-IsDungeonRoom.md)
-- [`MMAPI::Dungeon::SpawnLadder`](API-MMAPI-Dungeon-SpawnLadder.md)
+- [[MMAPI::Dungeon::EnterDungeon|API-MMAPI-Dungeon-EnterDungeon]]
+- [[MMAPI::Dungeon::GetFloorNumber|API-MMAPI-Dungeon-GetFloorNumber]]
+- [[MMAPI::Dungeon::IsCurrentRoomDungeonFloor|API-MMAPI-Dungeon-IsCurrentRoomDungeonFloor]]
+- [[MMAPI::Dungeon::IsDungeonRoom|API-MMAPI-Dungeon-IsDungeonRoom]]
+- [[MMAPI::Dungeon::SpawnLadder|API-MMAPI-Dungeon-SpawnLadder]]

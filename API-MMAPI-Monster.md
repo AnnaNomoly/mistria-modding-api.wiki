@@ -16,20 +16,20 @@ Call `MMAPI::Monster::Enable()` before using helpers that depend on live game st
 
 ### Setup
 
-- [`MMAPI::Monster::Enable`](API-MMAPI-Monster-Enable.md)
+- [[MMAPI::Monster::Enable|API-MMAPI-Monster-Enable]]
 
 ### Types And Contexts
 
-- [`MMAPI::Monster::Ids`](API-MMAPI-Monster-Ids.md)
-- [`MMAPI::Monster::SpawnMonsterContext`](API-MMAPI-Monster-SpawnMonsterContext.md)
+- [[MMAPI::Monster::Ids|API-MMAPI-Monster-Ids]]
+- [[MMAPI::Monster::SpawnMonsterContext|API-MMAPI-Monster-SpawnMonsterContext]]
 
 ### Hooks
 
-- [`MMAPI::Monster::Hooks::AfterDrawMonster`](API-MMAPI-Monster-Hooks-AfterDrawMonster.md)
-- [`MMAPI::Monster::Hooks::BeforeMonsterSpawn`](API-MMAPI-Monster-Hooks-BeforeMonsterSpawn.md)
+- [[MMAPI::Monster::Hooks::AfterDrawMonster|API-MMAPI-Monster-Hooks-AfterDrawMonster]]
+- [[MMAPI::Monster::Hooks::BeforeMonsterSpawn|API-MMAPI-Monster-Hooks-BeforeMonsterSpawn]]
 
 ### Functions
 
-- [`MMAPI::Monster::ForEachId`](API-MMAPI-Monster-ForEachId.md)
-- [`MMAPI::Monster::SpawnMonster`](API-MMAPI-Monster-SpawnMonster.md)
+- [[MMAPI::Monster::ForEachId|API-MMAPI-Monster-ForEachId]]
+- [[MMAPI::Monster::SpawnMonster|API-MMAPI-Monster-SpawnMonster]]
 

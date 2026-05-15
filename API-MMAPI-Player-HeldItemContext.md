@@ -1,6 +1,6 @@
 # API: MMAPI::Player::HeldItemContext
 
-Context passed to [`MMAPI::Player::Hooks::AfterHeldItem`](API-MMAPI-Player-Hooks-AfterHeldItem.md).
+Context passed to [[MMAPI::Player::Hooks::AfterHeldItem|API-MMAPI-Player-Hooks-AfterHeldItem]].
 
 ## Header
 

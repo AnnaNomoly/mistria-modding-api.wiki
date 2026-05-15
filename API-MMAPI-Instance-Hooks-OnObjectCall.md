@@ -19,10 +19,10 @@ MMAPI::Status OnObjectCall(
 ## Parameters
 
 `object` / `object_name`
-: The game object to subscribe to. Use [`Objects`](API-MMAPI-Instance-Objects.md) for the typed overload, or pass a raw `obj_*` name string for objects not in the enum.
+: The game object to subscribe to. Use [[Objects|API-MMAPI-Instance-Objects]] for the typed overload, or pass a raw `obj_*` name string for objects not in the enum.
 
 `callback`
-: A function called with the live instance on each active-game tick. MMAPI skips paused-game ticks automatically. The callback starts after [`MMAPI::Game::Hooks::AfterGameActive`](API-MMAPI-Game-Hooks-AfterGameActive.md) has fired for the current session.
+: A function called with the live instance on each active-game tick. MMAPI skips paused-game ticks automatically. The callback starts after [[MMAPI::Game::Hooks::AfterGameActive|API-MMAPI-Game-Hooks-AfterGameActive]] has fired for the current session.
 
 ## Usage
 

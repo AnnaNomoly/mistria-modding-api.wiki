@@ -16,24 +16,24 @@ Call `MMAPI::StatusEffect::Enable()` before using helpers that depend on live ga
 
 ### Setup
 
-- [`MMAPI::StatusEffect::Enable`](API-MMAPI-StatusEffect-Enable.md)
+- [[MMAPI::StatusEffect::Enable|API-MMAPI-StatusEffect-Enable]]
 
 ### Types And Contexts
 
-- [`MMAPI::StatusEffect::CancelStatusEffectContext`](API-MMAPI-StatusEffect-CancelStatusEffectContext.md)
-- [`MMAPI::StatusEffect::Ids`](API-MMAPI-StatusEffect-Ids.md)
-- [`MMAPI::StatusEffect::RegisterStatusEffectContext`](API-MMAPI-StatusEffect-RegisterStatusEffectContext.md)
+- [[MMAPI::StatusEffect::CancelStatusEffectContext|API-MMAPI-StatusEffect-CancelStatusEffectContext]]
+- [[MMAPI::StatusEffect::Ids|API-MMAPI-StatusEffect-Ids]]
+- [[MMAPI::StatusEffect::RegisterStatusEffectContext|API-MMAPI-StatusEffect-RegisterStatusEffectContext]]
 
 ### Hooks
 
-- [`MMAPI::StatusEffect::Hooks::BeforeCancelStatusEffect`](API-MMAPI-StatusEffect-Hooks-BeforeCancelStatusEffect.md)
-- [`MMAPI::StatusEffect::Hooks::BeforeRegisterStatusEffect`](API-MMAPI-StatusEffect-Hooks-BeforeRegisterStatusEffect.md)
+- [[MMAPI::StatusEffect::Hooks::BeforeCancelStatusEffect|API-MMAPI-StatusEffect-Hooks-BeforeCancelStatusEffect]]
+- [[MMAPI::StatusEffect::Hooks::BeforeRegisterStatusEffect|API-MMAPI-StatusEffect-Hooks-BeforeRegisterStatusEffect]]
 
 ### Functions
 
-- [`MMAPI::StatusEffect::Cancel`](API-MMAPI-StatusEffect-Cancel.md)
-- [`MMAPI::StatusEffect::ForEachId`](API-MMAPI-StatusEffect-ForEachId.md)
-- [`MMAPI::StatusEffect::InfiniteDuration`](API-MMAPI-StatusEffect-InfiniteDuration.md)
-- [`MMAPI::StatusEffect::RegisterForDuration`](API-MMAPI-StatusEffect-RegisterForDuration.md)
-- [`MMAPI::StatusEffect::RegisterPersistent`](API-MMAPI-StatusEffect-RegisterPersistent.md)
+- [[MMAPI::StatusEffect::Cancel|API-MMAPI-StatusEffect-Cancel]]
+- [[MMAPI::StatusEffect::ForEachId|API-MMAPI-StatusEffect-ForEachId]]
+- [[MMAPI::StatusEffect::InfiniteDuration|API-MMAPI-StatusEffect-InfiniteDuration]]
+- [[MMAPI::StatusEffect::RegisterForDuration|API-MMAPI-StatusEffect-RegisterForDuration]]
+- [[MMAPI::StatusEffect::RegisterPersistent|API-MMAPI-StatusEffect-RegisterPersistent]]
 

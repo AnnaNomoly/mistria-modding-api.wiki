@@ -35,4 +35,4 @@ This function does not return a value.
 
 Use Error for failures that prevent expected behavior.
 
-Error messages use the active sink bitmask from [`SetSinks`](API-MMAPI-Log-SetSinks.md).
+Error messages use the active sink bitmask from [[SetSinks|API-MMAPI-Log-SetSinks]].

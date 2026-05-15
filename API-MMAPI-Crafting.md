@@ -16,26 +16,26 @@ Call `MMAPI::Crafting::Enable()` before using helpers that depend on live game s
 
 ### Setup
 
-- [`MMAPI::Crafting::Enable`](API-MMAPI-Crafting-Enable.md)
+- [[MMAPI::Crafting::Enable|API-MMAPI-Crafting-Enable]]
 
 ### Types And Contexts
 
-- [`MMAPI::Crafting::AfterCheckItemCraftableContext`](API-MMAPI-Crafting-AfterCheckItemCraftableContext.md)
-- [`MMAPI::Crafting::AfterMaximumCraftsContext`](API-MMAPI-Crafting-AfterMaximumCraftsContext.md)
-- [`MMAPI::Crafting::BeforePayComponentCostsContext`](API-MMAPI-Crafting-BeforePayComponentCostsContext.md)
-- [`MMAPI::Crafting::Context`](API-MMAPI-Crafting-Context.md)
+- [[MMAPI::Crafting::AfterCheckItemCraftableContext|API-MMAPI-Crafting-AfterCheckItemCraftableContext]]
+- [[MMAPI::Crafting::AfterMaximumCraftsContext|API-MMAPI-Crafting-AfterMaximumCraftsContext]]
+- [[MMAPI::Crafting::BeforePayComponentCostsContext|API-MMAPI-Crafting-BeforePayComponentCostsContext]]
+- [[MMAPI::Crafting::Context|API-MMAPI-Crafting-Context]]
 
 ### Hooks
 
-- [`MMAPI::Crafting::Hooks::AfterCheckItemCraftable`](API-MMAPI-Crafting-Hooks-AfterCheckItemCraftable.md)
-- [`MMAPI::Crafting::Hooks::AfterMaximumCrafts`](API-MMAPI-Crafting-Hooks-AfterMaximumCrafts.md)
-- [`MMAPI::Crafting::Hooks::AfterMenuClose`](API-MMAPI-Crafting-Hooks-AfterMenuClose.md)
-- [`MMAPI::Crafting::Hooks::AfterMenuOpen`](API-MMAPI-Crafting-Hooks-AfterMenuOpen.md)
-- [`MMAPI::Crafting::Hooks::BeforePayComponentCosts`](API-MMAPI-Crafting-Hooks-BeforePayComponentCosts.md)
+- [[MMAPI::Crafting::Hooks::AfterCheckItemCraftable|API-MMAPI-Crafting-Hooks-AfterCheckItemCraftable]]
+- [[MMAPI::Crafting::Hooks::AfterMaximumCrafts|API-MMAPI-Crafting-Hooks-AfterMaximumCrafts]]
+- [[MMAPI::Crafting::Hooks::AfterMenuClose|API-MMAPI-Crafting-Hooks-AfterMenuClose]]
+- [[MMAPI::Crafting::Hooks::AfterMenuOpen|API-MMAPI-Crafting-Hooks-AfterMenuOpen]]
+- [[MMAPI::Crafting::Hooks::BeforePayComponentCosts|API-MMAPI-Crafting-Hooks-BeforePayComponentCosts]]
 
 ### Functions
 
-- [`MMAPI::Crafting::ForEachContext`](API-MMAPI-Crafting-ForEachContext.md)
-- [`MMAPI::Crafting::TryContextFromInternalName`](API-MMAPI-Crafting-TryContextFromInternalName.md)
-- [`MMAPI::Crafting::TryGetCurrentContext`](API-MMAPI-Crafting-TryGetCurrentContext.md)
+- [[MMAPI::Crafting::ForEachContext|API-MMAPI-Crafting-ForEachContext]]
+- [[MMAPI::Crafting::TryContextFromInternalName|API-MMAPI-Crafting-TryContextFromInternalName]]
+- [[MMAPI::Crafting::TryGetCurrentContext|API-MMAPI-Crafting-TryGetCurrentContext]]
 

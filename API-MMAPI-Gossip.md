@@ -16,14 +16,14 @@ Call `MMAPI::Gossip::Enable()` before using helpers that depend on live game sta
 
 ### Setup
 
-- [`MMAPI::Gossip::Enable`](API-MMAPI-Gossip-Enable.md)
+- [[MMAPI::Gossip::Enable|API-MMAPI-Gossip-Enable]]
 
 ### Types And Contexts
 
-- [`MMAPI::Gossip::AfterGetSelectionsContext`](API-MMAPI-Gossip-AfterGetSelectionsContext.md)
+- [[MMAPI::Gossip::AfterGetSelectionsContext|API-MMAPI-Gossip-AfterGetSelectionsContext]]
 
 ### Hooks
 
-- [`MMAPI::Gossip::Hooks::AfterClose`](API-MMAPI-Gossip-Hooks-AfterClose.md)
-- [`MMAPI::Gossip::Hooks::AfterGetSelections`](API-MMAPI-Gossip-Hooks-AfterGetSelections.md)
+- [[MMAPI::Gossip::Hooks::AfterClose|API-MMAPI-Gossip-Hooks-AfterClose]]
+- [[MMAPI::Gossip::Hooks::AfterGetSelections|API-MMAPI-Gossip-Hooks-AfterGetSelections]]
 

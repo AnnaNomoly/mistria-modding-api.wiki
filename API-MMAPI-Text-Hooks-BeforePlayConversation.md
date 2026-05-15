@@ -12,7 +12,7 @@ MMAPI::Status BeforePlayConversation(
 
 ## Context
 
-The callback receives [`MMAPI::Text::PlayConversationContext`](API-MMAPI-Text-PlayConversationContext.md).
+The callback receives [[MMAPI::Text::PlayConversationContext|API-MMAPI-Text-PlayConversationContext]].
 
 | Function | Usage |
 | -------- | ----- |
@@ -23,7 +23,7 @@ The callback receives [`MMAPI::Text::PlayConversationContext`](API-MMAPI-Text-Pl
 ## Parameters
 
 `callback`
-: A function called with a mutable [`MMAPI::Text::PlayConversationContext`](API-MMAPI-Text-PlayConversationContext.md). Use `ctx.SetKey()` to redirect to a different conversation, or `ctx.Cancel()` to suppress it.
+: A function called with a mutable [[MMAPI::Text::PlayConversationContext|API-MMAPI-Text-PlayConversationContext]]. Use `ctx.SetKey()` to redirect to a different conversation, or `ctx.Cancel()` to suppress it.
 
 ## Usage
 

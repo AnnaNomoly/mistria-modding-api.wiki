@@ -16,20 +16,20 @@ Call `MMAPI::Display::Enable()` before using helpers that depend on live game st
 
 ### Setup
 
-- [`MMAPI::Display::Enable`](API-MMAPI-Display-Enable.md)
+- [[MMAPI::Display::Enable|API-MMAPI-Display-Enable]]
 
 ### Types And Contexts
 
-- [`MMAPI::Display::DisplayResizeContext`](API-MMAPI-Display-DisplayResizeContext.md)
-- [`MMAPI::Display::HudShouldShowContext`](API-MMAPI-Display-HudShouldShowContext.md)
-- [`MMAPI::Display::PlayHealVfxContext`](API-MMAPI-Display-PlayHealVfxContext.md)
-- [`MMAPI::Display::VertigoDrawWithColorContext`](API-MMAPI-Display-VertigoDrawWithColorContext.md)
+- [[MMAPI::Display::DisplayResizeContext|API-MMAPI-Display-DisplayResizeContext]]
+- [[MMAPI::Display::HudShouldShowContext|API-MMAPI-Display-HudShouldShowContext]]
+- [[MMAPI::Display::PlayHealVfxContext|API-MMAPI-Display-PlayHealVfxContext]]
+- [[MMAPI::Display::VertigoDrawWithColorContext|API-MMAPI-Display-VertigoDrawWithColorContext]]
 
 ### Hooks
 
-- [`MMAPI::Display::Hooks::AfterDisplayResize`](API-MMAPI-Display-Hooks-AfterDisplayResize.md)
-- [`MMAPI::Display::Hooks::AfterDrawGui`](API-MMAPI-Display-Hooks-AfterDrawGui.md)
-- [`MMAPI::Display::Hooks::AfterHudShouldShow`](API-MMAPI-Display-Hooks-AfterHudShouldShow.md)
-- [`MMAPI::Display::Hooks::BeforePlayHealVfx`](API-MMAPI-Display-Hooks-BeforePlayHealVfx.md)
-- [`MMAPI::Display::Hooks::BeforeVertigoDrawWithColor`](API-MMAPI-Display-Hooks-BeforeVertigoDrawWithColor.md)
+- [[MMAPI::Display::Hooks::AfterDisplayResize|API-MMAPI-Display-Hooks-AfterDisplayResize]]
+- [[MMAPI::Display::Hooks::AfterDrawGui|API-MMAPI-Display-Hooks-AfterDrawGui]]
+- [[MMAPI::Display::Hooks::AfterHudShouldShow|API-MMAPI-Display-Hooks-AfterHudShouldShow]]
+- [[MMAPI::Display::Hooks::BeforePlayHealVfx|API-MMAPI-Display-Hooks-BeforePlayHealVfx]]
+- [[MMAPI::Display::Hooks::BeforeVertigoDrawWithColor|API-MMAPI-Display-Hooks-BeforeVertigoDrawWithColor]]
 

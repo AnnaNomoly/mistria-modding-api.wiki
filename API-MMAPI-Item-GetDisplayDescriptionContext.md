@@ -1,6 +1,6 @@
 # API: MMAPI::Item::GetDisplayDescriptionContext
 
-Context passed to [`MMAPI::Item::Hooks::AfterGetDisplayDescription`](API-MMAPI-Item-Hooks-AfterGetDisplayDescription.md).
+Context passed to [[MMAPI::Item::Hooks::AfterGetDisplayDescription|API-MMAPI-Item-Hooks-AfterGetDisplayDescription]].
 
 ## Header
 

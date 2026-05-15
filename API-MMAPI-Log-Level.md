@@ -1,6 +1,6 @@
 # API: MMAPI::Log::Level
 
-Log severity used by [`SetLevel`](API-MMAPI-Log-SetLevel.md) and the message functions.
+Log severity used by [[SetLevel|API-MMAPI-Log-SetLevel]] and the message functions.
 
 ## Syntax
 

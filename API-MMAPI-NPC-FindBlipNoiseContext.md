@@ -1,6 +1,6 @@
 # API: MMAPI::NPC::FindBlipNoiseContext
 
-Context passed to [`MMAPI::NPC::Hooks::AfterFindBlipNoise`](API-MMAPI-NPC-Hooks-AfterFindBlipNoise.md).
+Context passed to [[MMAPI::NPC::Hooks::AfterFindBlipNoise|API-MMAPI-NPC-Hooks-AfterFindBlipNoise]].
 
 ## Header
 

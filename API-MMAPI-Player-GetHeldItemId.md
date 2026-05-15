@@ -23,7 +23,7 @@ if (held_item_id.m_Kind != YYTK::VALUE_UNDEFINED)
 ```
 
 > [!IMPORTANT]
-> Requires [`MMAPI::Player::Enable`](API-MMAPI-Player-Enable.md) to have been called.
+> Requires [[MMAPI::Player::Enable|API-MMAPI-Player-Enable]] to have been called.
 
 ## Return Value
 

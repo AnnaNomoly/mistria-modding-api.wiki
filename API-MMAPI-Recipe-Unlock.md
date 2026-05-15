@@ -34,7 +34,7 @@ MMAPI::Recipe::Unlock(1234, false);
 ```
 
 > [!IMPORTANT]
-> When `show_popup` is `true`, requires [`MMAPI::Recipe::Enable`](API-MMAPI-Recipe-Enable.md) to have been called; otherwise the popup is skipped but the unlock still happens.
+> When `show_popup` is `true`, requires [[MMAPI::Recipe::Enable|API-MMAPI-Recipe-Enable]] to have been called; otherwise the popup is skipped but the unlock still happens.
 
 ## Return Value
 

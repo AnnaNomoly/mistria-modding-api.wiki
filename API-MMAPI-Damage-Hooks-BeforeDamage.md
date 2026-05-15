@@ -12,7 +12,7 @@ MMAPI::Status BeforeDamage(
 
 ## Context
 
-The callback receives [`MMAPI::Damage::BeforeDamageContext`](API-MMAPI-Damage-BeforeDamageContext.md).
+The callback receives [[MMAPI::Damage::BeforeDamageContext|API-MMAPI-Damage-BeforeDamageContext]].
 
 | Function | Usage |
 | -------- | ----- |
@@ -35,7 +35,7 @@ The callback receives [`MMAPI::Damage::BeforeDamageContext`](API-MMAPI-Damage-Be
 ## Parameters
 
 `callback`
-: A function called with a mutable [`BeforeDamageContext`](API-MMAPI-Damage-BeforeDamageContext.md). Modify the packet through the available accessors (`SetAmount`, `SetCritical`, `SetKnockback`).
+: A function called with a mutable [[BeforeDamageContext|API-MMAPI-Damage-BeforeDamageContext]]. Modify the packet through the available accessors (`SetAmount`, `SetCritical`, `SetKnockback`).
 
 ## Usage
 

@@ -1,6 +1,6 @@
 # API: MMAPI::Player::FaceDirContext
 
-Context passed to [`MMAPI::Player::Hooks::BeforeFaceDir`](API-MMAPI-Player-Hooks-BeforeFaceDir.md).
+Context passed to [[MMAPI::Player::Hooks::BeforeFaceDir|API-MMAPI-Player-Hooks-BeforeFaceDir]].
 
 ## Header
 

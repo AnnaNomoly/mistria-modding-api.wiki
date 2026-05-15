@@ -18,7 +18,7 @@ MMAPI::Weather::Enable();
 ```
 
 > [!TIP]
-> Registering [`Weather::Hooks::BeforeGetWeather`](API-MMAPI-Weather-Hooks-BeforeGetWeather.md) enables automatically Weather for you, so the explicit call is only needed if you want to use utility functions without registering a hook.
+> Registering [[Weather::Hooks::BeforeGetWeather|API-MMAPI-Weather-Hooks-BeforeGetWeather]] enables automatically Weather for you, so the explicit call is only needed if you want to use utility functions without registering a hook.
 
 ## Return Value
 

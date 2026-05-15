@@ -12,7 +12,7 @@ MMAPI::Status AfterHudShouldShow(
 
 ## Context
 
-The callback receives [`MMAPI::Display::HudShouldShowContext`](API-MMAPI-Display-HudShouldShowContext.md).
+The callback receives [[MMAPI::Display::HudShouldShowContext|API-MMAPI-Display-HudShouldShowContext]].
 
 | Function | Usage |
 | -------- | ----- |

@@ -1,6 +1,6 @@
 # API: MMAPI::Player::NodeInteractionContext
 
-Context passed to [`MMAPI::Player::Hooks::BeforeChopNode`](API-MMAPI-Player-Hooks-BeforeChopNode.md), [`MMAPI::Player::Hooks::BeforePickNode`](API-MMAPI-Player-Hooks-BeforePickNode.md).
+Context passed to [[MMAPI::Player::Hooks::BeforeChopNode|API-MMAPI-Player-Hooks-BeforeChopNode]], [[MMAPI::Player::Hooks::BeforePickNode|API-MMAPI-Player-Hooks-BeforePickNode]].
 
 ## Header
 

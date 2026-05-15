@@ -16,5 +16,5 @@ This namespace does not expose `Enable()`. Use it after `MMAPI::Initialize` when
 
 ### Functions
 
-- [`MMAPI::Tutorial::ForEachId`](API-MMAPI-Tutorial-ForEachId.md)
+- [[MMAPI::Tutorial::ForEachId|API-MMAPI-Tutorial-ForEachId]]
 

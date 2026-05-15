@@ -15,7 +15,7 @@ Adjusts Ari's current health by the given signed amount.
 The amount to add to Ari's current health. Negative values reduce health.
 
 > [!IMPORTANT]
-> Requires [`MMAPI::Player::Enable`](API-MMAPI-Player-Enable.md) to have been called.
+> Requires [[MMAPI::Player::Enable|API-MMAPI-Player-Enable]] to have been called.
 
 ## Return Value
 

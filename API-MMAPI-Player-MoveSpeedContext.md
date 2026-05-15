@@ -1,6 +1,6 @@
 # API: MMAPI::Player::MoveSpeedContext
 
-Context passed to [`MMAPI::Player::Hooks::AfterMoveSpeed`](API-MMAPI-Player-Hooks-AfterMoveSpeed.md).
+Context passed to [[MMAPI::Player::Hooks::AfterMoveSpeed|API-MMAPI-Player-Hooks-AfterMoveSpeed]].
 
 ## Header
 

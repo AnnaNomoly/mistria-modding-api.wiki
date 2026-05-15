@@ -15,7 +15,7 @@ Sets Ari's current health to the given value.
 The health value to set.
 
 > [!IMPORTANT]
-> Requires [`MMAPI::Player::Enable`](API-MMAPI-Player-Enable.md) to have been called.
+> Requires [[MMAPI::Player::Enable|API-MMAPI-Player-Enable]] to have been called.
 
 ## Return Value
 

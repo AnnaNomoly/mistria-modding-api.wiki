@@ -16,25 +16,25 @@ Call `MMAPI::Text::Enable()` before using helpers that depend on live game state
 
 ### Setup
 
-- [`MMAPI::Text::Enable`](API-MMAPI-Text-Enable.md)
+- [[MMAPI::Text::Enable|API-MMAPI-Text-Enable]]
 
 ### Types And Contexts
 
-- [`MMAPI::Text::AfterLocalizedStringContext`](API-MMAPI-Text-AfterLocalizedStringContext.md)
-- [`MMAPI::Text::LocalizedStringContext`](API-MMAPI-Text-LocalizedStringContext.md)
-- [`MMAPI::Text::PlayConversationContext`](API-MMAPI-Text-PlayConversationContext.md)
-- [`MMAPI::Text::PlayTextContext`](API-MMAPI-Text-PlayTextContext.md)
+- [[MMAPI::Text::AfterLocalizedStringContext|API-MMAPI-Text-AfterLocalizedStringContext]]
+- [[MMAPI::Text::LocalizedStringContext|API-MMAPI-Text-LocalizedStringContext]]
+- [[MMAPI::Text::PlayConversationContext|API-MMAPI-Text-PlayConversationContext]]
+- [[MMAPI::Text::PlayTextContext|API-MMAPI-Text-PlayTextContext]]
 
 ### Hooks
 
-- [`MMAPI::Text::Hooks::AfterLocalizedString`](API-MMAPI-Text-Hooks-AfterLocalizedString.md)
-- [`MMAPI::Text::Hooks::BeforeLocalizedString`](API-MMAPI-Text-Hooks-BeforeLocalizedString.md)
-- [`MMAPI::Text::Hooks::BeforePlayConversation`](API-MMAPI-Text-Hooks-BeforePlayConversation.md)
-- [`MMAPI::Text::Hooks::BeforePlayText`](API-MMAPI-Text-Hooks-BeforePlayText.md)
+- [[MMAPI::Text::Hooks::AfterLocalizedString|API-MMAPI-Text-Hooks-AfterLocalizedString]]
+- [[MMAPI::Text::Hooks::BeforeLocalizedString|API-MMAPI-Text-Hooks-BeforeLocalizedString]]
+- [[MMAPI::Text::Hooks::BeforePlayConversation|API-MMAPI-Text-Hooks-BeforePlayConversation]]
+- [[MMAPI::Text::Hooks::BeforePlayText|API-MMAPI-Text-Hooks-BeforePlayText]]
 
 ### Functions
 
-- [`MMAPI::Text::CloseTextbox`](API-MMAPI-Text-CloseTextbox.md)
-- [`MMAPI::Text::GetLocalizedString`](API-MMAPI-Text-GetLocalizedString.md)
-- [`MMAPI::Text::PlayConversation`](API-MMAPI-Text-PlayConversation.md)
+- [[MMAPI::Text::CloseTextbox|API-MMAPI-Text-CloseTextbox]]
+- [[MMAPI::Text::GetLocalizedString|API-MMAPI-Text-GetLocalizedString]]
+- [[MMAPI::Text::PlayConversation|API-MMAPI-Text-PlayConversation]]
 

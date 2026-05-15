@@ -1,6 +1,6 @@
 # API: MMAPI::Dungeon::Hooks::AfterDungeonRoomStart
 
-Registers a callback that runs after the game's `on_room_start` script for a dungeon runner room. Each dungeon floor is a distinct GameMaker room, so this hook also fires once per floor. `ctx.GetFloorNumber()` returns the freshly-updated floor count. The callback receives a [`MMAPI::Dungeon::DungeonRoomStartContext`](API-MMAPI-Dungeon-DungeonRoomStartContext.md) exposing the live DungeonRunner instance and the Self/Other pair needed to invoke other DungeonRunner-bound scripts (`SpawnLadder`, `SpawnMonster`, etc.) without having to fetch them from elsewhere.
+Registers a callback that runs after the game's `on_room_start` script for a dungeon runner room. Each dungeon floor is a distinct GameMaker room, so this hook also fires once per floor. `ctx.GetFloorNumber()` returns the freshly-updated floor count. The callback receives a [[MMAPI::Dungeon::DungeonRoomStartContext|API-MMAPI-Dungeon-DungeonRoomStartContext]] exposing the live DungeonRunner instance and the Self/Other pair needed to invoke other DungeonRunner-bound scripts (`SpawnLadder`, `SpawnMonster`, etc.) without having to fetch them from elsewhere.
 
 ## Syntax
 
@@ -12,7 +12,7 @@ MMAPI::Status AfterDungeonRoomStart(
 
 ## Context
 
-The callback receives [`MMAPI::Dungeon::DungeonRoomStartContext`](API-MMAPI-Dungeon-DungeonRoomStartContext.md).
+The callback receives [[MMAPI::Dungeon::DungeonRoomStartContext|API-MMAPI-Dungeon-DungeonRoomStartContext]].
 
 | Function | Usage |
 | -------- | ----- |
@@ -24,7 +24,7 @@ The callback receives [`MMAPI::Dungeon::DungeonRoomStartContext`](API-MMAPI-Dung
 ## Parameters
 
 `callback`
-: A function called with a [`MMAPI::Dungeon::DungeonRoomStartContext`](API-MMAPI-Dungeon-DungeonRoomStartContext.md) after a dungeon room finishes initializing. Use `ctx.GetDungeonRunner()` (alias `ctx.GetSelf()`) and `ctx.GetOther()` to access the live DungeonRunner pair.
+: A function called with a [[MMAPI::Dungeon::DungeonRoomStartContext|API-MMAPI-Dungeon-DungeonRoomStartContext]] after a dungeon room finishes initializing. Use `ctx.GetDungeonRunner()` (alias `ctx.GetSelf()`) and `ctx.GetOther()` to access the live DungeonRunner pair.
 
 ## Usage
 

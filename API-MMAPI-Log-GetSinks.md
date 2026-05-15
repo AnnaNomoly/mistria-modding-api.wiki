@@ -19,7 +19,7 @@ if (MMAPI::Log::HasSink(MMAPI::Log::GetSinks(), MMAPI::Log::Sinks::File))
 
 ## Return Value
 
-Returns the current [`MMAPI::Log::Sinks`](API-MMAPI-Log-Sinks.md) bitmask.
+Returns the current [[MMAPI::Log::Sinks|API-MMAPI-Log-Sinks]] bitmask.
 
 ## Notes
 

@@ -1,6 +1,6 @@
 # API: MMAPI::Calendar::Hooks::AfterClockUpdate
 
-Registers a callback that runs after the game's `update@Clock@Clock` script. The context exposes `GetOldTime()`, the clock time (in seconds) captured between any [`BeforeClockUpdate`](API-MMAPI-Calendar-Hooks-BeforeClockUpdate.md) callback and the original script, so After-side code can compute the per-tick delta against the current clock value.
+Registers a callback that runs after the game's `update@Clock@Clock` script. The context exposes `GetOldTime()`, the clock time (in seconds) captured between any [[BeforeClockUpdate|API-MMAPI-Calendar-Hooks-BeforeClockUpdate]] callback and the original script, so After-side code can compute the per-tick delta against the current clock value.
 
 ## Syntax
 
@@ -12,7 +12,7 @@ MMAPI::Status AfterClockUpdate(
 
 ## Context
 
-The callback receives [`MMAPI::Calendar::ClockUpdateContext`](API-MMAPI-Calendar-ClockUpdateContext.md).
+The callback receives [[MMAPI::Calendar::ClockUpdateContext|API-MMAPI-Calendar-ClockUpdateContext]].
 
 | Function | Usage |
 | -------- | ----- |
@@ -21,7 +21,7 @@ The callback receives [`MMAPI::Calendar::ClockUpdateContext`](API-MMAPI-Calendar
 ## Parameters
 
 `callback`
-: A function called with a [`MMAPI::Calendar::ClockUpdateContext`](API-MMAPI-Calendar-ClockUpdateContext.md). Use `ctx.GetOldTime()` to read the pre-update clock time; pair with `MMAPI::Game::GetCurrentTimeInSeconds()` for the new value.
+: A function called with a [[MMAPI::Calendar::ClockUpdateContext|API-MMAPI-Calendar-ClockUpdateContext]]. Use `ctx.GetOldTime()` to read the pre-update clock time; pair with `MMAPI::Game::GetCurrentTimeInSeconds()` for the new value.
 
 ## Usage
 

@@ -22,8 +22,8 @@ What it does:
 - Auto-captures known game-object instances (e.g. `obj_ari`) on each object tick.
 - Skips paused-game ticks before dispatching.
 - Tracks active-game state so public object callbacks do not run during the save-load transition.
-- Dispatches per-object callbacks registered via [`Instance::Hooks::OnObjectCall`](API-MMAPI-Instance-Hooks-OnObjectCall.md).
-- Installs the `attempt_interact` script hook used by [`Instance::Hooks::BeforeAttemptInteract`](API-MMAPI-Instance-Hooks-BeforeAttemptInteract.md).
+- Dispatches per-object callbacks registered via [[Instance::Hooks::OnObjectCall|API-MMAPI-Instance-Hooks-OnObjectCall]].
+- Installs the `attempt_interact` script hook used by [[Instance::Hooks::BeforeAttemptInteract|API-MMAPI-Instance-Hooks-BeforeAttemptInteract]].
 
 ## Return Value
 

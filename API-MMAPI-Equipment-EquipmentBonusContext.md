@@ -1,6 +1,6 @@
 # API: MMAPI::Equipment::EquipmentBonusContext
 
-Context passed to [`MMAPI::Equipment::Hooks::AfterGetEquipmentBonus`](API-MMAPI-Equipment-Hooks-AfterGetEquipmentBonus.md).
+Context passed to [[MMAPI::Equipment::Hooks::AfterGetEquipmentBonus|API-MMAPI-Equipment-Hooks-AfterGetEquipmentBonus]].
 
 ## Header
 

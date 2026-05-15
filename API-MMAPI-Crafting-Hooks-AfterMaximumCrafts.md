@@ -12,7 +12,7 @@ MMAPI::Status AfterMaximumCrafts(
 
 ## Context
 
-The callback receives [`MMAPI::Crafting::AfterMaximumCraftsContext`](API-MMAPI-Crafting-AfterMaximumCraftsContext.md).
+The callback receives [[MMAPI::Crafting::AfterMaximumCraftsContext|API-MMAPI-Crafting-AfterMaximumCraftsContext]].
 
 | Function | Usage |
 | -------- | ----- |

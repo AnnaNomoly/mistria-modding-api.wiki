@@ -20,7 +20,7 @@ MMAPI::Text::PlayConversation("Conversations/Mods/MyMod/welcome");
 ```
 
 > [!IMPORTANT]
-> Requires [`MMAPI::Text::Enable`](API-MMAPI-Text-Enable.md) to have been called, and `obj_ari` to have been registered (happens automatically once Ari ticks after game-load, i.e. the player has loaded a save and the world is running).
+> Requires [[MMAPI::Text::Enable|API-MMAPI-Text-Enable]] to have been called, and `obj_ari` to have been registered (happens automatically once Ari ticks after game-load, i.e. the player has loaded a save and the world is running).
 
 ## Return Value
 

@@ -19,7 +19,7 @@ if (MMAPI::Log::GetLevel() == MMAPI::Log::Level::Trace)
 
 ## Return Value
 
-Returns the current [`MMAPI::Log::Level`](API-MMAPI-Log-Level.md).
+Returns the current [[MMAPI::Log::Level|API-MMAPI-Log-Level]].
 
 ## Notes
 

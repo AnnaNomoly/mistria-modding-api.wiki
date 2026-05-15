@@ -1,6 +1,6 @@
 # API: MMAPI::Game::PlayAudioContext
 
-Context passed to [`MMAPI::Game::Hooks::BeforePlayAudio`](API-MMAPI-Game-Hooks-BeforePlayAudio.md).
+Context passed to [[MMAPI::Game::Hooks::BeforePlayAudio|API-MMAPI-Game-Hooks-BeforePlayAudio]].
 
 ## Header
 

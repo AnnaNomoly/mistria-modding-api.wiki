@@ -1,6 +1,6 @@
 # API: MMAPI::Instance::Objects
 
-Enum identifying well-known game objects, used by [`Instance::Hooks::OnObjectCall`](API-MMAPI-Instance-Hooks-OnObjectCall.md).
+Enum identifying well-known game objects, used by [[Instance::Hooks::OnObjectCall|API-MMAPI-Instance-Hooks-OnObjectCall]].
 
 ## Categories
 
@@ -16,7 +16,7 @@ Enum identifying well-known game objects, used by [`Instance::Hooks::OnObjectCal
 **Dungeon**
 - `Dragonshrine`, `DungeonElevator`, `DungeonLadderDown`, `DungeonRitualAltar`
 
-**NPCs** (matches [`NPC::Ids`](API-MMAPI-NPC-Ids.md))
+**NPCs** (matches [[NPC::Ids|API-MMAPI-NPC-Ids]])
 - `Adeline`, `Balor`, `Caldarus`, `Celine`, `Darcy`, `Dell`, `Dozy`, `Eiland`, `Elsie`, `Errol`, `Hayden`, `Hemlock`, `Henrietta`, `Holt`, `Josephine`, `Juniper`, `Landen`, `Louis`, `Luc`, `Maple`, `March`, `Merri`, `Nora`, `Olric`, `Reina`, `Ryis`, `Seridia`, `Stillwell`, `Taliferro`, `Terithia`, `Valen`, `Vera`, `Wheedle`, `Zorel`
 
 ## Usage

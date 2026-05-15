@@ -1,6 +1,6 @@
 # API: MMAPI::Damage::AfterDamageContext
 
-Context passed to [`MMAPI::Damage::Hooks::AfterDamage`](API-MMAPI-Damage-Hooks-AfterDamage.md).
+Context passed to [[MMAPI::Damage::Hooks::AfterDamage|API-MMAPI-Damage-Hooks-AfterDamage]].
 
 ## Header
 

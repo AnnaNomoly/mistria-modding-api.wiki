@@ -49,6 +49,6 @@ EXPORTED Aurie::AurieStatus ModuleInitialize(
 
 ## Next Steps
 
-- Read [`MMAPI::Initialize`](API-MMAPI-Initialize.md) for startup requirements.
-- Read [`MMAPI::Log`](API-MMAPI-Log.md) for log sinks and levels.
-- Browse the [API Reference](API-Reference.md) when you need a specific namespace, helper, hook, or context type.
+- Read [[MMAPI::Initialize|API-MMAPI-Initialize]] for startup requirements.
+- Read [[MMAPI::Log|API-MMAPI-Log]] for log sinks and levels.
+- Browse the [[API Reference|API-Reference]] when you need a specific namespace, helper, hook, or context type.

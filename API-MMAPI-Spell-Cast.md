@@ -11,7 +11,7 @@ void Cast(MMAPI::Spell::Ids spell);
 ## Parameters
 
 `spell`
-: The spell to cast. See [`MMAPI::Spell::Ids`](API-MMAPI-Spell-Ids.md).
+: The spell to cast. See [[MMAPI::Spell::Ids|API-MMAPI-Spell-Ids]].
 
 ## Usage
 
@@ -20,7 +20,7 @@ MMAPI::Spell::Cast(MMAPI::Spell::Ids::FireBreath);
 ```
 
 > [!IMPORTANT]
-> Requires [`MMAPI::Spell::Enable`](API-MMAPI-Spell-Enable.md) to have been called.
+> Requires [[MMAPI::Spell::Enable|API-MMAPI-Spell-Enable]] to have been called.
 
 ## Return Value
 

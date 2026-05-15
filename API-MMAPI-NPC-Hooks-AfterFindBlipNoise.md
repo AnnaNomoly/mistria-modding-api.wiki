@@ -12,7 +12,7 @@ MMAPI::Status AfterFindBlipNoise(
 
 ## Context
 
-The callback receives [`MMAPI::NPC::FindBlipNoiseContext`](API-MMAPI-NPC-FindBlipNoiseContext.md).
+The callback receives [[MMAPI::NPC::FindBlipNoiseContext|API-MMAPI-NPC-FindBlipNoiseContext]].
 
 | Function | Usage |
 | -------- | ----- |
@@ -22,7 +22,7 @@ The callback receives [`MMAPI::NPC::FindBlipNoiseContext`](API-MMAPI-NPC-FindBli
 ## Parameters
 
 `callback`
-: A function called with a mutable [`MMAPI::NPC::FindBlipNoiseContext`](API-MMAPI-NPC-FindBlipNoiseContext.md). Use `ctx.GetAudioAssetName()` to read the game-computed audio asset name (e.g. `"SoundEffects/NPCs/Vocal/TextBlipPriestess"`), and `ctx.SetAudioAssetName(...)` to override it. Only fires when the original returned a string Result.
+: A function called with a mutable [[MMAPI::NPC::FindBlipNoiseContext|API-MMAPI-NPC-FindBlipNoiseContext]]. Use `ctx.GetAudioAssetName()` to read the game-computed audio asset name (e.g. `"SoundEffects/NPCs/Vocal/TextBlipPriestess"`), and `ctx.SetAudioAssetName(...)` to override it. Only fires when the original returned a string Result.
 
 ## Usage
 

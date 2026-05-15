@@ -16,20 +16,20 @@ Call `MMAPI::Inventory::Enable()` before using helpers that depend on live game 
 
 ### Setup
 
-- [`MMAPI::Inventory::Enable`](API-MMAPI-Inventory-Enable.md)
+- [[MMAPI::Inventory::Enable|API-MMAPI-Inventory-Enable]]
 
 ### Types And Contexts
 
-- [`MMAPI::Inventory::AfterSlotDrainContext`](API-MMAPI-Inventory-AfterSlotDrainContext.md)
-- [`MMAPI::Inventory::AfterSlotPopContext`](API-MMAPI-Inventory-AfterSlotPopContext.md)
+- [[MMAPI::Inventory::AfterSlotDrainContext|API-MMAPI-Inventory-AfterSlotDrainContext]]
+- [[MMAPI::Inventory::AfterSlotPopContext|API-MMAPI-Inventory-AfterSlotPopContext]]
 
 ### Hooks
 
-- [`MMAPI::Inventory::Hooks::AfterSlotDrain`](API-MMAPI-Inventory-Hooks-AfterSlotDrain.md)
-- [`MMAPI::Inventory::Hooks::AfterSlotPop`](API-MMAPI-Inventory-Hooks-AfterSlotPop.md)
+- [[MMAPI::Inventory::Hooks::AfterSlotDrain|API-MMAPI-Inventory-Hooks-AfterSlotDrain]]
+- [[MMAPI::Inventory::Hooks::AfterSlotPop|API-MMAPI-Inventory-Hooks-AfterSlotPop]]
 
 ### Functions
 
-- [`MMAPI::Inventory::CountItem`](API-MMAPI-Inventory-CountItem.md)
-- [`MMAPI::Inventory::RemoveItem`](API-MMAPI-Inventory-RemoveItem.md)
+- [[MMAPI::Inventory::CountItem|API-MMAPI-Inventory-CountItem]]
+- [[MMAPI::Inventory::RemoveItem|API-MMAPI-Inventory-RemoveItem]]
 

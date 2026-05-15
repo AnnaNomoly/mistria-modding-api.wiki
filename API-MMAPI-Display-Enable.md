@@ -10,7 +10,7 @@ MMAPI::Status Enable();
 
 ## Usage
 
-Call once from your `ModuleInitialize`, after `MMAPI::Initialize`. Registering [`Hooks::AfterDisplayResize`](API-MMAPI-Display-Hooks-AfterDisplayResize.md), [`Hooks::BeforeVertigoDrawWithColor`](API-MMAPI-Display-Hooks-BeforeVertigoDrawWithColor.md), or [`Hooks::BeforePlayHealVfx`](API-MMAPI-Display-Hooks-BeforePlayHealVfx.md) enables automatically for you.
+Call once from your `ModuleInitialize`, after `MMAPI::Initialize`. Registering [[Hooks::AfterDisplayResize|API-MMAPI-Display-Hooks-AfterDisplayResize]], [[Hooks::BeforeVertigoDrawWithColor|API-MMAPI-Display-Hooks-BeforeVertigoDrawWithColor]], or [[Hooks::BeforePlayHealVfx|API-MMAPI-Display-Hooks-BeforePlayHealVfx]] enables automatically for you.
 
 ```cpp
 MMAPI::Initialize(g_ModuleInterface, global_instance, Module, "MyMod", "1.0.0");

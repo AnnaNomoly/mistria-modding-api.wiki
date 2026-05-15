@@ -26,10 +26,10 @@ if (MMAPI::Perk::IsActive(MMAPI::Perk::Ids::Refreshing))
 ```
 
 > [!TIP]
-> See [MMAPI::Perk::Ids](API-MMAPI-Perk-Ids.md) for the full list of supported perks.
+> See [[MMAPI::Perk::Ids|API-MMAPI-Perk-Ids]] for the full list of supported perks.
 
 > [!IMPORTANT]
-> Requires [`MMAPI::Perk::Enable`](API-MMAPI-Perk-Enable.md) to have been called.
+> Requires [[MMAPI::Perk::Enable|API-MMAPI-Perk-Enable]] to have been called.
 
 ## Return Value
 

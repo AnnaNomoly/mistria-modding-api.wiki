@@ -5,7 +5,7 @@ Activates Location utility functions and installs the game hooks they depend on:
 - A setup-time handler that builds GM-room <-> location-id lookup maps from `__location_id__` (skipping `dungeon`, whose `location_id_to_gm_room` conversion is procedural and unsafe to call).
 - A hook on `goto_gm_room` that tracks the player's current GM room from `Result.gm_room`.
 
-[`TryGetCurrentLocation`](API-MMAPI-Location-TryGetCurrentLocation.md) reads from these maps to resolve the current location.
+[[TryGetCurrentLocation|API-MMAPI-Location-TryGetCurrentLocation]] reads from these maps to resolve the current location.
 
 ## Syntax
 

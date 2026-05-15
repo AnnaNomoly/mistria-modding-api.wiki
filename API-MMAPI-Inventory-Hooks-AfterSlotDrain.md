@@ -12,7 +12,7 @@ MMAPI::Status AfterSlotDrain(
 
 ## Context
 
-The callback receives [`MMAPI::Inventory::AfterSlotDrainContext`](API-MMAPI-Inventory-AfterSlotDrainContext.md).
+The callback receives [[MMAPI::Inventory::AfterSlotDrainContext|API-MMAPI-Inventory-AfterSlotDrainContext]].
 
 | Function | Usage |
 | -------- | ----- |

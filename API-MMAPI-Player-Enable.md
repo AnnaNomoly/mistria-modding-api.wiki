@@ -10,7 +10,7 @@ MMAPI::Status Enable();
 
 ## Usage
 
-Call once from your `ModuleInitialize`, after `MMAPI::Initialize`. Cascades to [`MMAPI::Bark::Enable`](API-MMAPI-Bark-Enable.md) and [`MMAPI::Instance::Enable`](API-MMAPI-Instance-Enable.md).
+Call once from your `ModuleInitialize`, after `MMAPI::Initialize`. Cascades to [[MMAPI::Bark::Enable|API-MMAPI-Bark-Enable]] and [[MMAPI::Instance::Enable|API-MMAPI-Instance-Enable]].
 
 Required to use most Player functions that read or modify Ari's runtime state through game scripts: `GetHeldItem`, `GetHeldItemId`, `SetHealth`, `ModifyHealth`, `ModifyStamina`, `ModifyMana`, `ModifyEssence`, `ModifyGold`, `ModifyRenown`, `CastSpell`, `EmitBark`, and similar.
 

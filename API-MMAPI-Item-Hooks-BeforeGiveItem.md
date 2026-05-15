@@ -12,7 +12,7 @@ MMAPI::Status BeforeGiveItem(
 
 ## Context
 
-The callback receives [`MMAPI::Item::GiveItemContext`](API-MMAPI-Item-GiveItemContext.md).
+The callback receives [[MMAPI::Item::GiveItemContext|API-MMAPI-Item-GiveItemContext]].
 
 | Function | Usage |
 | -------- | ----- |
@@ -26,7 +26,7 @@ The callback receives [`MMAPI::Item::GiveItemContext`](API-MMAPI-Item-GiveItemCo
 ## Parameters
 
 `callback`
-: A function called with a mutable [`MMAPI::Item::GiveItemContext`](API-MMAPI-Item-GiveItemContext.md).
+: A function called with a mutable [[MMAPI::Item::GiveItemContext|API-MMAPI-Item-GiveItemContext]].
 
 ## Usage
 

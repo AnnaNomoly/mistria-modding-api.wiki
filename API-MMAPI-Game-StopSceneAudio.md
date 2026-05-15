@@ -20,7 +20,7 @@ if (MMAPI::Game::StopSceneAudio())
 ```
 
 > [!IMPORTANT]
-> Requires [`MMAPI::Game::Enable`](API-MMAPI-Game-Enable.md) to have been called and a scene audio play to have been observed this session.
+> Requires [[MMAPI::Game::Enable|API-MMAPI-Game-Enable]] to have been called and a scene audio play to have been observed this session.
 
 ## Return Value
 

@@ -16,15 +16,15 @@ Call `MMAPI::Damage::Enable()` before using helpers that depend on live game sta
 
 ### Setup
 
-- [`MMAPI::Damage::Enable`](API-MMAPI-Damage-Enable.md)
+- [[MMAPI::Damage::Enable|API-MMAPI-Damage-Enable]]
 
 ### Types And Contexts
 
-- [`MMAPI::Damage::AfterDamageContext`](API-MMAPI-Damage-AfterDamageContext.md)
-- [`MMAPI::Damage::BeforeDamageContext`](API-MMAPI-Damage-BeforeDamageContext.md)
+- [[MMAPI::Damage::AfterDamageContext|API-MMAPI-Damage-AfterDamageContext]]
+- [[MMAPI::Damage::BeforeDamageContext|API-MMAPI-Damage-BeforeDamageContext]]
 
 ### Hooks
 
-- [`MMAPI::Damage::Hooks::AfterDamage`](API-MMAPI-Damage-Hooks-AfterDamage.md)
-- [`MMAPI::Damage::Hooks::BeforeDamage`](API-MMAPI-Damage-Hooks-BeforeDamage.md)
+- [[MMAPI::Damage::Hooks::AfterDamage|API-MMAPI-Damage-Hooks-AfterDamage]]
+- [[MMAPI::Damage::Hooks::BeforeDamage|API-MMAPI-Damage-Hooks-BeforeDamage]]
 

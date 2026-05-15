@@ -12,7 +12,7 @@ MMAPI::Status AfterChooseRandomArtifact(
 
 ## Context
 
-The callback receives [`MMAPI::Archaeology::AfterChooseRandomArtifactContext`](API-MMAPI-Archaeology-AfterChooseRandomArtifactContext.md).
+The callback receives [[MMAPI::Archaeology::AfterChooseRandomArtifactContext|API-MMAPI-Archaeology-AfterChooseRandomArtifactContext]].
 
 | Function | Usage |
 | -------- | ----- |

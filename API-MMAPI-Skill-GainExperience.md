@@ -31,10 +31,10 @@ MMAPI::Skill::GainExperience(
 );
 ```
 > [!TIP]
-> See [MMAPI::Skill::Ids](API-MMAPI-Skill-Ids.md) for the full list of supported player skills.
+> See [[MMAPI::Skill::Ids|API-MMAPI-Skill-Ids]] for the full list of supported player skills.
 
 > [!IMPORTANT]
-> Requires [`MMAPI::Skill::Enable`](API-MMAPI-Skill-Enable.md) to have been called.
+> Requires [[MMAPI::Skill::Enable|API-MMAPI-Skill-Enable]] to have been called.
 
 ## Return Value
 

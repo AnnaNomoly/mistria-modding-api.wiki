@@ -1,6 +1,6 @@
 # API: MMAPI::Dungeon::Enable
 
-Activates Dungeon utility functions that directly call game scripts. Installs the `on_room_start` hook so MMAPI can resolve the live DungeonRunner for dungeon helpers, and tracks the game's dungeon-room check for [`IsDungeonRoom`](API-MMAPI-Dungeon-IsDungeonRoom.md). Cached Dungeon state is cleared when the game returns to the title screen.
+Activates Dungeon utility functions that directly call game scripts. Installs the `on_room_start` hook so MMAPI can resolve the live DungeonRunner for dungeon helpers, and tracks the game's dungeon-room check for [[IsDungeonRoom|API-MMAPI-Dungeon-IsDungeonRoom]]. Cached Dungeon state is cleared when the game returns to the title screen.
 
 ## Syntax
 
@@ -10,7 +10,7 @@ MMAPI::Status Enable();
 
 ## Usage
 
-Call once from your `ModuleInitialize`, after `MMAPI::Initialize`. Required to use [`EnterDungeon`](API-MMAPI-Dungeon-EnterDungeon.md), [`IsDungeonRoom`](API-MMAPI-Dungeon-IsDungeonRoom.md), and [`Hooks::AfterDungeonRoomStart`](API-MMAPI-Dungeon-Hooks-AfterDungeonRoomStart.md). Cascades to [`MMAPI::Instance::Enable`](API-MMAPI-Instance-Enable.md).
+Call once from your `ModuleInitialize`, after `MMAPI::Initialize`. Required to use [[EnterDungeon|API-MMAPI-Dungeon-EnterDungeon]], [[IsDungeonRoom|API-MMAPI-Dungeon-IsDungeonRoom]], and [[Hooks::AfterDungeonRoomStart|API-MMAPI-Dungeon-Hooks-AfterDungeonRoomStart]]. Cascades to [[MMAPI::Instance::Enable|API-MMAPI-Instance-Enable]].
 
 ```cpp
 MMAPI::Initialize(g_ModuleInterface, global_instance, Module, "MyMod", "1.0.0");

@@ -10,7 +10,7 @@ MMAPI::Status Enable();
 
 ## Usage
 
-Call once from your `ModuleInitialize`, after `MMAPI::Initialize`. Required to use [`Spawn`](API-MMAPI-Bug-Spawn.md) and [`SpawnCustom`](API-MMAPI-Bug-SpawnCustom.md). Registering [`Hooks::AfterBugSpawn`](API-MMAPI-Bug-Hooks-AfterBugSpawn.md) enables automatically for you.
+Call once from your `ModuleInitialize`, after `MMAPI::Initialize`. Required to use [[Spawn|API-MMAPI-Bug-Spawn]] and [[SpawnCustom|API-MMAPI-Bug-SpawnCustom]]. Registering [[Hooks::AfterBugSpawn|API-MMAPI-Bug-Hooks-AfterBugSpawn]] enables automatically for you.
 
 ```cpp
 MMAPI::Initialize(g_ModuleInterface, global_instance, Module, "MyMod", "1.0.0");

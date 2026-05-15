@@ -1,6 +1,6 @@
 # API: MMAPI::Dungeon::SpawnLadderContext
 
-Context passed to [`MMAPI::Dungeon::Hooks::BeforeSpawnLadder`](API-MMAPI-Dungeon-Hooks-BeforeSpawnLadder.md).
+Context passed to [[MMAPI::Dungeon::Hooks::BeforeSpawnLadder|API-MMAPI-Dungeon-Hooks-BeforeSpawnLadder]].
 
 ## Header
 

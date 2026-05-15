@@ -11,7 +11,7 @@ bool Emit(MMAPI::Bark::Icons icon, int bark_type = 0);
 ## Parameters
 
 `icon`
-: The bark icon to display. See [`MMAPI::Bark::Icons`](API-MMAPI-Bark-Icons.md).
+: The bark icon to display. See [[MMAPI::Bark::Icons|API-MMAPI-Bark-Icons]].
 
 `bark_type`
 : An engine-specific bark type code. Defaults to 0; most callers can leave this alone.
@@ -24,7 +24,7 @@ MMAPI::Bark::Emit(MMAPI::Bark::Icons::ExclamationMark);
 ```
 
 > [!IMPORTANT]
-> Requires [`MMAPI::Bark::Enable`](API-MMAPI-Bark-Enable.md) to have been called, the BarkEmitter script to have fired at least once this session (happens once at game-load), and `obj_ari` to have been registered (happens once Ari ticks after game-load).
+> Requires [[MMAPI::Bark::Enable|API-MMAPI-Bark-Enable]] to have been called, the BarkEmitter script to have fired at least once this session (happens once at game-load), and `obj_ari` to have been registered (happens once Ari ticks after game-load).
 
 ## Return Value
 

@@ -26,7 +26,7 @@ YYTK::RValue bug = MMAPI::Bug::SpawnCustom(320, 240, custom_bug_item_id);
 ```
 
 > [!IMPORTANT]
-> Requires [`MMAPI::Bug::Enable`](API-MMAPI-Bug-Enable.md) to have been called (MMAPI installs the bug setup hook that injects the requested item ID), and `obj_ari` to have been registered (happens automatically once Ari ticks after game-load).
+> Requires [[MMAPI::Bug::Enable|API-MMAPI-Bug-Enable]] to have been called (MMAPI installs the bug setup hook that injects the requested item ID), and `obj_ari` to have been registered (happens automatically once Ari ticks after game-load).
 
 ## Return Value
 

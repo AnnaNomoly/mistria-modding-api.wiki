@@ -16,61 +16,61 @@ Call `MMAPI::Player::Enable()` before using helpers that depend on live game sta
 
 ### Setup
 
-- [`MMAPI::Player::Enable`](API-MMAPI-Player-Enable.md)
+- [[MMAPI::Player::Enable|API-MMAPI-Player-Enable]]
 
 ### Types And Contexts
 
-- [`MMAPI::Player::AfterHealthChangeContext`](API-MMAPI-Player-AfterHealthChangeContext.md)
-- [`MMAPI::Player::AfterShouldDieContext`](API-MMAPI-Player-AfterShouldDieContext.md)
-- [`MMAPI::Player::AfterStaminaChangeContext`](API-MMAPI-Player-AfterStaminaChangeContext.md)
-- [`MMAPI::Player::AfterUseActionContext`](API-MMAPI-Player-AfterUseActionContext.md)
-- [`MMAPI::Player::BeforeHealthChangeContext`](API-MMAPI-Player-BeforeHealthChangeContext.md)
-- [`MMAPI::Player::BeforeManaChangeContext`](API-MMAPI-Player-BeforeManaChangeContext.md)
-- [`MMAPI::Player::BeforeStaminaChangeContext`](API-MMAPI-Player-BeforeStaminaChangeContext.md)
-- [`MMAPI::Player::FaceDirContext`](API-MMAPI-Player-FaceDirContext.md)
-- [`MMAPI::Player::HeldItemContext`](API-MMAPI-Player-HeldItemContext.md)
-- [`MMAPI::Player::MoveSpeedContext`](API-MMAPI-Player-MoveSpeedContext.md)
-- [`MMAPI::Player::NodeInteractionContext`](API-MMAPI-Player-NodeInteractionContext.md)
-- [`MMAPI::Player::States`](API-MMAPI-Player-States.md)
-- [`MMAPI::Player::ToolActionContext`](API-MMAPI-Player-ToolActionContext.md)
+- [[MMAPI::Player::AfterHealthChangeContext|API-MMAPI-Player-AfterHealthChangeContext]]
+- [[MMAPI::Player::AfterShouldDieContext|API-MMAPI-Player-AfterShouldDieContext]]
+- [[MMAPI::Player::AfterStaminaChangeContext|API-MMAPI-Player-AfterStaminaChangeContext]]
+- [[MMAPI::Player::AfterUseActionContext|API-MMAPI-Player-AfterUseActionContext]]
+- [[MMAPI::Player::BeforeHealthChangeContext|API-MMAPI-Player-BeforeHealthChangeContext]]
+- [[MMAPI::Player::BeforeManaChangeContext|API-MMAPI-Player-BeforeManaChangeContext]]
+- [[MMAPI::Player::BeforeStaminaChangeContext|API-MMAPI-Player-BeforeStaminaChangeContext]]
+- [[MMAPI::Player::FaceDirContext|API-MMAPI-Player-FaceDirContext]]
+- [[MMAPI::Player::HeldItemContext|API-MMAPI-Player-HeldItemContext]]
+- [[MMAPI::Player::MoveSpeedContext|API-MMAPI-Player-MoveSpeedContext]]
+- [[MMAPI::Player::NodeInteractionContext|API-MMAPI-Player-NodeInteractionContext]]
+- [[MMAPI::Player::States|API-MMAPI-Player-States]]
+- [[MMAPI::Player::ToolActionContext|API-MMAPI-Player-ToolActionContext]]
 
 ### Hooks
 
-- [`MMAPI::Player::Hooks::AfterHealthChange`](API-MMAPI-Player-Hooks-AfterHealthChange.md)
-- [`MMAPI::Player::Hooks::AfterHeldItem`](API-MMAPI-Player-Hooks-AfterHeldItem.md)
-- [`MMAPI::Player::Hooks::AfterMoveSpeed`](API-MMAPI-Player-Hooks-AfterMoveSpeed.md)
-- [`MMAPI::Player::Hooks::AfterShouldDie`](API-MMAPI-Player-Hooks-AfterShouldDie.md)
-- [`MMAPI::Player::Hooks::AfterStaminaChange`](API-MMAPI-Player-Hooks-AfterStaminaChange.md)
-- [`MMAPI::Player::Hooks::AfterToolAction`](API-MMAPI-Player-Hooks-AfterToolAction.md)
-- [`MMAPI::Player::Hooks::AfterUseActionComplete`](API-MMAPI-Player-Hooks-AfterUseActionComplete.md)
-- [`MMAPI::Player::Hooks::BeforeChopNode`](API-MMAPI-Player-Hooks-BeforeChopNode.md)
-- [`MMAPI::Player::Hooks::BeforeFaceDir`](API-MMAPI-Player-Hooks-BeforeFaceDir.md)
-- [`MMAPI::Player::Hooks::BeforeHealthChange`](API-MMAPI-Player-Hooks-BeforeHealthChange.md)
-- [`MMAPI::Player::Hooks::BeforeManaChange`](API-MMAPI-Player-Hooks-BeforeManaChange.md)
-- [`MMAPI::Player::Hooks::BeforePickNode`](API-MMAPI-Player-Hooks-BeforePickNode.md)
-- [`MMAPI::Player::Hooks::BeforeStaminaChange`](API-MMAPI-Player-Hooks-BeforeStaminaChange.md)
-- [`MMAPI::Player::Hooks::BeforeToolAction`](API-MMAPI-Player-Hooks-BeforeToolAction.md)
+- [[MMAPI::Player::Hooks::AfterHealthChange|API-MMAPI-Player-Hooks-AfterHealthChange]]
+- [[MMAPI::Player::Hooks::AfterHeldItem|API-MMAPI-Player-Hooks-AfterHeldItem]]
+- [[MMAPI::Player::Hooks::AfterMoveSpeed|API-MMAPI-Player-Hooks-AfterMoveSpeed]]
+- [[MMAPI::Player::Hooks::AfterShouldDie|API-MMAPI-Player-Hooks-AfterShouldDie]]
+- [[MMAPI::Player::Hooks::AfterStaminaChange|API-MMAPI-Player-Hooks-AfterStaminaChange]]
+- [[MMAPI::Player::Hooks::AfterToolAction|API-MMAPI-Player-Hooks-AfterToolAction]]
+- [[MMAPI::Player::Hooks::AfterUseActionComplete|API-MMAPI-Player-Hooks-AfterUseActionComplete]]
+- [[MMAPI::Player::Hooks::BeforeChopNode|API-MMAPI-Player-Hooks-BeforeChopNode]]
+- [[MMAPI::Player::Hooks::BeforeFaceDir|API-MMAPI-Player-Hooks-BeforeFaceDir]]
+- [[MMAPI::Player::Hooks::BeforeHealthChange|API-MMAPI-Player-Hooks-BeforeHealthChange]]
+- [[MMAPI::Player::Hooks::BeforeManaChange|API-MMAPI-Player-Hooks-BeforeManaChange]]
+- [[MMAPI::Player::Hooks::BeforePickNode|API-MMAPI-Player-Hooks-BeforePickNode]]
+- [[MMAPI::Player::Hooks::BeforeStaminaChange|API-MMAPI-Player-Hooks-BeforeStaminaChange]]
+- [[MMAPI::Player::Hooks::BeforeToolAction|API-MMAPI-Player-Hooks-BeforeToolAction]]
 
 ### Functions
 
-- [`MMAPI::Player::ForEachState`](API-MMAPI-Player-ForEachState.md)
-- [`MMAPI::Player::GetEssence`](API-MMAPI-Player-GetEssence.md)
-- [`MMAPI::Player::GetHealth`](API-MMAPI-Player-GetHealth.md)
-- [`MMAPI::Player::GetHeldItem`](API-MMAPI-Player-GetHeldItem.md)
-- [`MMAPI::Player::GetHeldItemId`](API-MMAPI-Player-GetHeldItemId.md)
-- [`MMAPI::Player::GetInvulnerabilityHits`](API-MMAPI-Player-GetInvulnerabilityHits.md)
-- [`MMAPI::Player::GetMana`](API-MMAPI-Player-GetMana.md)
-- [`MMAPI::Player::GetMaxHealth`](API-MMAPI-Player-GetMaxHealth.md)
-- [`MMAPI::Player::GetMoveSpeed`](API-MMAPI-Player-GetMoveSpeed.md)
-- [`MMAPI::Player::IsInState`](API-MMAPI-Player-IsInState.md)
-- [`MMAPI::Player::ModifyEssence`](API-MMAPI-Player-ModifyEssence.md)
-- [`MMAPI::Player::ModifyGold`](API-MMAPI-Player-ModifyGold.md)
-- [`MMAPI::Player::ModifyHealth`](API-MMAPI-Player-ModifyHealth.md)
-- [`MMAPI::Player::ModifyMana`](API-MMAPI-Player-ModifyMana.md)
-- [`MMAPI::Player::ModifyMaxHealth`](API-MMAPI-Player-ModifyMaxHealth.md)
-- [`MMAPI::Player::ModifyRenown`](API-MMAPI-Player-ModifyRenown.md)
-- [`MMAPI::Player::ModifyStamina`](API-MMAPI-Player-ModifyStamina.md)
-- [`MMAPI::Player::SetHealth`](API-MMAPI-Player-SetHealth.md)
-- [`MMAPI::Player::SetMaxHealth`](API-MMAPI-Player-SetMaxHealth.md)
-- [`MMAPI::Player::TryGetState`](API-MMAPI-Player-TryGetState.md)
+- [[MMAPI::Player::ForEachState|API-MMAPI-Player-ForEachState]]
+- [[MMAPI::Player::GetEssence|API-MMAPI-Player-GetEssence]]
+- [[MMAPI::Player::GetHealth|API-MMAPI-Player-GetHealth]]
+- [[MMAPI::Player::GetHeldItem|API-MMAPI-Player-GetHeldItem]]
+- [[MMAPI::Player::GetHeldItemId|API-MMAPI-Player-GetHeldItemId]]
+- [[MMAPI::Player::GetInvulnerabilityHits|API-MMAPI-Player-GetInvulnerabilityHits]]
+- [[MMAPI::Player::GetMana|API-MMAPI-Player-GetMana]]
+- [[MMAPI::Player::GetMaxHealth|API-MMAPI-Player-GetMaxHealth]]
+- [[MMAPI::Player::GetMoveSpeed|API-MMAPI-Player-GetMoveSpeed]]
+- [[MMAPI::Player::IsInState|API-MMAPI-Player-IsInState]]
+- [[MMAPI::Player::ModifyEssence|API-MMAPI-Player-ModifyEssence]]
+- [[MMAPI::Player::ModifyGold|API-MMAPI-Player-ModifyGold]]
+- [[MMAPI::Player::ModifyHealth|API-MMAPI-Player-ModifyHealth]]
+- [[MMAPI::Player::ModifyMana|API-MMAPI-Player-ModifyMana]]
+- [[MMAPI::Player::ModifyMaxHealth|API-MMAPI-Player-ModifyMaxHealth]]
+- [[MMAPI::Player::ModifyRenown|API-MMAPI-Player-ModifyRenown]]
+- [[MMAPI::Player::ModifyStamina|API-MMAPI-Player-ModifyStamina]]
+- [[MMAPI::Player::SetHealth|API-MMAPI-Player-SetHealth]]
+- [[MMAPI::Player::SetMaxHealth|API-MMAPI-Player-SetMaxHealth]]
+- [[MMAPI::Player::TryGetState|API-MMAPI-Player-TryGetState]]
 

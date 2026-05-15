@@ -12,7 +12,7 @@ MMAPI::Status BeforeHealthChange(
 
 ## Context
 
-The callback receives [`MMAPI::Player::BeforeHealthChangeContext`](API-MMAPI-Player-BeforeHealthChangeContext.md).
+The callback receives [[MMAPI::Player::BeforeHealthChangeContext|API-MMAPI-Player-BeforeHealthChangeContext]].
 
 | Function | Usage |
 | -------- | ----- |

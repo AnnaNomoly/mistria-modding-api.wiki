@@ -12,7 +12,7 @@ MMAPI::Status AfterRoomStart(
 
 ## Context
 
-The callback receives [`MMAPI::Weather::AfterRoomStartContext`](API-MMAPI-Weather-AfterRoomStartContext.md).
+The callback receives [[MMAPI::Weather::AfterRoomStartContext|API-MMAPI-Weather-AfterRoomStartContext]].
 
 | Function | Usage |
 | -------- | ----- |

@@ -1,6 +1,6 @@
 # API: MMAPI::Calendar::ClockUpdateContext
 
-Context passed to [`MMAPI::Calendar::Hooks::AfterClockUpdate`](API-MMAPI-Calendar-Hooks-AfterClockUpdate.md).
+Context passed to [[MMAPI::Calendar::Hooks::AfterClockUpdate|API-MMAPI-Calendar-Hooks-AfterClockUpdate]].
 
 ## Header
 

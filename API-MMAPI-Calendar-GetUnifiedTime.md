@@ -21,7 +21,7 @@ if (unified_time.m_Kind != YYTK::VALUE_UNDEFINED)
 ```
 
 > [!IMPORTANT]
-> Requires [`MMAPI::Calendar::Enable`](API-MMAPI-Calendar-Enable.md) to have been called.
+> Requires [[MMAPI::Calendar::Enable|API-MMAPI-Calendar-Enable]] to have been called.
 
 ## Return Value
 

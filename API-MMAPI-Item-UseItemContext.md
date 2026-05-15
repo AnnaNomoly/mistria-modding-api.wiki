@@ -1,6 +1,6 @@
 # API: MMAPI::Item::UseItemContext
 
-Context passed to [`MMAPI::Item::Hooks::BeforeUseItem`](API-MMAPI-Item-Hooks-BeforeUseItem.md).
+Context passed to [[MMAPI::Item::Hooks::BeforeUseItem|API-MMAPI-Item-Hooks-BeforeUseItem]].
 
 ## Header
 

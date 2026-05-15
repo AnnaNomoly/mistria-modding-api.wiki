@@ -12,7 +12,7 @@ MMAPI::Status BeforeGetTreasure(
 
 ## Context
 
-The callback receives [`MMAPI::Item::GetTreasureContext`](API-MMAPI-Item-GetTreasureContext.md).
+The callback receives [[MMAPI::Item::GetTreasureContext|API-MMAPI-Item-GetTreasureContext]].
 
 | Function | Usage |
 | -------- | ----- |
@@ -22,7 +22,7 @@ The callback receives [`MMAPI::Item::GetTreasureContext`](API-MMAPI-Item-GetTrea
 ## Parameters
 
 `callback`
-: A function called with a [`MMAPI::Item::GetTreasureContext`](API-MMAPI-Item-GetTreasureContext.md). Use `ctx.GetObjectId()` to read the resolved object id (or `-1` if neither Self nor Other exposed one), and `ctx.GetObjectName()` to read its internal name (e.g. `"obj_dungeon_treasure_chest"`), resolved via [`MMAPI::Object::GetInternalName`](API-MMAPI-Object-GetInternalName.md). The name view is empty if the id is `-1` or the name could not be resolved.
+: A function called with a [[MMAPI::Item::GetTreasureContext|API-MMAPI-Item-GetTreasureContext]]. Use `ctx.GetObjectId()` to read the resolved object id (or `-1` if neither Self nor Other exposed one), and `ctx.GetObjectName()` to read its internal name (e.g. `"obj_dungeon_treasure_chest"`), resolved via [[MMAPI::Object::GetInternalName|API-MMAPI-Object-GetInternalName]]. The name view is empty if the id is `-1` or the name could not be resolved.
 
 ## Usage
 

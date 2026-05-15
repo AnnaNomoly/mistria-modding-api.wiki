@@ -1,6 +1,6 @@
 # API: MMAPI::Crafting::AfterCheckItemCraftableContext
 
-Context passed to [`MMAPI::Crafting::Hooks::AfterCheckItemCraftable`](API-MMAPI-Crafting-Hooks-AfterCheckItemCraftable.md).
+Context passed to [[MMAPI::Crafting::Hooks::AfterCheckItemCraftable|API-MMAPI-Crafting-Hooks-AfterCheckItemCraftable]].
 
 ## Header
 

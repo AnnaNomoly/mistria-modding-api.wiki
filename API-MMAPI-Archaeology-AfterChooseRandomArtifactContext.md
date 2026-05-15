@@ -1,6 +1,6 @@
 # API: MMAPI::Archaeology::AfterChooseRandomArtifactContext
 
-Context passed to [`MMAPI::Archaeology::Hooks::AfterChooseRandomArtifact`](API-MMAPI-Archaeology-Hooks-AfterChooseRandomArtifact.md).
+Context passed to [[MMAPI::Archaeology::Hooks::AfterChooseRandomArtifact|API-MMAPI-Archaeology-Hooks-AfterChooseRandomArtifact]].
 
 ## Header
 

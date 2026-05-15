@@ -8,11 +8,11 @@ MMAPI is designed to be included directly by each mod at build time. It does not
 
 ## Quick Access
 
-- [Quick Start](QuickStart.md)
-- [API Reference](API-Reference.md)
-- [MMAPI::Initialize](API-MMAPI-Initialize.md)
-- [MMAPI::Log](API-MMAPI-Log.md)
-- [MMAPI::Status](API-MMAPI-Status.md)
+- [[Quick Start|QuickStart]]
+- [[API Reference|API-Reference]]
+- [[MMAPI::Initialize|API-MMAPI-Initialize]]
+- [[MMAPI::Log|API-MMAPI-Log]]
+- [[MMAPI::Status|API-MMAPI-Status]]
 
 ## Core Concepts
 

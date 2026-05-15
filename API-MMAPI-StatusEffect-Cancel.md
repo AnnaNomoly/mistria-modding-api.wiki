@@ -21,7 +21,7 @@ MMAPI::StatusEffect::Cancel(MMAPI::StatusEffect::Ids::Fairy);
 ```
 
 > [!TIP]
-> See [MMAPI::StatusEffect::Ids](API-MMAPI-StatusEffect-Ids.md) for the full list of supported status effects.
+> See [[MMAPI::StatusEffect::Ids|API-MMAPI-StatusEffect-Ids]] for the full list of supported status effects.
 
 > [!IMPORTANT]
 > Requires `MMAPI::StatusEffect::Enable()` to have been called.

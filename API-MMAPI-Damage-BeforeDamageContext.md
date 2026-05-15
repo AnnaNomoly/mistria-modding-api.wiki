@@ -1,6 +1,6 @@
 # API: MMAPI::Damage::BeforeDamageContext
 
-Wraps the mutable damage packet passed to the game's damage script. Used by [`Hooks::BeforeDamage`](API-MMAPI-Damage-Hooks-BeforeDamage.md).
+Wraps the mutable damage packet passed to the game's damage script. Used by [[Hooks::BeforeDamage|API-MMAPI-Damage-Hooks-BeforeDamage]].
 
 ## Header
 

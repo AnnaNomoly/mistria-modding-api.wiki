@@ -12,7 +12,7 @@ MMAPI::Status AfterDisplayResize(
 
 ## Context
 
-The callback receives [`MMAPI::Display::DisplayResizeContext`](API-MMAPI-Display-DisplayResizeContext.md).
+The callback receives [[MMAPI::Display::DisplayResizeContext|API-MMAPI-Display-DisplayResizeContext]].
 
 | Function | Usage |
 | -------- | ----- |
@@ -22,7 +22,7 @@ The callback receives [`MMAPI::Display::DisplayResizeContext`](API-MMAPI-Display
 ## Parameters
 
 `callback`
-: A function called with a [`MMAPI::Display::DisplayResizeContext`](API-MMAPI-Display-DisplayResizeContext.md). Use `ctx.GetWindowWidth()` and `ctx.GetWindowHeight()` to read the post-resize dimensions in pixels.
+: A function called with a [[MMAPI::Display::DisplayResizeContext|API-MMAPI-Display-DisplayResizeContext]]. Use `ctx.GetWindowWidth()` and `ctx.GetWindowHeight()` to read the post-resize dimensions in pixels.
 
 ## Usage
 

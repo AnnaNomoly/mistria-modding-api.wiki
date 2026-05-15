@@ -1,6 +1,6 @@
 # API: MMAPI::Display::VertigoDrawWithColorContext
 
-Context passed to [`MMAPI::Display::Hooks::BeforeVertigoDrawWithColor`](API-MMAPI-Display-Hooks-BeforeVertigoDrawWithColor.md).
+Context passed to [[MMAPI::Display::Hooks::BeforeVertigoDrawWithColor|API-MMAPI-Display-Hooks-BeforeVertigoDrawWithColor]].
 
 ## Header
 

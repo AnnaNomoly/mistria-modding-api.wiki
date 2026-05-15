@@ -12,7 +12,7 @@ MMAPI::Status BeforeToolAction(
 
 ## Context
 
-The callback receives [`MMAPI::Player::ToolActionContext`](API-MMAPI-Player-ToolActionContext.md).
+The callback receives [[MMAPI::Player::ToolActionContext|API-MMAPI-Player-ToolActionContext]].
 
 | Function | Usage |
 | -------- | ----- |

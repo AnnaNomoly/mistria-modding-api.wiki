@@ -10,7 +10,7 @@ MMAPI::Status Enable();
 
 ## Usage
 
-Call once from your `ModuleInitialize`, after `MMAPI::Initialize`. Required to use [`GetLocalizedString`](API-MMAPI-Text-GetLocalizedString.md), [`PlayConversation`](API-MMAPI-Text-PlayConversation.md), and [`CloseTextbox`](API-MMAPI-Text-CloseTextbox.md). Registering any `MMAPI::Text::Hooks::*` callback enables automatically for you.
+Call once from your `ModuleInitialize`, after `MMAPI::Initialize`. Required to use [[GetLocalizedString|API-MMAPI-Text-GetLocalizedString]], [[PlayConversation|API-MMAPI-Text-PlayConversation]], and [[CloseTextbox|API-MMAPI-Text-CloseTextbox]]. Registering any `MMAPI::Text::Hooks::*` callback enables automatically for you.
 
 ```cpp
 MMAPI::Initialize(g_ModuleInterface, global_instance, Module, "MyMod", "1.0.0");

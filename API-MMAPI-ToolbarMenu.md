@@ -16,8 +16,8 @@ Call `MMAPI::ToolbarMenu::Enable()` before using helpers that depend on live gam
 
 ### Setup
 
-- [`MMAPI::ToolbarMenu::Enable`](API-MMAPI-ToolbarMenu-Enable.md)
+- [[MMAPI::ToolbarMenu::Enable|API-MMAPI-ToolbarMenu-Enable]]
 
 ### Functions
 
-- [`MMAPI::ToolbarMenu::ForceUpdate`](API-MMAPI-ToolbarMenu-ForceUpdate.md)
+- [[MMAPI::ToolbarMenu::ForceUpdate|API-MMAPI-ToolbarMenu-ForceUpdate]]

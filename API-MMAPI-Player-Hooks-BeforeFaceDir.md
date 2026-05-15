@@ -12,7 +12,7 @@ MMAPI::Status BeforeFaceDir(
 
 ## Context
 
-The callback receives [`MMAPI::Player::FaceDirContext`](API-MMAPI-Player-FaceDirContext.md).
+The callback receives [[MMAPI::Player::FaceDirContext|API-MMAPI-Player-FaceDirContext]].
 
 | Function | Usage |
 | -------- | ----- |
@@ -21,7 +21,7 @@ The callback receives [`MMAPI::Player::FaceDirContext`](API-MMAPI-Player-FaceDir
 ## Parameters
 
 `callback`
-: A function called with a [`MMAPI::Player::FaceDirContext`](API-MMAPI-Player-FaceDirContext.md). Use `ctx.GetDirectionDegrees()` to read the direction the game is about to apply, in GameMaker degrees (0 = right, 90 = up, 180 = left, 270 = down).
+: A function called with a [[MMAPI::Player::FaceDirContext|API-MMAPI-Player-FaceDirContext]]. Use `ctx.GetDirectionDegrees()` to read the direction the game is about to apply, in GameMaker degrees (0 = right, 90 = up, 180 = left, 270 = down).
 
 ## Usage
 

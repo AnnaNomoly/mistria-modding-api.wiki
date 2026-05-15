@@ -18,7 +18,7 @@ MMAPI::Status BeforeDropItem(
 
 ## Context
 
-The callback receives [`MMAPI::Item::DropItemContext`](API-MMAPI-Item-DropItemContext.md).
+The callback receives [[MMAPI::Item::DropItemContext|API-MMAPI-Item-DropItemContext]].
 
 | Function | Usage |
 | -------- | ----- |
@@ -32,7 +32,7 @@ The callback receives [`MMAPI::Item::DropItemContext`](API-MMAPI-Item-DropItemCo
 ## Parameters
 
 `callback`
-: A function called with a mutable [`MMAPI::Item::DropItemContext`](API-MMAPI-Item-DropItemContext.md).
+: A function called with a mutable [[MMAPI::Item::DropItemContext|API-MMAPI-Item-DropItemContext]].
 
 ## Usage
 

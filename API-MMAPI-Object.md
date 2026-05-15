@@ -16,24 +16,24 @@ Call `MMAPI::Object::Enable()` before using helpers that depend on live game sta
 
 ### Setup
 
-- [`MMAPI::Object::Enable`](API-MMAPI-Object-Enable.md)
+- [[MMAPI::Object::Enable|API-MMAPI-Object-Enable]]
 
 ### Types And Contexts
 
-- [`MMAPI::Object::BeforeFurniturePlacedContext`](API-MMAPI-Object-BeforeFurniturePlacedContext.md)
-- [`MMAPI::Object::FurniturePlacedContext`](API-MMAPI-Object-FurniturePlacedContext.md)
-- [`MMAPI::Object::NodeRendererSetSpriteContext`](API-MMAPI-Object-NodeRendererSetSpriteContext.md)
-- [`MMAPI::Object::ObjectErasedContext`](API-MMAPI-Object-ObjectErasedContext.md)
+- [[MMAPI::Object::BeforeFurniturePlacedContext|API-MMAPI-Object-BeforeFurniturePlacedContext]]
+- [[MMAPI::Object::FurniturePlacedContext|API-MMAPI-Object-FurniturePlacedContext]]
+- [[MMAPI::Object::NodeRendererSetSpriteContext|API-MMAPI-Object-NodeRendererSetSpriteContext]]
+- [[MMAPI::Object::ObjectErasedContext|API-MMAPI-Object-ObjectErasedContext]]
 
 ### Hooks
 
-- [`MMAPI::Object::Hooks::AfterFurniturePlaced`](API-MMAPI-Object-Hooks-AfterFurniturePlaced.md)
-- [`MMAPI::Object::Hooks::AfterObjectErased`](API-MMAPI-Object-Hooks-AfterObjectErased.md)
-- [`MMAPI::Object::Hooks::BeforeFurniturePlaced`](API-MMAPI-Object-Hooks-BeforeFurniturePlaced.md)
-- [`MMAPI::Object::Hooks::BeforeNodeRendererSetSprite`](API-MMAPI-Object-Hooks-BeforeNodeRendererSetSprite.md)
+- [[MMAPI::Object::Hooks::AfterFurniturePlaced|API-MMAPI-Object-Hooks-AfterFurniturePlaced]]
+- [[MMAPI::Object::Hooks::AfterObjectErased|API-MMAPI-Object-Hooks-AfterObjectErased]]
+- [[MMAPI::Object::Hooks::BeforeFurniturePlaced|API-MMAPI-Object-Hooks-BeforeFurniturePlaced]]
+- [[MMAPI::Object::Hooks::BeforeNodeRendererSetSprite|API-MMAPI-Object-Hooks-BeforeNodeRendererSetSprite]]
 
 ### Functions
 
-- [`MMAPI::Object::GetCategoryIdFromInternalName`](API-MMAPI-Object-GetCategoryIdFromInternalName.md)
-- [`MMAPI::Object::GetInternalName`](API-MMAPI-Object-GetInternalName.md)
+- [[MMAPI::Object::GetCategoryIdFromInternalName|API-MMAPI-Object-GetCategoryIdFromInternalName]]
+- [[MMAPI::Object::GetInternalName|API-MMAPI-Object-GetInternalName]]
 

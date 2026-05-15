@@ -25,7 +25,7 @@ MMAPI::Inventory::RemoveItem(item_id, 5);
 ```
 
 > [!IMPORTANT]
-> Requires [`MMAPI::Inventory::Enable`](API-MMAPI-Inventory-Enable.md) to have been called.
+> Requires [[MMAPI::Inventory::Enable|API-MMAPI-Inventory-Enable]] to have been called.
 
 ## Return Value
 

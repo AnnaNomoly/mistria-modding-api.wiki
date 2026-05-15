@@ -1,6 +1,6 @@
 # API: MMAPI::Inventory::AfterSlotPopContext
 
-Context passed to [`MMAPI::Inventory::Hooks::AfterSlotPop`](API-MMAPI-Inventory-Hooks-AfterSlotPop.md).
+Context passed to [[MMAPI::Inventory::Hooks::AfterSlotPop|API-MMAPI-Inventory-Hooks-AfterSlotPop]].
 
 ## Header
 

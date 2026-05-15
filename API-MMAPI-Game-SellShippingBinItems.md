@@ -21,7 +21,7 @@ if (result.m_Kind != YYTK::VALUE_UNDEFINED)
 ```
 
 > [!IMPORTANT]
-> Requires [`MMAPI::Game::Enable`](API-MMAPI-Game-Enable.md) to have been called.
+> Requires [[MMAPI::Game::Enable|API-MMAPI-Game-Enable]] to have been called.
 
 ## Return Value
 

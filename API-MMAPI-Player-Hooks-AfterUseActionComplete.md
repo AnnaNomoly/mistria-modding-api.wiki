@@ -12,7 +12,7 @@ MMAPI::Status AfterUseActionComplete(
 
 ## Context
 
-The callback receives [`MMAPI::Player::AfterUseActionContext`](API-MMAPI-Player-AfterUseActionContext.md).
+The callback receives [[MMAPI::Player::AfterUseActionContext|API-MMAPI-Player-AfterUseActionContext]].
 
 | Function | Usage |
 | -------- | ----- |

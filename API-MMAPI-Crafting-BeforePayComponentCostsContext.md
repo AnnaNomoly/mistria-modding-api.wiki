@@ -1,6 +1,6 @@
 # API: MMAPI::Crafting::BeforePayComponentCostsContext
 
-Context passed to [`MMAPI::Crafting::Hooks::BeforePayComponentCosts`](API-MMAPI-Crafting-Hooks-BeforePayComponentCosts.md).
+Context passed to [[MMAPI::Crafting::Hooks::BeforePayComponentCosts|API-MMAPI-Crafting-Hooks-BeforePayComponentCosts]].
 
 ## Header
 

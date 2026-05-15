@@ -12,7 +12,7 @@ MMAPI::Status BeforeMonsterSpawn(
 
 ## Context
 
-The callback receives [`MMAPI::Monster::SpawnMonsterContext`](API-MMAPI-Monster-SpawnMonsterContext.md).
+The callback receives [[MMAPI::Monster::SpawnMonsterContext|API-MMAPI-Monster-SpawnMonsterContext]].
 
 | Function | Usage |
 | -------- | ----- |
@@ -23,7 +23,7 @@ The callback receives [`MMAPI::Monster::SpawnMonsterContext`](API-MMAPI-Monster-
 ## Parameters
 
 `callback`
-: A function called with a mutable [`MMAPI::Monster::SpawnMonsterContext`](API-MMAPI-Monster-SpawnMonsterContext.md). Use `ctx.SetMonster()` to change which monster spawns, or `ctx.Cancel()` to prevent the spawn entirely.
+: A function called with a mutable [[MMAPI::Monster::SpawnMonsterContext|API-MMAPI-Monster-SpawnMonsterContext]]. Use `ctx.SetMonster()` to change which monster spawns, or `ctx.Cancel()` to prevent the spawn entirely.
 
 ## Usage
 

@@ -12,7 +12,7 @@ MMAPI::Status AfterGetEquipmentBonus(
 
 ## Context
 
-The callback receives [`MMAPI::Equipment::EquipmentBonusContext`](API-MMAPI-Equipment-EquipmentBonusContext.md).
+The callback receives [[MMAPI::Equipment::EquipmentBonusContext|API-MMAPI-Equipment-EquipmentBonusContext]].
 
 | Function | Usage |
 | -------- | ----- |
@@ -23,7 +23,7 @@ The callback receives [`MMAPI::Equipment::EquipmentBonusContext`](API-MMAPI-Equi
 ## Parameters
 
 `callback`
-: A function called with a mutable [`MMAPI::Equipment::EquipmentBonusContext`](API-MMAPI-Equipment-EquipmentBonusContext.md). Use `ctx.GetInfusion()` to identify which infusion is being summed, `ctx.GetBonusValue()` to read the game's computed value, and `ctx.SetBonusValue(double)` to override it.
+: A function called with a mutable [[MMAPI::Equipment::EquipmentBonusContext|API-MMAPI-Equipment-EquipmentBonusContext]]. Use `ctx.GetInfusion()` to identify which infusion is being summed, `ctx.GetBonusValue()` to read the game's computed value, and `ctx.SetBonusValue(double)` to override it.
 
 ## Usage
 

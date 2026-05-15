@@ -2,7 +2,7 @@
 
 Returns `true` when the current GameMaker room is an active dungeon floor, a mines room where dungeon-run gameplay happens. Excludes the mines entry (`rm_mines_entry`) and seal or boss rooms.
 
-This is stricter than [`IsDungeonRoom`](API-MMAPI-Dungeon-IsDungeonRoom.md), which follows the game's broader dungeon-room check.
+This is stricter than [[IsDungeonRoom|API-MMAPI-Dungeon-IsDungeonRoom]], which follows the game's broader dungeon-room check.
 
 ## Syntax
 

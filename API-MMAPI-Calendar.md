@@ -16,20 +16,20 @@ Call `MMAPI::Calendar::Enable()` before using helpers that depend on live game s
 
 ### Setup
 
-- [`MMAPI::Calendar::Enable`](API-MMAPI-Calendar-Enable.md)
+- [[MMAPI::Calendar::Enable|API-MMAPI-Calendar-Enable]]
 
 ### Types And Contexts
 
-- [`MMAPI::Calendar::ClockUpdateContext`](API-MMAPI-Calendar-ClockUpdateContext.md)
+- [[MMAPI::Calendar::ClockUpdateContext|API-MMAPI-Calendar-ClockUpdateContext]]
 
 ### Hooks
 
-- [`MMAPI::Calendar::Hooks::AfterClockUpdate`](API-MMAPI-Calendar-Hooks-AfterClockUpdate.md)
-- [`MMAPI::Calendar::Hooks::BeforeClockUpdate`](API-MMAPI-Calendar-Hooks-BeforeClockUpdate.md)
+- [[MMAPI::Calendar::Hooks::AfterClockUpdate|API-MMAPI-Calendar-Hooks-AfterClockUpdate]]
+- [[MMAPI::Calendar::Hooks::BeforeClockUpdate|API-MMAPI-Calendar-Hooks-BeforeClockUpdate]]
 
 ### Functions
 
-- [`MMAPI::Calendar::ForEachSeason`](API-MMAPI-Calendar-ForEachSeason.md)
-- [`MMAPI::Calendar::ForEachWeekday`](API-MMAPI-Calendar-ForEachWeekday.md)
-- [`MMAPI::Calendar::GetUnifiedTime`](API-MMAPI-Calendar-GetUnifiedTime.md)
+- [[MMAPI::Calendar::ForEachSeason|API-MMAPI-Calendar-ForEachSeason]]
+- [[MMAPI::Calendar::ForEachWeekday|API-MMAPI-Calendar-ForEachWeekday]]
+- [[MMAPI::Calendar::GetUnifiedTime|API-MMAPI-Calendar-GetUnifiedTime]]
 

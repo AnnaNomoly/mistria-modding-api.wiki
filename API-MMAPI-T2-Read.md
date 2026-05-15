@@ -25,7 +25,7 @@ if (has_met.m_Kind != YYTK::VALUE_UNDEFINED && has_met.ToBoolean())
 ```
 
 > [!IMPORTANT]
-> Requires [`MMAPI::T2::Enable`](API-MMAPI-T2-Enable.md) to have been called.
+> Requires [[MMAPI::T2::Enable|API-MMAPI-T2-Enable]] to have been called.
 
 ## Return Value
 

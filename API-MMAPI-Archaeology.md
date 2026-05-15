@@ -16,13 +16,13 @@ Call `MMAPI::Archaeology::Enable()` before using helpers that depend on live gam
 
 ### Setup
 
-- [`MMAPI::Archaeology::Enable`](API-MMAPI-Archaeology-Enable.md)
+- [[MMAPI::Archaeology::Enable|API-MMAPI-Archaeology-Enable]]
 
 ### Types And Contexts
 
-- [`MMAPI::Archaeology::AfterChooseRandomArtifactContext`](API-MMAPI-Archaeology-AfterChooseRandomArtifactContext.md)
+- [[MMAPI::Archaeology::AfterChooseRandomArtifactContext|API-MMAPI-Archaeology-AfterChooseRandomArtifactContext]]
 
 ### Hooks
 
-- [`MMAPI::Archaeology::Hooks::AfterChooseRandomArtifact`](API-MMAPI-Archaeology-Hooks-AfterChooseRandomArtifact.md)
+- [[MMAPI::Archaeology::Hooks::AfterChooseRandomArtifact|API-MMAPI-Archaeology-Hooks-AfterChooseRandomArtifact]]
 

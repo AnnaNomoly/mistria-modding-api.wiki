@@ -1,6 +1,6 @@
 # API: MMAPI::Recipe::GenerateInfusionsContext
 
-Context passed to [`MMAPI::Recipe::Hooks::AfterGenerateInfusions`](API-MMAPI-Recipe-Hooks-AfterGenerateInfusions.md).
+Context passed to [[MMAPI::Recipe::Hooks::AfterGenerateInfusions|API-MMAPI-Recipe-Hooks-AfterGenerateInfusions]].
 
 ## Header
 

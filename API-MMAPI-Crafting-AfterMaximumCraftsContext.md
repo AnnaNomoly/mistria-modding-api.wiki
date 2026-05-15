@@ -1,6 +1,6 @@
 # API: MMAPI::Crafting::AfterMaximumCraftsContext
 
-Context passed to [`MMAPI::Crafting::Hooks::AfterMaximumCrafts`](API-MMAPI-Crafting-Hooks-AfterMaximumCrafts.md).
+Context passed to [[MMAPI::Crafting::Hooks::AfterMaximumCrafts|API-MMAPI-Crafting-Hooks-AfterMaximumCrafts]].
 
 ## Header
 

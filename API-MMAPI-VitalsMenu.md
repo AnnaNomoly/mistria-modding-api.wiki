@@ -16,9 +16,9 @@ Call `MMAPI::VitalsMenu::Enable()` before using helpers that depend on live game
 
 ### Setup
 
-- [`MMAPI::VitalsMenu::Enable`](API-MMAPI-VitalsMenu-Enable.md)
+- [[MMAPI::VitalsMenu::Enable|API-MMAPI-VitalsMenu-Enable]]
 
 ### Functions
 
-- [`MMAPI::VitalsMenu::SetHealth`](API-MMAPI-VitalsMenu-SetHealth.md)
-- [`MMAPI::VitalsMenu::SetMaxHealth`](API-MMAPI-VitalsMenu-SetMaxHealth.md)
+- [[MMAPI::VitalsMenu::SetHealth|API-MMAPI-VitalsMenu-SetHealth]]
+- [[MMAPI::VitalsMenu::SetMaxHealth|API-MMAPI-VitalsMenu-SetMaxHealth]]

@@ -12,7 +12,7 @@ MMAPI::Status AfterGoToRoom(
 
 ## Context
 
-The callback receives [`MMAPI::Location::AfterGoToRoomContext`](API-MMAPI-Location-AfterGoToRoomContext.md).
+The callback receives [[MMAPI::Location::AfterGoToRoomContext|API-MMAPI-Location-AfterGoToRoomContext]].
 
 | Function | Usage |
 | -------- | ----- |
@@ -21,7 +21,7 @@ The callback receives [`MMAPI::Location::AfterGoToRoomContext`](API-MMAPI-Locati
 ## Parameters
 
 `callback`
-: A function called with a [`MMAPI::Location::AfterGoToRoomContext`](API-MMAPI-Location-AfterGoToRoomContext.md) describing the room being entered. Read `ctx.GetRoomName()` to inspect the destination.
+: A function called with a [[MMAPI::Location::AfterGoToRoomContext|API-MMAPI-Location-AfterGoToRoomContext]] describing the room being entered. Read `ctx.GetRoomName()` to inspect the destination.
 
 ## Usage
 

@@ -12,7 +12,7 @@ MMAPI::Status AfterGenerateInfusions(
 
 ## Context
 
-The callback receives [`MMAPI::Recipe::GenerateInfusionsContext`](API-MMAPI-Recipe-GenerateInfusionsContext.md).
+The callback receives [[MMAPI::Recipe::GenerateInfusionsContext|API-MMAPI-Recipe-GenerateInfusionsContext]].
 
 | Function | Usage |
 | -------- | ----- |
@@ -24,7 +24,7 @@ The callback receives [`MMAPI::Recipe::GenerateInfusionsContext`](API-MMAPI-Reci
 ## Parameters
 
 `callback`
-: A function called with a [`MMAPI::Recipe::GenerateInfusionsContext`](API-MMAPI-Recipe-GenerateInfusionsContext.md). Use `ctx.GetItemId()` to identify the recipe (or `-1` if Self/item_id is unavailable), `ctx.GetInfusions()` to access the array container as a `YYTK::RValue`, `ctx.Count()` for the current entry count (live read of `__count`), and `ctx.Clear()` to empty the array.
+: A function called with a [[MMAPI::Recipe::GenerateInfusionsContext|API-MMAPI-Recipe-GenerateInfusionsContext]]. Use `ctx.GetItemId()` to identify the recipe (or `-1` if Self/item_id is unavailable), `ctx.GetInfusions()` to access the array container as a `YYTK::RValue`, `ctx.Count()` for the current entry count (live read of `__count`), and `ctx.Clear()` to empty the array.
 
 ## Usage
 

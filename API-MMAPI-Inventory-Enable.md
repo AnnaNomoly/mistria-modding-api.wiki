@@ -10,7 +10,7 @@ MMAPI::Status Enable();
 
 ## Usage
 
-Call once from your `ModuleInitialize`, after `MMAPI::Initialize`. Required to use [`CountItem`](API-MMAPI-Inventory-CountItem.md) and [`RemoveItem`](API-MMAPI-Inventory-RemoveItem.md).
+Call once from your `ModuleInitialize`, after `MMAPI::Initialize`. Required to use [[CountItem|API-MMAPI-Inventory-CountItem]] and [[RemoveItem|API-MMAPI-Inventory-RemoveItem]].
 
 ```cpp
 MMAPI::Initialize(g_ModuleInterface, global_instance, Module, "MyMod", "1.0.0");

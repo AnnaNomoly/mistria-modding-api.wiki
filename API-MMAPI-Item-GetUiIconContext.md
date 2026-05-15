@@ -1,6 +1,6 @@
 # API: MMAPI::Item::GetUiIconContext
 
-Context passed to [`MMAPI::Item::Hooks::AfterGetUiIcon`](API-MMAPI-Item-Hooks-AfterGetUiIcon.md).
+Context passed to [[MMAPI::Item::Hooks::AfterGetUiIcon|API-MMAPI-Item-Hooks-AfterGetUiIcon]].
 
 ## Header
 

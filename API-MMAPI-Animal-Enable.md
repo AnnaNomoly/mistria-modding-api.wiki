@@ -12,8 +12,8 @@ MMAPI::Status Enable();
 
 Call once from your `ModuleInitialize`, after `MMAPI::Initialize`. Required to use:
 
-- [`GetAllAnimals`](API-MMAPI-Animal-GetAllAnimals.md) / [`GetAnimalCount`](API-MMAPI-Animal-GetAnimalCount.md)
-- [`SpawnShinyBeads`](API-MMAPI-Animal-SpawnShinyBeads.md)
+- [[GetAllAnimals|API-MMAPI-Animal-GetAllAnimals]] / [[GetAnimalCount|API-MMAPI-Animal-GetAnimalCount]]
+- [[SpawnShinyBeads|API-MMAPI-Animal-SpawnShinyBeads]]
 
 Other Animal utilities operate on data you already pass in (`HasBeenPet`, `GetHeartPoints`, etc.) and do not require `Enable()`.
 

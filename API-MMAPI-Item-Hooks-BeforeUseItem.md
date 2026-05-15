@@ -12,7 +12,7 @@ MMAPI::Status BeforeUseItem(
 
 ## Context
 
-The callback receives [`MMAPI::Item::UseItemContext`](API-MMAPI-Item-UseItemContext.md).
+The callback receives [[MMAPI::Item::UseItemContext|API-MMAPI-Item-UseItemContext]].
 
 | Function | Usage |
 | -------- | ----- |
@@ -26,7 +26,7 @@ The callback receives [`MMAPI::Item::UseItemContext`](API-MMAPI-Item-UseItemCont
 ## Parameters
 
 `callback`
-: A function called with a mutable [`MMAPI::Item::UseItemContext`](API-MMAPI-Item-UseItemContext.md). Read `ctx.GetItemId()` to inspect the item; `ctx.GetSelf()` / `ctx.GetOther()` to distinguish the caller (e.g. inventory use vs world interactable triggering an item action); or call `ctx.Cancel()` to suppress the use.
+: A function called with a mutable [[MMAPI::Item::UseItemContext|API-MMAPI-Item-UseItemContext]]. Read `ctx.GetItemId()` to inspect the item; `ctx.GetSelf()` / `ctx.GetOther()` to distinguish the caller (e.g. inventory use vs world interactable triggering an item action); or call `ctx.Cancel()` to suppress the use.
 
 ## Usage
 

@@ -12,7 +12,7 @@ MMAPI::Status AfterBugSpawn(
 
 ## Context
 
-The callback receives [`MMAPI::Bug::BugSpawnContext`](API-MMAPI-Bug-BugSpawnContext.md).
+The callback receives [[MMAPI::Bug::BugSpawnContext|API-MMAPI-Bug-BugSpawnContext]].
 
 | Function | Usage |
 | -------- | ----- |
@@ -22,7 +22,7 @@ The callback receives [`MMAPI::Bug::BugSpawnContext`](API-MMAPI-Bug-BugSpawnCont
 ## Parameters
 
 `callback`
-: A function called with a [`MMAPI::Bug::BugSpawnContext`](API-MMAPI-Bug-BugSpawnContext.md) containing the live bug instance and its item ID. The bug instance is fully initialized. Your callback can read or modify its properties (position, etc.) before the next tick.
+: A function called with a [[MMAPI::Bug::BugSpawnContext|API-MMAPI-Bug-BugSpawnContext]] containing the live bug instance and its item ID. The bug instance is fully initialized. Your callback can read or modify its properties (position, etc.) before the next tick.
 
 ## Usage
 

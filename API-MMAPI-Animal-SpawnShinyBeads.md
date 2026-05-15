@@ -29,7 +29,7 @@ MMAPI::Animal::SpawnShinyBeads(Self, 25);
 ```
 
 > [!IMPORTANT]
-> Requires [`MMAPI::Animal::Enable`](API-MMAPI-Animal-Enable.md) to have been called.
+> Requires [[MMAPI::Animal::Enable|API-MMAPI-Animal-Enable]] to have been called.
 
 ## Return Value
 

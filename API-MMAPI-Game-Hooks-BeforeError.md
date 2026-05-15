@@ -12,7 +12,7 @@ MMAPI::Status BeforeError(
 
 ## Context
 
-The callback receives [`MMAPI::Game::BeforeErrorContext`](API-MMAPI-Game-BeforeErrorContext.md).
+The callback receives [[MMAPI::Game::BeforeErrorContext|API-MMAPI-Game-BeforeErrorContext]].
 
 | Function | Usage |
 | -------- | ----- |

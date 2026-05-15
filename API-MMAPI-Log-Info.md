@@ -31,4 +31,4 @@ This function does not return a value.
 
 Info messages are enabled by default.
 
-Info messages use the active sink bitmask from [`SetSinks`](API-MMAPI-Log-SetSinks.md).
+Info messages use the active sink bitmask from [[SetSinks|API-MMAPI-Log-SetSinks]].

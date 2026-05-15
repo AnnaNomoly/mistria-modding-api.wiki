@@ -1,6 +1,6 @@
 # API: MMAPI::Input::CheckValueContext
 
-Context passed to [`MMAPI::Input::Hooks::BeforeCheckValue`](API-MMAPI-Input-Hooks-BeforeCheckValue.md).
+Context passed to [[MMAPI::Input::Hooks::BeforeCheckValue|API-MMAPI-Input-Hooks-BeforeCheckValue]].
 
 ## Header
 

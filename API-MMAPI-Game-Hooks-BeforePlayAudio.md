@@ -12,7 +12,7 @@ MMAPI::Status BeforePlayAudio(
 
 ## Context
 
-The callback receives [`MMAPI::Game::PlayAudioContext`](API-MMAPI-Game-PlayAudioContext.md).
+The callback receives [[MMAPI::Game::PlayAudioContext|API-MMAPI-Game-PlayAudioContext]].
 
 | Function | Usage |
 | -------- | ----- |
@@ -23,7 +23,7 @@ The callback receives [`MMAPI::Game::PlayAudioContext`](API-MMAPI-Game-PlayAudio
 ## Parameters
 
 `callback`
-: A function called with a mutable [`MMAPI::Game::PlayAudioContext`](API-MMAPI-Game-PlayAudioContext.md). Use `ctx.SetAudioName()` to swap the audio clip, or `ctx.Cancel()` to suppress playback.
+: A function called with a mutable [[MMAPI::Game::PlayAudioContext|API-MMAPI-Game-PlayAudioContext]]. Use `ctx.SetAudioName()` to swap the audio clip, or `ctx.Cancel()` to suppress playback.
 
 ## Usage
 

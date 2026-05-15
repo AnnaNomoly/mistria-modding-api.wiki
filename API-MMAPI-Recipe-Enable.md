@@ -10,14 +10,14 @@ MMAPI::Status Enable();
 
 ## Usage
 
-Call once from `ModuleInitialize`, after `MMAPI::Initialize`, before using Recipe helpers such as [`Unlock`](API-MMAPI-Recipe-Unlock.md), [`SetComponentCount`](API-MMAPI-Recipe-SetComponentCount.md), or [`SetComponentDuration`](API-MMAPI-Recipe-SetComponentDuration.md).
+Call once from `ModuleInitialize`, after `MMAPI::Initialize`, before using Recipe helpers such as [[Unlock|API-MMAPI-Recipe-Unlock]], [[SetComponentCount|API-MMAPI-Recipe-SetComponentCount]], or [[SetComponentDuration|API-MMAPI-Recipe-SetComponentDuration]].
 
 ```cpp
 MMAPI::Initialize(g_ModuleInterface, global_instance, Module, "MyMod", "1.0.0");
 MMAPI::Recipe::Enable();
 ```
 
-Registering [`Hooks::AfterGenerateInfusions`](API-MMAPI-Recipe-Hooks-AfterGenerateInfusions.md) also enables Recipe automatically.
+Registering [[Hooks::AfterGenerateInfusions|API-MMAPI-Recipe-Hooks-AfterGenerateInfusions]] also enables Recipe automatically.
 
 ## Dependencies
 
@@ -25,8 +25,8 @@ Registering [`Hooks::AfterGenerateInfusions`](API-MMAPI-Recipe-Hooks-AfterGenera
 
 | Namespace | Why |
 | --------- | --- |
-| [`MMAPI::Instance`](API-MMAPI-Instance-Enable.md) | Required for Ari context. |
-| [`MMAPI::Item`](API-MMAPI-Item-Enable.md) | Required for item component helpers. |
+| [[MMAPI::Instance|API-MMAPI-Instance-Enable]] | Required for Ari context. |
+| [[MMAPI::Item|API-MMAPI-Item-Enable]] | Required for item component helpers. |
 
 ## Return Value
 

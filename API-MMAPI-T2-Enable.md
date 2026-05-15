@@ -10,7 +10,7 @@ MMAPI::Status Enable();
 
 ## Usage
 
-Call once from your `ModuleInitialize`, after `MMAPI::Initialize`. Required to use [`Read`](API-MMAPI-T2-Read.md).
+Call once from your `ModuleInitialize`, after `MMAPI::Initialize`. Required to use [[Read|API-MMAPI-T2-Read]].
 
 ```cpp
 MMAPI::Initialize(g_ModuleInterface, global_instance, Module, "MyMod", "1.0.0");

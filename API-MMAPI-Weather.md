@@ -41,23 +41,23 @@ if (MMAPI::Weather::TryGetWeather(weather) &&
 
 ### Setup
 
-- [`MMAPI::Weather::Enable`](API-MMAPI-Weather-Enable.md)
+- [[MMAPI::Weather::Enable|API-MMAPI-Weather-Enable]]
 
 ### Types And Contexts
 
-- [`MMAPI::Weather::AfterGetWeatherContext`](API-MMAPI-Weather-AfterGetWeatherContext.md)
-- [`MMAPI::Weather::AfterRoomStartContext`](API-MMAPI-Weather-AfterRoomStartContext.md)
+- [[MMAPI::Weather::AfterGetWeatherContext|API-MMAPI-Weather-AfterGetWeatherContext]]
+- [[MMAPI::Weather::AfterRoomStartContext|API-MMAPI-Weather-AfterRoomStartContext]]
 
 ### Hooks
 
-- [`MMAPI::Weather::Hooks::AfterGetWeather`](API-MMAPI-Weather-Hooks-AfterGetWeather.md)
-- [`MMAPI::Weather::Hooks::AfterRoomStart`](API-MMAPI-Weather-Hooks-AfterRoomStart.md)
-- [`MMAPI::Weather::Hooks::BeforeGetWeather`](API-MMAPI-Weather-Hooks-BeforeGetWeather.md)
+- [[MMAPI::Weather::Hooks::AfterGetWeather|API-MMAPI-Weather-Hooks-AfterGetWeather]]
+- [[MMAPI::Weather::Hooks::AfterRoomStart|API-MMAPI-Weather-Hooks-AfterRoomStart]]
+- [[MMAPI::Weather::Hooks::BeforeGetWeather|API-MMAPI-Weather-Hooks-BeforeGetWeather]]
 
 ### Functions
 
-- [`MMAPI::Weather::ForEachId`](API-MMAPI-Weather-ForEachId.md)
-- [`MMAPI::Weather::IsSunny`](API-MMAPI-Weather-IsSunny.md)
-- [`MMAPI::Weather::IsWeather`](API-MMAPI-Weather-IsWeather.md)
-- [`MMAPI::Weather::TryGetWeather`](API-MMAPI-Weather-TryGetWeather.md)
+- [[MMAPI::Weather::ForEachId|API-MMAPI-Weather-ForEachId]]
+- [[MMAPI::Weather::IsSunny|API-MMAPI-Weather-IsSunny]]
+- [[MMAPI::Weather::IsWeather|API-MMAPI-Weather-IsWeather]]
+- [[MMAPI::Weather::TryGetWeather|API-MMAPI-Weather-TryGetWeather]]
 

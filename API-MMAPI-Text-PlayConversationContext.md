@@ -1,6 +1,6 @@
 # API: MMAPI::Text::PlayConversationContext
 
-Context passed to [`MMAPI::Text::Hooks::BeforePlayConversation`](API-MMAPI-Text-Hooks-BeforePlayConversation.md).
+Context passed to [[MMAPI::Text::Hooks::BeforePlayConversation|API-MMAPI-Text-Hooks-BeforePlayConversation]].
 
 ## Header
 

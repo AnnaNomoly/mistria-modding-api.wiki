@@ -12,7 +12,7 @@ MMAPI::Status AfterFurniturePlaced(
 
 ## Context
 
-The callback receives [`MMAPI::Object::FurniturePlacedContext`](API-MMAPI-Object-FurniturePlacedContext.md).
+The callback receives [[MMAPI::Object::FurniturePlacedContext|API-MMAPI-Object-FurniturePlacedContext]].
 
 | Function | Usage |
 | -------- | ----- |

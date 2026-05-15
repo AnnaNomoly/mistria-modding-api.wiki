@@ -1,6 +1,6 @@
 # API: MMAPI::Inventory::AfterSlotDrainContext
 
-Context passed to [`MMAPI::Inventory::Hooks::AfterSlotDrain`](API-MMAPI-Inventory-Hooks-AfterSlotDrain.md).
+Context passed to [[MMAPI::Inventory::Hooks::AfterSlotDrain|API-MMAPI-Inventory-Hooks-AfterSlotDrain]].
 
 ## Header
 

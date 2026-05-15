@@ -10,7 +10,7 @@ MMAPI::Status Enable();
 
 ## Usage
 
-Call once from your `ModuleInitialize`, after `MMAPI::Initialize`. Registering [`Hooks::AfterGetEquipmentBonus`](API-MMAPI-Equipment-Hooks-AfterGetEquipmentBonus.md) enables automatically for you.
+Call once from your `ModuleInitialize`, after `MMAPI::Initialize`. Registering [[Hooks::AfterGetEquipmentBonus|API-MMAPI-Equipment-Hooks-AfterGetEquipmentBonus]] enables automatically for you.
 
 The pull-style helpers (`GetEquippedArmor`, `GetEquippedArmorInternalNames`, `GetEquippedArmorInfusions`) do not require Enable.
 

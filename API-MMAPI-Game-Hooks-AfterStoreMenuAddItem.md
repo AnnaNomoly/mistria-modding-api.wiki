@@ -12,7 +12,7 @@ MMAPI::Status AfterStoreMenuAddItem(
 
 ## Context
 
-The callback receives [`MMAPI::Game::AfterStoreMenuAddItemContext`](API-MMAPI-Game-AfterStoreMenuAddItemContext.md).
+The callback receives [[MMAPI::Game::AfterStoreMenuAddItemContext|API-MMAPI-Game-AfterStoreMenuAddItemContext]].
 
 | Function | Usage |
 | -------- | ----- |

@@ -10,7 +10,7 @@ MMAPI::Status Enable();
 
 ## Usage
 
-Call once from your `ModuleInitialize`, after `MMAPI::Initialize`. Required to use [`SetMaxHealth`](API-MMAPI-VitalsMenu-SetMaxHealth.md) and [`SetHealth`](API-MMAPI-VitalsMenu-SetHealth.md).
+Call once from your `ModuleInitialize`, after `MMAPI::Initialize`. Required to use [[SetMaxHealth|API-MMAPI-VitalsMenu-SetMaxHealth]] and [[SetHealth|API-MMAPI-VitalsMenu-SetHealth]].
 
 ```cpp
 MMAPI::Initialize(g_ModuleInterface, global_instance, Module, "MyMod", "1.0.0");

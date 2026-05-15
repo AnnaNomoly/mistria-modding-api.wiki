@@ -16,6 +16,6 @@ This namespace does not expose `Enable()`. Use it after `MMAPI::Initialize` when
 
 ### Functions
 
-- [`MMAPI::Mail::Exists`](API-MMAPI-Mail-Exists.md)
-- [`MMAPI::Mail::SendMail`](API-MMAPI-Mail-SendMail.md)
+- [[MMAPI::Mail::Exists|API-MMAPI-Mail-Exists]]
+- [[MMAPI::Mail::SendMail|API-MMAPI-Mail-SendMail]]
 

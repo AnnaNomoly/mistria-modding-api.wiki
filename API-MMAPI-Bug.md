@@ -16,18 +16,18 @@ Call `MMAPI::Bug::Enable()` before using helpers that depend on live game state.
 
 ### Setup
 
-- [`MMAPI::Bug::Enable`](API-MMAPI-Bug-Enable.md)
+- [[MMAPI::Bug::Enable|API-MMAPI-Bug-Enable]]
 
 ### Types And Contexts
 
-- [`MMAPI::Bug::BugSpawnContext`](API-MMAPI-Bug-BugSpawnContext.md)
+- [[MMAPI::Bug::BugSpawnContext|API-MMAPI-Bug-BugSpawnContext]]
 
 ### Hooks
 
-- [`MMAPI::Bug::Hooks::AfterBugSpawn`](API-MMAPI-Bug-Hooks-AfterBugSpawn.md)
+- [[MMAPI::Bug::Hooks::AfterBugSpawn|API-MMAPI-Bug-Hooks-AfterBugSpawn]]
 
 ### Functions
 
-- [`MMAPI::Bug::Spawn`](API-MMAPI-Bug-Spawn.md)
-- [`MMAPI::Bug::SpawnCustom`](API-MMAPI-Bug-SpawnCustom.md)
+- [[MMAPI::Bug::Spawn|API-MMAPI-Bug-Spawn]]
+- [[MMAPI::Bug::SpawnCustom|API-MMAPI-Bug-SpawnCustom]]
 
