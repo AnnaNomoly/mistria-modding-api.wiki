@@ -1,5 +1,7 @@
 # API: MMAPI::Cosmetic::IsUnlocked
 
+Namespace: [[MMAPI::Cosmetic|API-MMAPI-Cosmetic]]
+
 Returns true if Ari has unlocked the given cosmetic.
 
 ## Syntax

@@ -16,8 +16,8 @@ This namespace does not expose `Enable()`. Use it after `MMAPI::Initialize` when
 
 ### Functions
 
-- `MMAPI::Renown::GetPoints`
-- `MMAPI::Renown::GetLevelIndividualCost`
-- `MMAPI::Renown::GetLevelCumulativeCost`
-- `MMAPI::Renown::GetCurrentLevel`
+- [[MMAPI::Renown::GetPoints|API-MMAPI-Renown-GetPoints]]
+- [[MMAPI::Renown::GetLevelIndividualCost|API-MMAPI-Renown-GetLevelIndividualCost]]
+- [[MMAPI::Renown::GetLevelCumulativeCost|API-MMAPI-Renown-GetLevelCumulativeCost]]
+- [[MMAPI::Renown::GetCurrentLevel|API-MMAPI-Renown-GetCurrentLevel]]
 

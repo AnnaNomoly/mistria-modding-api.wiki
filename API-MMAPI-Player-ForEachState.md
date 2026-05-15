@@ -1,5 +1,7 @@
 # API: MMAPI::Player::ForEachState
 
+Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+
 Invokes a callable with every `MMAPI::Player::States` value, in ascending order.
 
 ## Syntax

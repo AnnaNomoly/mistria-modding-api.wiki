@@ -1,5 +1,7 @@
 # API: MMAPI::Gossip::Enable
 
+Namespace: [[MMAPI::Gossip|API-MMAPI-Gossip]]
+
 Activates Gossip utility functions. Eagerly installs the `get_gossip_selections` and `on_close@GossipMenu@GossipMenu` script hooks used by `Hooks::AfterGetSelections` and `Hooks::AfterClose`.
 
 ## Syntax

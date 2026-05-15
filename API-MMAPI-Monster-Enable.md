@@ -1,5 +1,7 @@
 # API: MMAPI::Monster::Enable
 
+Namespace: [[MMAPI::Monster|API-MMAPI-Monster]]
+
 Activates Monster utility functions. Cascades to [[MMAPI::Dungeon::Enable|API-MMAPI-Dungeon-Enable]] so [[SpawnMonster|API-MMAPI-Monster-SpawnMonster]] can use the latched DungeonRunner context.
 
 ## Syntax

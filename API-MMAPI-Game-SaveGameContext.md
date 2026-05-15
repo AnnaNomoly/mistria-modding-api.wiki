@@ -1,5 +1,7 @@
 # API: MMAPI::Game::SaveGameContext
 
+Namespace: [[MMAPI::Game|API-MMAPI-Game]]
+
 Context passed to [[MMAPI::Game::Hooks::BeforeSaveGame|API-MMAPI-Game-Hooks-BeforeSaveGame]].
 
 ## Header

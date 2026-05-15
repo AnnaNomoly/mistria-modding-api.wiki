@@ -1,5 +1,7 @@
 # API: MMAPI::StatusEffect::RegisterPersistent
 
+Namespace: [[MMAPI::StatusEffect|API-MMAPI-StatusEffect]]
+
 Registers a persistent status effect on Ari.
 
 ## Syntax

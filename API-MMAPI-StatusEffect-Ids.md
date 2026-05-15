@@ -1,5 +1,7 @@
 # API: MMAPI::StatusEffect::Ids
 
+Namespace: [[MMAPI::StatusEffect|API-MMAPI-StatusEffect]]
+
 Represents the known Fields of Mistria status effects that can be passed to MMAPI status effect functions.
 
 ## Syntax

@@ -1,5 +1,7 @@
 # API: MMAPI::StatusEffect::RegisterStatusEffectContext
 
+Namespace: [[MMAPI::StatusEffect|API-MMAPI-StatusEffect]]
+
 Context passed to [[MMAPI::StatusEffect::Hooks::BeforeRegisterStatusEffect|API-MMAPI-StatusEffect-Hooks-BeforeRegisterStatusEffect]].
 
 ## Header

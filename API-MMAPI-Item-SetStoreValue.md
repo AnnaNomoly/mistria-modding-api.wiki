@@ -1,5 +1,7 @@
 # API: MMAPI::Item::SetStoreValue
 
+Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+
 Sets an item's store value.
 
 ## Syntax

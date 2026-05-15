@@ -1,5 +1,7 @@
 # API: MMAPI::Inventory::AfterSlotPopContext
 
+Namespace: [[MMAPI::Inventory|API-MMAPI-Inventory]]
+
 Context passed to [[MMAPI::Inventory::Hooks::AfterSlotPop|API-MMAPI-Inventory-Hooks-AfterSlotPop]].
 
 ## Header

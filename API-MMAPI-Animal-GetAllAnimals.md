@@ -1,5 +1,7 @@
 # API: MMAPI::Animal::GetAllAnimals
 
+Namespace: [[MMAPI::Animal|API-MMAPI-Animal]]
+
 Returns the game's array-like collection of all player animals.
 
 ## Syntax

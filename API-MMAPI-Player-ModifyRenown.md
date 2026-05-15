@@ -1,5 +1,7 @@
 # API: MMAPI::Player::ModifyRenown
 
+Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+
 Adjusts Ari's current renown by the given signed amount.
 
 ## Syntax

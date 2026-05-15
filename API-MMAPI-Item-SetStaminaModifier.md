@@ -1,5 +1,7 @@
 # API: MMAPI::Item::SetStaminaModifier
 
+Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+
 Sets the stamina modifier for an item.
 
 ## Syntax

@@ -1,5 +1,7 @@
 # API: MMAPI::Engine::GlobalVariableGet
 
+Namespace: [[MMAPI::Engine|API-MMAPI-Engine]]
+
 Gets the value of a GML global variable.
 
 ## Syntax

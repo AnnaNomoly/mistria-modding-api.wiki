@@ -1,5 +1,7 @@
 # API: MMAPI::Animal::HasBeenPet
 
+Namespace: [[MMAPI::Animal|API-MMAPI-Animal]]
+
 Returns whether an animal has been pet today.
 
 ## Syntax

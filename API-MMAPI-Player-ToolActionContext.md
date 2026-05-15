@@ -1,5 +1,7 @@
 # API: MMAPI::Player::ToolActionContext
 
+Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+
 Context passed to [[MMAPI::Player::Hooks::AfterToolAction|API-MMAPI-Player-Hooks-AfterToolAction]], [[MMAPI::Player::Hooks::BeforeToolAction|API-MMAPI-Player-Hooks-BeforeToolAction]].
 
 ## Header

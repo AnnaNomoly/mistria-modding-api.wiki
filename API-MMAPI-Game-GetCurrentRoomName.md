@@ -1,5 +1,7 @@
 # API: MMAPI::Game::GetCurrentRoomName
 
+Namespace: [[MMAPI::Game|API-MMAPI-Game]]
+
 Returns the current GM room name.
 
 ## Syntax

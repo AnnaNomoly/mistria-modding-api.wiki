@@ -1,5 +1,7 @@
 # API: MMAPI::Spell::BeforeSpellCastContext
 
+Namespace: [[MMAPI::Spell|API-MMAPI-Spell]]
+
 Context passed to [[MMAPI::Spell::Hooks::BeforeSpellCast|API-MMAPI-Spell-Hooks-BeforeSpellCast]].
 
 ## Header

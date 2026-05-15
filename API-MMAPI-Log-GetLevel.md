@@ -1,5 +1,7 @@
 # API: MMAPI::Log::GetLevel
 
+Namespace: [[MMAPI::Log|API-MMAPI-Log]]
+
 Returns the current minimum log level.
 
 ## Syntax

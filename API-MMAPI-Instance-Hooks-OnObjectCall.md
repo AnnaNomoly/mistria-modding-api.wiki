@@ -1,5 +1,7 @@
 # API: MMAPI::Instance::Hooks::OnObjectCall
 
+Namespace: [[MMAPI::Instance|API-MMAPI-Instance]]
+
 Registers a callback that fires once per active-game tick for instances of the given game object.
 
 ## Syntax

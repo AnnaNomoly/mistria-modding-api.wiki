@@ -1,5 +1,7 @@
 # API: MMAPI::Player::ModifyGold
 
+Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+
 Adjusts Ari's current gold by the given signed amount.
 
 ## Syntax

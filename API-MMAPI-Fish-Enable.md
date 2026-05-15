@@ -1,5 +1,7 @@
 # API: MMAPI::Fish::Enable
 
+Namespace: [[MMAPI::Fish|API-MMAPI-Fish]]
+
 Activates Fish utility hooks. Eagerly installs the fish/dive celebration-data script hooks used by Hooks::AfterFishCelebration and Hooks::AfterDiveCelebration.
 
 ## Syntax

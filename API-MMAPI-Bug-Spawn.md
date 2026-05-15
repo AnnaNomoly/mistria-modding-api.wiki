@@ -1,5 +1,7 @@
 # API: MMAPI::Bug::Spawn
 
+Namespace: [[MMAPI::Bug|API-MMAPI-Bug]]
+
 Spawns a bug at the given room coordinates. MMAPI resolves Ari's GML calling context, so callers do not need to pass Self/Other.
 
 ## Syntax

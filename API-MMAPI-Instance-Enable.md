@@ -1,5 +1,7 @@
 # API: MMAPI::Instance::Enable
 
+Namespace: [[MMAPI::Instance|API-MMAPI-Instance]]
+
 Activates the EVENT_OBJECT_CALL dispatcher used by Instance hooks and other modules' `Enable()`.
 
 ## Syntax

@@ -1,5 +1,7 @@
 # API: MMAPI::Skill::Enable
 
+Namespace: [[MMAPI::Skill|API-MMAPI-Skill]]
+
 Enables Skill utility functions.
 
 ## Syntax

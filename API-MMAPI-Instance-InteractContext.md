@@ -1,5 +1,7 @@
 # API: MMAPI::Instance::InteractContext
 
+Namespace: [[MMAPI::Instance|API-MMAPI-Instance]]
+
 Context passed to [[MMAPI::Instance::Hooks::BeforeInteract|API-MMAPI-Instance-Hooks-BeforeInteract]].
 
 ## Header

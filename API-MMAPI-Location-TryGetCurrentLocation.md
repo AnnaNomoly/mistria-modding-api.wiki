@@ -1,5 +1,7 @@
 # API: MMAPI::Location::TryGetCurrentLocation
 
+Namespace: [[MMAPI::Location|API-MMAPI-Location]]
+
 Gets the current location by looking up the player's current GM room in pre-computed `gm_room -> location_id` maps. The current GM room is tracked from the game's `goto_gm_room` script and the maps are built once at title-screen setup.
 
 ## Syntax

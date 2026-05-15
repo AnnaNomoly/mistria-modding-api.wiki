@@ -1,5 +1,7 @@
 # API: MMAPI::Log::Sinks
 
+Namespace: [[MMAPI::Log|API-MMAPI-Log]]
+
 Bitmask of active log destinations.
 
 ## Syntax

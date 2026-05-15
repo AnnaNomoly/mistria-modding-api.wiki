@@ -1,5 +1,7 @@
 # API: MMAPI::Log::GetSinks
 
+Namespace: [[MMAPI::Log|API-MMAPI-Log]]
+
 Returns the current log sink bitmask.
 
 ## Syntax

@@ -1,5 +1,7 @@
 # API: MMAPI::Animal::XpValues
 
+Namespace: [[MMAPI::Animal|API-MMAPI-Animal]]
+
 Represents the known Fields of Mistria animal XP value keys.
 
 The enum values match the named entries in `global_instance.__animal_xp`.

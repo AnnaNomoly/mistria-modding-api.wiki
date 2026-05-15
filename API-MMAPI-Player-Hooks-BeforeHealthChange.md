@@ -1,5 +1,7 @@
 # API: MMAPI::Player::Hooks::BeforeHealthChange
 
+Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+
 Registers a callback that runs before the game applies a health delta to Ari.
 
 ## Syntax

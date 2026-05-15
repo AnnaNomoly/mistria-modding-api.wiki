@@ -1,5 +1,7 @@
 # API: MMAPI::Game::LoadGameContext
 
+Namespace: [[MMAPI::Game|API-MMAPI-Game]]
+
 Context passed to [[MMAPI::Game::Hooks::AfterLoadGame|API-MMAPI-Game-Hooks-AfterLoadGame]].
 
 ## Header

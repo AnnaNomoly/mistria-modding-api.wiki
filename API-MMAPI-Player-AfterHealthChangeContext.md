@@ -1,5 +1,7 @@
 # API: MMAPI::Player::AfterHealthChangeContext
 
+Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+
 Context passed to [[MMAPI::Player::Hooks::AfterHealthChange|API-MMAPI-Player-Hooks-AfterHealthChange]].
 
 ## Header

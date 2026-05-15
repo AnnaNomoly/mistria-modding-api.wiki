@@ -1,5 +1,7 @@
 # API: MMAPI::Game::GetCurrentTimeInSeconds
 
+Namespace: [[MMAPI::Game|API-MMAPI-Game]]
+
 Returns the current game clock time in seconds.
 
 This value comes from `global_instance.__clock.time`. It is separate from Calendar unified time.

@@ -1,5 +1,7 @@
 # API: MMAPI::Item::Enable
 
+Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+
 Enables the Item namespace and installs the Item hook group.
 
 ## Syntax

@@ -1,5 +1,7 @@
 # API: MMAPI::Spell::Hooks::AfterSpellCast
 
+Namespace: [[MMAPI::Spell|API-MMAPI-Spell]]
+
 Registers a callback that runs after the game's `cast_spell` script. Use this to fire set-bonus, accumulator, or counter logic that should only run once the game has actually processed the cast.
 
 ## Syntax

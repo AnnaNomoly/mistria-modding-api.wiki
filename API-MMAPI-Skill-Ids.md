@@ -1,5 +1,7 @@
 # API: MMAPI::Skill::Ids
 
+Namespace: [[MMAPI::Skill|API-MMAPI-Skill]]
+
 Represents the known Fields of Mistria player skills that can be passed to MMAPI skill APIs.
 
 The enum values match the ordered `__skill__` array in the game data.

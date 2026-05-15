@@ -1,5 +1,7 @@
 # API: MMAPI::Bug::Hooks::AfterBugSpawn
 
+Namespace: [[MMAPI::Bug|API-MMAPI-Bug]]
+
 Registers a callback that runs after a bug's setup script finishes, i.e. the moment a bug has just spawned and been initialized.
 
 ## Syntax

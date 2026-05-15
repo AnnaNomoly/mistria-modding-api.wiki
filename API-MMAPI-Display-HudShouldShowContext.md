@@ -1,5 +1,7 @@
 # API: MMAPI::Display::HudShouldShowContext
 
+Namespace: [[MMAPI::Display|API-MMAPI-Display]]
+
 Context passed to [[MMAPI::Display::Hooks::AfterHudShouldShow|API-MMAPI-Display-Hooks-AfterHudShouldShow]].
 
 ## Header

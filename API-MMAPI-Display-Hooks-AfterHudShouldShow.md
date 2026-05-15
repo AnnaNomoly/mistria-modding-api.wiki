@@ -1,5 +1,7 @@
 # API: MMAPI::Display::Hooks::AfterHudShouldShow
 
+Namespace: [[MMAPI::Display|API-MMAPI-Display]]
+
 Registers a callback that runs after the game's `hud_should_show` script, the per-frame predicate that decides whether the HUD renders. Use `ctx.SetResult(false)` to hide the HUD, or `ctx.GetResult()` to inspect the game's verdict.
 
 ## Syntax

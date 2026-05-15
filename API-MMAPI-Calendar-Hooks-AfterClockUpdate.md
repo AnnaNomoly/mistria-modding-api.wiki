@@ -1,5 +1,7 @@
 # API: MMAPI::Calendar::Hooks::AfterClockUpdate
 
+Namespace: [[MMAPI::Calendar|API-MMAPI-Calendar]]
+
 Registers a callback that runs after the game's `update@Clock@Clock` script. The context exposes `GetOldTime()`, the clock time (in seconds) captured between any [[BeforeClockUpdate|API-MMAPI-Calendar-Hooks-BeforeClockUpdate]] callback and the original script, so After-side code can compute the per-tick delta against the current clock value.
 
 ## Syntax

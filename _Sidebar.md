@@ -15,6 +15,10 @@
 <summary>MMAPI::Config</summary>
 
 - [[Overview|API-MMAPI-Config]]
+- [[GetConfigPath|API-MMAPI-Config-GetConfigPath]]
+- [[GetValue|API-MMAPI-Config-GetValue]]
+- [[Load|API-MMAPI-Config-Load]]
+- [[Save|API-MMAPI-Config-Save]]
 
 </details>
 
@@ -22,6 +26,9 @@
 <summary>MMAPI::CrossMod</summary>
 
 - [[Overview|API-MMAPI-CrossMod]]
+- [[GetOrCreateMyStruct|API-MMAPI-CrossMod-GetOrCreateMyStruct]]
+- [[GetOrCreateRoot|API-MMAPI-CrossMod-GetOrCreateRoot]]
+- [[TryGetModStruct|API-MMAPI-CrossMod-TryGetModStruct]]
 
 </details>
 
@@ -52,6 +59,10 @@
 <summary>MMAPI::ModSave</summary>
 
 - [[Overview|API-MMAPI-ModSave]]
+- [[Delete|API-MMAPI-ModSave-Delete]]
+- [[GetPath|API-MMAPI-ModSave-GetPath]]
+- [[Read|API-MMAPI-ModSave-Read]]
+- [[Write|API-MMAPI-ModSave-Write]]
 
 </details>
 
@@ -158,6 +169,11 @@
 <summary>MMAPI::Room</summary>
 
 - [[Overview|API-MMAPI-Room]]
+- [[ContainsObject|API-MMAPI-Room-ContainsObject]]
+- [[FindObjectPositions|API-MMAPI-Room-FindObjectPositions]]
+- [[ForEachActiveInstance|API-MMAPI-Room-ForEachActiveInstance]]
+- [[ForEachObjectNode|API-MMAPI-Room-ForEachObjectNode]]
+- [[ForEachObjectNodeWhere|API-MMAPI-Room-ForEachObjectNodeWhere]]
 
 </details>
 
@@ -527,6 +543,10 @@
 <summary>MMAPI::Renown</summary>
 
 - [[Overview|API-MMAPI-Renown]]
+- [[GetCurrentLevel|API-MMAPI-Renown-GetCurrentLevel]]
+- [[GetLevelCumulativeCost|API-MMAPI-Renown-GetLevelCumulativeCost]]
+- [[GetLevelIndividualCost|API-MMAPI-Renown-GetLevelIndividualCost]]
+- [[GetPoints|API-MMAPI-Renown-GetPoints]]
 
 </details>
 
@@ -718,6 +738,7 @@
 <summary>MMAPI::Math</summary>
 
 - [[Overview|API-MMAPI-Math]]
+- [[GetDistance|API-MMAPI-Math-GetDistance]]
 
 </details>
 

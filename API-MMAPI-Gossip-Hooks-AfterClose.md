@@ -1,5 +1,7 @@
 # API: MMAPI::Gossip::Hooks::AfterClose
 
+Namespace: [[MMAPI::Gossip|API-MMAPI-Gossip]]
+
 Registers a callback that runs after the game's `on_close@GossipMenu@GossipMenu` script, fires whenever the gossip menu closes. Use to react after dismissal (e.g. to grant a "gossip again" perk by resetting `has_gossiped_today`).
 
 ## Syntax

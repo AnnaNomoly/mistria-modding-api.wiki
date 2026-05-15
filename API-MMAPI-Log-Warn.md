@@ -1,5 +1,7 @@
 # API: MMAPI::Log::Warn
 
+Namespace: [[MMAPI::Log|API-MMAPI-Log]]
+
 Writes a Warn-level message.
 
 ## Syntax

@@ -1,5 +1,7 @@
 # API: MMAPI::Animal::SpawnShinyBeads
 
+Namespace: [[MMAPI::Animal|API-MMAPI-Animal]]
+
 Spawns shiny beads from an animal interaction.
 
 ## Syntax

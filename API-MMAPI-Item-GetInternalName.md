@@ -1,5 +1,7 @@
 # API: MMAPI::Item::GetInternalName
 
+Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+
 Gets the internal item name for an item.
 
 ## Syntax

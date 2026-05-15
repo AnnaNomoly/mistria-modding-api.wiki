@@ -1,5 +1,7 @@
 # API: MMAPI::Log::Info
 
+Namespace: [[MMAPI::Log|API-MMAPI-Log]]
+
 Writes an Info-level message.
 
 ## Syntax

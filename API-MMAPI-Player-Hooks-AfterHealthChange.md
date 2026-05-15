@@ -1,5 +1,7 @@
 # API: MMAPI::Player::Hooks::AfterHealthChange
 
+Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+
 Registers a callback that runs after the game's `modify_health` script. Use this to fire set-bonus, threshold, or accumulator logic that should only react once the game has actually processed the change.
 
 ## Syntax

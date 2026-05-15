@@ -1,5 +1,7 @@
 # API: MMAPI::Game::Hooks::AfterGameActive
 
+Namespace: [[MMAPI::Game|API-MMAPI-Game]]
+
 Registers a callback that fires once per session when the game becomes interactive, defined as the first `get_weather@WeatherManager@Weather` script call after a save load. Re-fires on each subsequent save load (cleared on return-to-title alongside other session-scoped Weather state). Mods that resolve localized item or text names should still pair this with `Text::Hooks::AfterLocalizedString` (e.g. set a flag in AfterGameActive, consume it in AfterLocalizedString) so the work runs after at least one localized string has been resolved.
 
 ## Syntax

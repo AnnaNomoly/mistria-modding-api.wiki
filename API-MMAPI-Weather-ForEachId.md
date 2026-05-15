@@ -1,5 +1,7 @@
 # API: MMAPI::Weather::ForEachId
 
+Namespace: [[MMAPI::Weather|API-MMAPI-Weather]]
+
 Invokes a callable with every `MMAPI::Weather::Ids` value, in ascending order.
 
 ## Syntax

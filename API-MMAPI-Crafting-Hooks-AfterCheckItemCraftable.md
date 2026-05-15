@@ -1,5 +1,7 @@
 # API: MMAPI::Crafting::Hooks::AfterCheckItemCraftable
 
+Namespace: [[MMAPI::Crafting|API-MMAPI-Crafting]]
+
 Registers a callback that runs after the game's `check_item_craftable@CraftingMenu@CraftingMenu` script, the per-recipe "can I craft this right now" predicate. Use `ctx.SetResult(true)` to force craftability (typically paired with cancelling `pay_component_costs`).
 
 ## Syntax

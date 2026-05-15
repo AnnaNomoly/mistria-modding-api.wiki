@@ -1,5 +1,7 @@
 # API: MMAPI::StatusEffect::Cancel
 
+Namespace: [[MMAPI::StatusEffect|API-MMAPI-StatusEffect]]
+
 Cancels an active status effect on Ari.
 
 ## Syntax

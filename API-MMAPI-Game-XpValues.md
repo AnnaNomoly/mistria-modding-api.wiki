@@ -1,5 +1,7 @@
 # API: MMAPI::Game::XpValues
 
+Namespace: [[MMAPI::Game|API-MMAPI-Game]]
+
 Represents the known Fields of Mistria XP value keys.
 
 The enum values match the named entries in `global_instance.__xp_values`.

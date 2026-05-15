@@ -1,5 +1,7 @@
 # API: MMAPI::Animal::Hooks::AfterPet
 
+Namespace: [[MMAPI::Animal|API-MMAPI-Animal]]
+
 Registers a callback that runs after the player pets an animal.
 
 ## Syntax

@@ -1,5 +1,7 @@
 # API: MMAPI::Animal::RingBellIn
 
+Namespace: [[MMAPI::Animal|API-MMAPI-Animal]]
+
 Rings a farm bell to bring animals inside.
 
 ## Syntax

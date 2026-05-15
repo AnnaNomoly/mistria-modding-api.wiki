@@ -1,5 +1,7 @@
 # API: MMAPI::Player::States
 
+Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+
 Represents the known Fields of Mistria player states.
 
 The enum values match the ordered `__player_state__` array in the game data.

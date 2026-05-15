@@ -1,5 +1,7 @@
 # API: MMAPI::Crafting::Hooks::AfterMenuClose
 
+Namespace: [[MMAPI::Crafting|API-MMAPI-Crafting]]
+
 Registers a callback that runs after the game's `on_close@CraftingMenu@CraftingMenu` script. The dispatcher clears the latched context immediately before invoking the callback, so `TryGetCurrentContext()` already returns nullopt by the time this fires.
 
 ## Syntax

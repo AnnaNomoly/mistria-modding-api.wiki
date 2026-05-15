@@ -1,5 +1,7 @@
 # API: MMAPI::Display::Hooks::BeforePlayHealVfx
 
+Namespace: [[MMAPI::Display|API-MMAPI-Display]]
+
 Registers a callback that runs before the game's `play_heal_vfx` script. Call `ctx.Cancel()` to short-circuit the heal visual effect for this fire, useful when a mod-controlled state (e.g. time-stop) should suppress the vfx without affecting any healing math.
 
 ## Syntax

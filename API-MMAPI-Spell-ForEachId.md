@@ -1,5 +1,7 @@
 # API: MMAPI::Spell::ForEachId
 
+Namespace: [[MMAPI::Spell|API-MMAPI-Spell]]
+
 Invokes a callable with every `MMAPI::Spell::Ids` value, in ascending order.
 
 ## Syntax

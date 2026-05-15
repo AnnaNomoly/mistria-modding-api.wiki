@@ -1,5 +1,7 @@
 # API: MMAPI::Object::Hooks::BeforeFurniturePlaced
 
+Namespace: [[MMAPI::Object|API-MMAPI-Object]]
+
 Registers a callback that runs before the game writes a placed piece of furniture into its location data, fires for every placement attempt. Use `ctx.Cancel()` to prevent the placement (e.g. to enforce a max count of a custom object per save). Use `ctx.GetObjectId()` to filter by object type before deciding whether to cancel.
 
 ## Syntax

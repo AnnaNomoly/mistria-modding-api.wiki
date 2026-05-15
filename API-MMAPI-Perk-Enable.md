@@ -1,5 +1,7 @@
 # API: MMAPI::Perk::Enable
 
+Namespace: [[MMAPI::Perk|API-MMAPI-Perk]]
+
 Enables Perk utility functions.
 
 ## Syntax

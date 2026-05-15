@@ -1,5 +1,7 @@
 # API: MMAPI::Inventory::Enable
 
+Namespace: [[MMAPI::Inventory|API-MMAPI-Inventory]]
+
 Activates Inventory utility functions that directly call game scripts.
 
 ## Syntax

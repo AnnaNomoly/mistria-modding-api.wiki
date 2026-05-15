@@ -1,5 +1,7 @@
 # API: MMAPI::Spell::SetCost
 
+Namespace: [[MMAPI::Spell|API-MMAPI-Spell]]
+
 Sets the mana cost for a spell.
 
 ## Syntax

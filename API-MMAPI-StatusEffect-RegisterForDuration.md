@@ -1,5 +1,7 @@
 # API: MMAPI::StatusEffect::RegisterForDuration
 
+Namespace: [[MMAPI::StatusEffect|API-MMAPI-StatusEffect]]
+
 Registers a status effect on Ari for a fixed duration.
 
 ## Syntax

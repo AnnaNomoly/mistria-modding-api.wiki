@@ -1,5 +1,7 @@
 # API: MMAPI::Crafting::BeforePayComponentCostsContext
 
+Namespace: [[MMAPI::Crafting|API-MMAPI-Crafting]]
+
 Context passed to [[MMAPI::Crafting::Hooks::BeforePayComponentCosts|API-MMAPI-Crafting-Hooks-BeforePayComponentCosts]].
 
 ## Header

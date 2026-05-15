@@ -1,5 +1,7 @@
 # API: MMAPI::Spell::Ids
 
+Namespace: [[MMAPI::Spell|API-MMAPI-Spell]]
+
 Represents the known Fields of Mistria spells that can be passed to MMAPI spell APIs.
 
 The enum values match the ordered `__spell__` array in the game data.

@@ -1,5 +1,7 @@
 # API: MMAPI::Game::SellShippingBinItems
 
+Namespace: [[MMAPI::Game|API-MMAPI-Game]]
+
 Sells the current shipping bin contents.
 
 ## Syntax

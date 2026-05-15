@@ -1,5 +1,7 @@
 # API: MMAPI::Player::GetHealth
 
+Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+
 Returns Ari's current health.
 
 ## Syntax

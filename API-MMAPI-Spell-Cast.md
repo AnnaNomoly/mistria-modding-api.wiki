@@ -1,5 +1,7 @@
 # API: MMAPI::Spell::Cast
 
+Namespace: [[MMAPI::Spell|API-MMAPI-Spell]]
+
 Casts the given spell as Ari.
 
 ## Syntax

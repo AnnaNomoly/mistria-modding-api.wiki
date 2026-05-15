@@ -1,5 +1,7 @@
 # API: MMAPI::Weather::AfterGetWeatherContext
 
+Namespace: [[MMAPI::Weather|API-MMAPI-Weather]]
+
 Context passed to [[MMAPI::Weather::Hooks::AfterGetWeather|API-MMAPI-Weather-Hooks-AfterGetWeather]].
 
 ## Header

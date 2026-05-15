@@ -1,5 +1,7 @@
 # API: MMAPI::Item::GetTreasureContext
 
+Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+
 Context passed to [[MMAPI::Item::Hooks::BeforeGetTreasure|API-MMAPI-Item-Hooks-BeforeGetTreasure]].
 
 ## Header

@@ -1,5 +1,7 @@
 # API: MMAPI::Text::PlayTextContext
 
+Namespace: [[MMAPI::Text|API-MMAPI-Text]]
+
 Context passed to [[MMAPI::Text::Hooks::BeforePlayText|API-MMAPI-Text-Hooks-BeforePlayText]].
 
 ## Header

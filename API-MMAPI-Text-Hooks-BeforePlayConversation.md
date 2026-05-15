@@ -1,5 +1,7 @@
 # API: MMAPI::Text::Hooks::BeforePlayConversation
 
+Namespace: [[MMAPI::Text|API-MMAPI-Text]]
+
 Registers a callback that runs before the game plays a conversation.
 
 ## Syntax

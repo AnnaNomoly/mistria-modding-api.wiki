@@ -1,5 +1,7 @@
 # API: MMAPI::Dungeon::Hooks::AfterDungeonRoomStart
 
+Namespace: [[MMAPI::Dungeon|API-MMAPI-Dungeon]]
+
 Registers a callback that runs after the game's `on_room_start` script for a dungeon runner room. Each dungeon floor is a distinct GameMaker room, so this hook also fires once per floor. `ctx.GetFloorNumber()` returns the freshly-updated floor count. The callback receives a [[MMAPI::Dungeon::DungeonRoomStartContext|API-MMAPI-Dungeon-DungeonRoomStartContext]] exposing the live DungeonRunner instance and the Self/Other pair needed to invoke other DungeonRunner-bound scripts (`SpawnLadder`, `SpawnMonster`, etc.) without having to fetch them from elsewhere.
 
 ## Syntax

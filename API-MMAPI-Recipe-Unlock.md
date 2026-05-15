@@ -1,5 +1,7 @@
 # API: MMAPI::Recipe::Unlock
 
+Namespace: [[MMAPI::Recipe|API-MMAPI-Recipe]]
+
 Unlocks a cooking recipe by item ID.
 
 ## Syntax

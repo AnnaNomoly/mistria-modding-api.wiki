@@ -1,5 +1,7 @@
 # API: MMAPI::Location::Hooks::AfterGoToRoom
 
+Namespace: [[MMAPI::Location|API-MMAPI-Location]]
+
 Registers a callback that runs after the game's `goto_gm_room` script.
 
 ## Syntax

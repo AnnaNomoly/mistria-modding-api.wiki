@@ -1,5 +1,7 @@
 # API: MMAPI::Input::GamepadIsConnected
 
+Namespace: [[MMAPI::Input|API-MMAPI-Input]]
+
 Returns whether a gamepad is connected in the given slot.
 
 ## Syntax

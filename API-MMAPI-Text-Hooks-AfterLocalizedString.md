@@ -1,5 +1,7 @@
 # API: MMAPI::Text::Hooks::AfterLocalizedString
 
+Namespace: [[MMAPI::Text|API-MMAPI-Text]]
+
 Registers a callback that runs after the game's Localizer resolves a key, allowing your mod to post-process the resolved string.
 
 ## Syntax

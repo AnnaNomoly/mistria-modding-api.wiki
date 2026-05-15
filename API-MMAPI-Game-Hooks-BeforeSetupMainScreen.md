@@ -1,5 +1,7 @@
 # API: MMAPI::Game::Hooks::BeforeSetupMainScreen
 
+Namespace: [[MMAPI::Game|API-MMAPI-Game]]
+
 Registers a callback that runs before the title menu's `setup_main_screen` script.
 
 ## Syntax

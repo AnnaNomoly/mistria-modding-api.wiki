@@ -1,5 +1,7 @@
 # API: MMAPI::Player::ModifyEssence
 
+Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+
 Adjusts Ari's current essence by the given signed amount.
 
 ## Syntax

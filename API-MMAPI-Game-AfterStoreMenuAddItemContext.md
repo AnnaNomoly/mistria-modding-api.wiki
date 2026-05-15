@@ -1,5 +1,7 @@
 # API: MMAPI::Game::AfterStoreMenuAddItemContext
 
+Namespace: [[MMAPI::Game|API-MMAPI-Game]]
+
 Context passed to [[MMAPI::Game::Hooks::AfterStoreMenuAddItem|API-MMAPI-Game-Hooks-AfterStoreMenuAddItem]].
 
 ## Header

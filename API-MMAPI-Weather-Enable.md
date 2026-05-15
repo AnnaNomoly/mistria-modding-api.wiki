@@ -1,5 +1,7 @@
 # API: MMAPI::Weather::Enable
 
+Namespace: [[MMAPI::Weather|API-MMAPI-Weather]]
+
 Activates Weather utility functions that directly call game scripts.
 
 ## Syntax

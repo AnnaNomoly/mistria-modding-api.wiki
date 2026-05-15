@@ -1,5 +1,7 @@
 # API: MMAPI::Fish::Hooks::AfterFishCelebration
 
+Namespace: [[MMAPI::Fish|API-MMAPI-Fish]]
+
 Registers a callback that runs after the game's fish celebration-data script. Fires when the game has computed the rewards for a successful fishing catch, the give_item that follows hands the player the celebration's items, so this is the right signal for "react to fishing success" patterns (e.g. flagging the next give_item for duplication).
 
 ## Syntax

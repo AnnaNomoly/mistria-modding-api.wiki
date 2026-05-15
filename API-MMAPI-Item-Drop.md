@@ -1,5 +1,7 @@
 # API: MMAPI::Item::Drop
 
+Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+
 Drops an item into the current room at the given room coordinates. MMAPI uses Ari's live game context, so callers do not need to pass Self/Other.
 
 ## Syntax

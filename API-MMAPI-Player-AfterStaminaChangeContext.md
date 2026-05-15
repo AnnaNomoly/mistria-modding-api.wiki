@@ -1,5 +1,7 @@
 # API: MMAPI::Player::AfterStaminaChangeContext
 
+Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+
 Context passed to [[MMAPI::Player::Hooks::AfterStaminaChange|API-MMAPI-Player-Hooks-AfterStaminaChange]].
 
 ## Header

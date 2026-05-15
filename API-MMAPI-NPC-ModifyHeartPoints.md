@@ -1,5 +1,7 @@
 # API: MMAPI::NPC::ModifyHeartPoints
 
+Namespace: [[MMAPI::NPC|API-MMAPI-NPC]]
+
 Adjusts an NPC's heart points.
 
 ## Syntax

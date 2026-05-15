@@ -1,5 +1,7 @@
 # API: MMAPI::Cosmetic::IsEquipped
 
+Namespace: [[MMAPI::Cosmetic|API-MMAPI-Cosmetic]]
+
 Returns `true` if the named cosmetic is equipped in Ari's currently selected preset.
 
 ## Syntax

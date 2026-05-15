@@ -1,5 +1,7 @@
 # API: MMAPI::Inventory::RemoveItem
 
+Namespace: [[MMAPI::Inventory|API-MMAPI-Inventory]]
+
 Removes a quantity of an item from Ari's inventory.
 
 ## Syntax

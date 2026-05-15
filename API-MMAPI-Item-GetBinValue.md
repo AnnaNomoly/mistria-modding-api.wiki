@@ -1,5 +1,7 @@
 # API: MMAPI::Item::GetBinValue
 
+Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+
 Gets an item's shipping bin gold value.
 
 ## Syntax

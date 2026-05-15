@@ -1,5 +1,7 @@
 # API: MMAPI::Game::Hooks::AfterJournalMenuOpen
 
+Namespace: [[MMAPI::Game|API-MMAPI-Game]]
+
 Registers a callback that runs after the journal menu's initialization script.
 
 ## Syntax

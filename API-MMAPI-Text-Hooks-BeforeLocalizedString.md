@@ -1,5 +1,7 @@
 # API: MMAPI::Text::Hooks::BeforeLocalizedString
 
+Namespace: [[MMAPI::Text|API-MMAPI-Text]]
+
 Registers a callback that runs before the game's Localizer resolves a key.
 
 ## Syntax

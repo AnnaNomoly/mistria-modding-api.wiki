@@ -1,5 +1,7 @@
 # API: MMAPI::Infusion::ForEachId
 
+Namespace: [[MMAPI::Infusion|API-MMAPI-Infusion]]
+
 Invokes a callable with every `MMAPI::Infusion::Ids` value, in ascending order.
 
 ## Syntax

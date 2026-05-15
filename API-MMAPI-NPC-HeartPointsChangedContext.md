@@ -1,5 +1,7 @@
 # API: MMAPI::NPC::HeartPointsChangedContext
 
+Namespace: [[MMAPI::NPC|API-MMAPI-NPC]]
+
 Context passed to [[MMAPI::NPC::Hooks::BeforeHeartPointsChange|API-MMAPI-NPC-Hooks-BeforeHeartPointsChange]].
 
 ## Header

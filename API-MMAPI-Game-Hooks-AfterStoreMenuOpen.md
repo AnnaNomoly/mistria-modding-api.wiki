@@ -1,5 +1,7 @@
 # API: MMAPI::Game::Hooks::AfterStoreMenuOpen
 
+Namespace: [[MMAPI::Game|API-MMAPI-Game]]
+
 Registers a callback that runs after the store menu's initialization script.
 
 ## Syntax

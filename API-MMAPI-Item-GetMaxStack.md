@@ -1,5 +1,7 @@
 # API: MMAPI::Item::GetMaxStack
 
+Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+
 Gets the maximum stack size for an item.
 
 ## Syntax

@@ -1,5 +1,7 @@
 # API: MMAPI::Log::Level
 
+Namespace: [[MMAPI::Log|API-MMAPI-Log]]
+
 Log severity used by [[SetLevel|API-MMAPI-Log-SetLevel]] and the message functions.
 
 ## Syntax

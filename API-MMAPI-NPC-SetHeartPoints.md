@@ -1,5 +1,7 @@
 # API: MMAPI::NPC::SetHeartPoints
 
+Namespace: [[MMAPI::NPC|API-MMAPI-NPC]]
+
 Sets an NPC's heart points.
 
 ## Syntax

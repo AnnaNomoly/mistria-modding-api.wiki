@@ -1,5 +1,7 @@
 # API: MMAPI::Item::GetDamage
 
+Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+
 Gets the damage value for an item.
 
 ## Syntax

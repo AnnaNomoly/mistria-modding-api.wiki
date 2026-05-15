@@ -1,5 +1,7 @@
 # API: MMAPI::Crafting::Enable
 
+Namespace: [[MMAPI::Crafting|API-MMAPI-Crafting]]
+
 Activates Crafting utility functions. Eagerly installs the menu initialize/close, pay_component_costs, maximum_crafts, and check_item_craftable script hooks. The initialize hook also latches the active crafting context for `TryGetCurrentContext()`.
 
 ## Syntax

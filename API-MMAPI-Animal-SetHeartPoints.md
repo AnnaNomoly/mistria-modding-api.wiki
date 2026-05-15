@@ -1,5 +1,7 @@
 # API: MMAPI::Animal::SetHeartPoints
 
+Namespace: [[MMAPI::Animal|API-MMAPI-Animal]]
+
 Sets an animal's heart points.
 
 ## Syntax

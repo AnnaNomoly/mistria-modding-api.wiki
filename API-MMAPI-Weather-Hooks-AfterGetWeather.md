@@ -1,5 +1,7 @@
 # API: MMAPI::Weather::Hooks::AfterGetWeather
 
+Namespace: [[MMAPI::Weather|API-MMAPI-Weather]]
+
 Registers a callback that runs after the game's WeatherManager get_weather script. Read `ctx.GetWeather()` to see what kind of weather just resolved. Useful for tracking the current weather state without re-calling the script (which would recurse if done from inside `BeforeGetWeather`).
 
 ## Syntax

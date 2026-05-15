@@ -1,5 +1,7 @@
 # API: MMAPI::Bug::Enable
 
+Namespace: [[MMAPI::Bug|API-MMAPI-Bug]]
+
 Activates Bug utility functions that directly call game scripts.
 
 ## Syntax

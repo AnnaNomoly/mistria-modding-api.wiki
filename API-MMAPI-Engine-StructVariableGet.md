@@ -1,5 +1,7 @@
 # API: MMAPI::Engine::StructVariableGet
 
+Namespace: [[MMAPI::Engine|API-MMAPI-Engine]]
+
 Gets the value of a named member from a GML struct.
 
 ## Syntax

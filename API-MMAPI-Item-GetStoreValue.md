@@ -1,5 +1,7 @@
 # API: MMAPI::Item::GetStoreValue
 
+Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+
 Gets an item's store value.
 
 ## Syntax

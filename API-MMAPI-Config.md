@@ -18,8 +18,8 @@ This header requires `nlohmann/json.hpp` and is intentionally not included by `<
 
 ### Functions
 
-- `MMAPI::Config::GetConfigPath`
-- `MMAPI::Config::Load`
-- `MMAPI::Config::Save`
-- `MMAPI::Config::GetValue`
+- [[MMAPI::Config::GetConfigPath|API-MMAPI-Config-GetConfigPath]]
+- [[MMAPI::Config::Load|API-MMAPI-Config-Load]]
+- [[MMAPI::Config::Save|API-MMAPI-Config-Save]]
+- [[MMAPI::Config::GetValue|API-MMAPI-Config-GetValue]]
 

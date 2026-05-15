@@ -18,8 +18,8 @@ This header requires `nlohmann/json.hpp` and is intentionally not included by `<
 
 ### Functions
 
-- `MMAPI::ModSave::GetPath`
-- `MMAPI::ModSave::Read`
-- `MMAPI::ModSave::Write`
-- `MMAPI::ModSave::Delete`
+- [[MMAPI::ModSave::GetPath|API-MMAPI-ModSave-GetPath]]
+- [[MMAPI::ModSave::Read|API-MMAPI-ModSave-Read]]
+- [[MMAPI::ModSave::Write|API-MMAPI-ModSave-Write]]
+- [[MMAPI::ModSave::Delete|API-MMAPI-ModSave-Delete]]
 

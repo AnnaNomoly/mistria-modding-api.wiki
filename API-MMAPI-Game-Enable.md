@@ -1,5 +1,7 @@
 # API: MMAPI::Game::Enable
 
+Namespace: [[MMAPI::Game|API-MMAPI-Game]]
+
 Activates Game utility functions that directly call game scripts.
 
 ## Syntax

@@ -1,5 +1,7 @@
 # API: MMAPI::Log::DebugFile
 
+Namespace: [[MMAPI::Log|API-MMAPI-Log]]
+
 Writes a Debug-level message to the file log only.
 
 ## Syntax

@@ -1,5 +1,7 @@
 # API: MMAPI::Weather::AfterRoomStartContext
 
+Namespace: [[MMAPI::Weather|API-MMAPI-Weather]]
+
 Context passed to [[MMAPI::Weather::Hooks::AfterRoomStart|API-MMAPI-Weather-Hooks-AfterRoomStart]].
 
 ## Header

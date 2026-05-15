@@ -1,5 +1,7 @@
 # API: MMAPI::Animal::ModifyHeartPoints
 
+Namespace: [[MMAPI::Animal|API-MMAPI-Animal]]
+
 Adjusts an animal's heart points by a signed amount.
 
 ## Syntax

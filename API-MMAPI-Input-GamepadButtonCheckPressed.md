@@ -1,5 +1,7 @@
 # API: MMAPI::Input::GamepadButtonCheckPressed
 
+Namespace: [[MMAPI::Input|API-MMAPI-Input]]
+
 Returns whether a gamepad button was pressed this frame.
 
 ## Syntax

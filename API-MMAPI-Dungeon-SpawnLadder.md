@@ -1,5 +1,7 @@
 # API: MMAPI::Dungeon::SpawnLadder
 
+Namespace: [[MMAPI::Dungeon|API-MMAPI-Dungeon]]
+
 Spawns a dungeon ladder at the given room coordinates. MMAPI uses the latched DungeonRunner context, so callers do not need to pass Self/Other.
 
 The spawn_ladder script is bound to the DungeonRunner singleton. Ladders only make sense in a dungeon room.

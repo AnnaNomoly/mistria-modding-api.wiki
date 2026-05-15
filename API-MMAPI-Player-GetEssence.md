@@ -1,5 +1,7 @@
 # API: MMAPI::Player::GetEssence
 
+Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+
 Returns Ari's current essence.
 
 ## Syntax

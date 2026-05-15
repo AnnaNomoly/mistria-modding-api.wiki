@@ -1,5 +1,7 @@
 # API: MMAPI::Cosmetic::Unlock
 
+Namespace: [[MMAPI::Cosmetic|API-MMAPI-Cosmetic]]
+
 Unlocks the given cosmetic for Ari.
 
 ## Syntax

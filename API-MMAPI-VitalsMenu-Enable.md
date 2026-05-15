@@ -1,5 +1,7 @@
 # API: MMAPI::VitalsMenu::Enable
 
+Namespace: [[MMAPI::VitalsMenu|API-MMAPI-VitalsMenu]]
+
 Activates VitalsMenu utility functions. Installs the `set_max_health@VitalsMenu@VitalsMenu` hook so MMAPI can resolve the live VitalsMenu while the HUD is active, then clears that cached menu when the game returns to the title screen.
 
 ## Syntax

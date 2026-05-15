@@ -1,5 +1,7 @@
 # API: MMAPI::NPC::Hooks::AfterFindBlipNoise
 
+Namespace: [[MMAPI::NPC|API-MMAPI-NPC]]
+
 Registers a callback that runs after the game's `find_npc_blip_noise` script. The script resolves which audio asset to play for an NPC's text-blip noise; the callback lets a mod read that asset name and override it (for example, retarget a character to a different voice under specific conditions).
 
 ## Syntax

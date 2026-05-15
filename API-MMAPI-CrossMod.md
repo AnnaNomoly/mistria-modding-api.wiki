@@ -16,7 +16,7 @@ This namespace does not expose `Enable()`. Use it after `MMAPI::Initialize` when
 
 ### Functions
 
-- `MMAPI::CrossMod::GetOrCreateRoot`
-- `MMAPI::CrossMod::GetOrCreateMyStruct`
-- `MMAPI::CrossMod::TryGetModStruct`
+- [[MMAPI::CrossMod::GetOrCreateRoot|API-MMAPI-CrossMod-GetOrCreateRoot]]
+- [[MMAPI::CrossMod::GetOrCreateMyStruct|API-MMAPI-CrossMod-GetOrCreateMyStruct]]
+- [[MMAPI::CrossMod::TryGetModStruct|API-MMAPI-CrossMod-TryGetModStruct]]
 

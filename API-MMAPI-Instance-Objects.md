@@ -1,5 +1,7 @@
 # API: MMAPI::Instance::Objects
 
+Namespace: [[MMAPI::Instance|API-MMAPI-Instance]]
+
 Enum identifying well-known game objects, used by [[Instance::Hooks::OnObjectCall|API-MMAPI-Instance-Hooks-OnObjectCall]].
 
 ## Categories

@@ -1,5 +1,7 @@
 # API: MMAPI::Object::FurniturePlacedContext
 
+Namespace: [[MMAPI::Object|API-MMAPI-Object]]
+
 Context passed to [[MMAPI::Object::Hooks::AfterFurniturePlaced|API-MMAPI-Object-Hooks-AfterFurniturePlaced]].
 
 ## Header

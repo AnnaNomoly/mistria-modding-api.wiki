@@ -1,5 +1,7 @@
 # API: MMAPI::Animal::Enable
 
+Namespace: [[MMAPI::Animal|API-MMAPI-Animal]]
+
 Activates Animal utility functions that directly call game scripts.
 
 ## Syntax

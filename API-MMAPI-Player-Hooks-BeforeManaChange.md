@@ -1,5 +1,7 @@
 # API: MMAPI::Player::Hooks::BeforeManaChange
 
+Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+
 Registers a callback that runs before the game applies a mana delta to Ari.
 
 ## Syntax

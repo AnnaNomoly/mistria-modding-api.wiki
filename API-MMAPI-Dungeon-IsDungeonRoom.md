@@ -1,5 +1,7 @@
 # API: MMAPI::Dungeon::IsDungeonRoom
 
+Namespace: [[MMAPI::Dungeon|API-MMAPI-Dungeon]]
+
 Checks whether the current room is a dungeon room according to the game's own dungeon-room check.
 
 ## Syntax

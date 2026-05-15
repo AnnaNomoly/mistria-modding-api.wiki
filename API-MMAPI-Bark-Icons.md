@@ -1,5 +1,7 @@
 # API: MMAPI::Bark::Icons
 
+Namespace: [[MMAPI::Bark|API-MMAPI-Bark]]
+
 Represents the known Fields of Mistria bark icons that can be passed to MMAPI bark APIs.
 
 ## Syntax

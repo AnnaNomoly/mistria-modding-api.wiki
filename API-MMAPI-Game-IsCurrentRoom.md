@@ -1,5 +1,7 @@
 # API: MMAPI::Game::IsCurrentRoom
 
+Namespace: [[MMAPI::Game|API-MMAPI-Game]]
+
 Returns true if the current GM room name exactly matches the provided room name.
 
 ## Syntax

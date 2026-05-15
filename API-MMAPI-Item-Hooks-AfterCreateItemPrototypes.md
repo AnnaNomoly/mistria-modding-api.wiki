@@ -1,5 +1,7 @@
 # API: MMAPI::Item::Hooks::AfterCreateItemPrototypes
 
+Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+
 Registers a callback that runs after the game's `create_item_prototypes` script.
 
 The script builds the full item prototype array indexed by `item_id`. This hook is the safest place to read that array during startup.

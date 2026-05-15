@@ -1,5 +1,7 @@
 # API: MMAPI::Tutorial::ForEachId
 
+Namespace: [[MMAPI::Tutorial|API-MMAPI-Tutorial]]
+
 Invokes a callable with every `MMAPI::Tutorial::Ids` value, in ascending order.
 
 ## Syntax

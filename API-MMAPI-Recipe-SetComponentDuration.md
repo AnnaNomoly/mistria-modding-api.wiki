@@ -1,5 +1,7 @@
 # API: MMAPI::Recipe::SetComponentDuration
 
+Namespace: [[MMAPI::Recipe|API-MMAPI-Recipe]]
+
 Sets the crafting duration for a recipe component.
 
 ## Syntax

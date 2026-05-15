@@ -1,5 +1,7 @@
 # API: MMAPI::Archaeology::Enable
 
+Namespace: [[MMAPI::Archaeology|API-MMAPI-Archaeology]]
+
 Enables Archaeology hooks.
 
 ## Syntax

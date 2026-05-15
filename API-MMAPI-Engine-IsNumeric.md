@@ -1,5 +1,7 @@
 # API: MMAPI::Engine::IsNumeric
 
+Namespace: [[MMAPI::Engine|API-MMAPI-Engine]]
+
 Returns whether a `YYTK::RValue` holds a numeric type.
 
 ## Syntax

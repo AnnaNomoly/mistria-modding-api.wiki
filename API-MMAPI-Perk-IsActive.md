@@ -1,5 +1,7 @@
 # API: MMAPI::Perk::IsActive
 
+Namespace: [[MMAPI::Perk|API-MMAPI-Perk]]
+
 Checks whether Ari has a perk active.
 
 ## Syntax

@@ -1,5 +1,7 @@
 # API: MMAPI::Bug::SpawnCustom
 
+Namespace: [[MMAPI::Bug|API-MMAPI-Bug]]
+
 Spawns a bug at the given room coordinates and overrides its item ID during the bug's setup script. MMAPI resolves Ari's GML calling context, so callers do not need to pass Self/Other.
 
 ## Syntax

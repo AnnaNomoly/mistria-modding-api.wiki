@@ -1,5 +1,7 @@
 # API: MMAPI::Calendar::Hooks::BeforeClockUpdate
 
+Namespace: [[MMAPI::Calendar|API-MMAPI-Calendar]]
+
 Registers a callback that runs before the game's `update@Clock@Clock` script. Use this for per-tick state preparation that must complete before the clock advances.
 
 ## Syntax

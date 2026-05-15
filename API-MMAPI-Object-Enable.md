@@ -1,5 +1,7 @@
 # API: MMAPI::Object::Enable
 
+Namespace: [[MMAPI::Object|API-MMAPI-Object]]
+
 Activates Object utility hooks. Eagerly installs the write_furniture_to_location and erase_object_renderer script hooks used by Hooks::AfterFurniturePlaced and Hooks::AfterObjectErased. Object's pure utility functions (GetObjectId, GetTopLeftPosition, etc.) do NOT require Enable(), they work standalone.
 
 ## Syntax

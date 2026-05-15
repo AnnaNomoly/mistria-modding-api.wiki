@@ -1,5 +1,7 @@
 # API: MMAPI::Game::PlayAudioContext
 
+Namespace: [[MMAPI::Game|API-MMAPI-Game]]
+
 Context passed to [[MMAPI::Game::Hooks::BeforePlayAudio|API-MMAPI-Game-Hooks-BeforePlayAudio]].
 
 ## Header

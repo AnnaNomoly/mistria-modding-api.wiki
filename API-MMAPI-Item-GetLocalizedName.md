@@ -1,5 +1,7 @@
 # API: MMAPI::Item::GetLocalizedName
 
+Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+
 Gets the localized display name for an item.
 
 ## Syntax

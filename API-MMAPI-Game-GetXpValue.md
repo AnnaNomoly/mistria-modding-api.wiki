@@ -1,5 +1,7 @@
 # API: MMAPI::Game::GetXpValue
 
+Namespace: [[MMAPI::Game|API-MMAPI-Game]]
+
 Gets an XP value from `global_instance.__xp_values`.
 
 ## Syntax

@@ -1,5 +1,7 @@
 # API: MMAPI::Weather::IsSunny
 
+Namespace: [[MMAPI::Weather|API-MMAPI-Weather]]
+
 Returns whether the current weather should be treated as sunny.
 
 ## Syntax

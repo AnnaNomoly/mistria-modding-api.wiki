@@ -1,5 +1,7 @@
 # API: MMAPI::NPC::Ids
 
+Namespace: [[MMAPI::NPC|API-MMAPI-NPC]]
+
 Represents the known Fields of Mistria NPCs.
 
 The enum values match the ordered `__npc_id__` array in the game data.

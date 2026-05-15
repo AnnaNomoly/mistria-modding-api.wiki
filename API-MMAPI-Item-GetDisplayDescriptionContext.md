@@ -1,5 +1,7 @@
 # API: MMAPI::Item::GetDisplayDescriptionContext
 
+Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+
 Context passed to [[MMAPI::Item::Hooks::AfterGetDisplayDescription|API-MMAPI-Item-Hooks-AfterGetDisplayDescription]].
 
 ## Header

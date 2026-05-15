@@ -1,5 +1,7 @@
 # API: MMAPI::Animal::ForEachXpValue
 
+Namespace: [[MMAPI::Animal|API-MMAPI-Animal]]
+
 Invokes a callable with every `MMAPI::Animal::XpValues` value, in ascending order.
 
 ## Syntax

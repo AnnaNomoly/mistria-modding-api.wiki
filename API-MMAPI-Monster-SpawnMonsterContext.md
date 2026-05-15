@@ -1,5 +1,7 @@
 # API: MMAPI::Monster::SpawnMonsterContext
 
+Namespace: [[MMAPI::Monster|API-MMAPI-Monster]]
+
 Context passed to [[MMAPI::Monster::Hooks::BeforeMonsterSpawn|API-MMAPI-Monster-Hooks-BeforeMonsterSpawn]].
 
 ## Header

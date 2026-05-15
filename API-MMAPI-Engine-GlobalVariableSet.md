@@ -1,5 +1,7 @@
 # API: MMAPI::Engine::GlobalVariableSet
 
+Namespace: [[MMAPI::Engine|API-MMAPI-Engine]]
+
 Sets a GML global variable to the given value.
 
 ## Syntax

@@ -1,5 +1,7 @@
 # API: MMAPI::Player::BeforeManaChangeContext
 
+Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+
 Context passed to [[MMAPI::Player::Hooks::BeforeManaChange|API-MMAPI-Player-Hooks-BeforeManaChange]].
 
 ## Header

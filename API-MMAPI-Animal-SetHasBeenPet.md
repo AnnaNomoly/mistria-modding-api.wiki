@@ -1,5 +1,7 @@
 # API: MMAPI::Animal::SetHasBeenPet
 
+Namespace: [[MMAPI::Animal|API-MMAPI-Animal]]
+
 Sets whether an animal has been pet today.
 
 ## Syntax

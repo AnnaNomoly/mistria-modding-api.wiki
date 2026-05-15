@@ -1,5 +1,7 @@
 # API: MMAPI::Weather::Hooks::AfterRoomStart
 
+Namespace: [[MMAPI::Weather|API-MMAPI-Weather]]
+
 Registers a callback that runs after the game's `on_room_start@WeatherManager@Weather` script. Fires on every room load (any room, not just dungeon rooms), use this for cross-cutting room-entry work that must happen after the WeatherManager has handled the transition. Read `ctx.GetSelf()` / `ctx.GetOther()` to invoke follow-up scripts that need the WeatherManager calling context.
 
 ## Syntax

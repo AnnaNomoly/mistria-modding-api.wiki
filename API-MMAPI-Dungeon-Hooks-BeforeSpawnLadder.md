@@ -1,5 +1,7 @@
 # API: MMAPI::Dungeon::Hooks::BeforeSpawnLadder
 
+Namespace: [[MMAPI::Dungeon|API-MMAPI-Dungeon]]
+
 Registers a callback that runs before the game spawns a dungeon ladder.
 
 ## Syntax

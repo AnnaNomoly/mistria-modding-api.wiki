@@ -1,5 +1,7 @@
 # API: MMAPI::Dungeon::EnterDungeon
 
+Namespace: [[MMAPI::Dungeon|API-MMAPI-Dungeon]]
+
 Transitions the player into the dungeon at the specified floor level.
 
 ## Syntax

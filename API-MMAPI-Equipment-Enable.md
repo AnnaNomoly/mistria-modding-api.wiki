@@ -1,5 +1,7 @@
 # API: MMAPI::Equipment::Enable
 
+Namespace: [[MMAPI::Equipment|API-MMAPI-Equipment]]
+
 Activates Equipment hooks. Installs the `get_equipment_bonus_from@Ari@Ari` script hook so registered callbacks can observe and override Ari's per-infusion equipment bonus computations.
 
 ## Syntax

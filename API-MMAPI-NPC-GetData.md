@@ -1,5 +1,7 @@
 # API: MMAPI::NPC::GetData
 
+Namespace: [[MMAPI::NPC|API-MMAPI-NPC]]
+
 Gets the NPC database entry for an NPC.
 
 ## Syntax

@@ -1,5 +1,7 @@
 # API: MMAPI::Engine::GetWindowHeight
 
+Namespace: [[MMAPI::Engine|API-MMAPI-Engine]]
+
 Returns the current height of the game window in pixels.
 
 ## Syntax

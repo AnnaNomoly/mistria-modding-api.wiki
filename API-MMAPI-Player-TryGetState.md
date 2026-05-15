@@ -1,5 +1,7 @@
 # API: MMAPI::Player::TryGetState
 
+Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+
 Gets Ari's current player state.
 
 ## Syntax

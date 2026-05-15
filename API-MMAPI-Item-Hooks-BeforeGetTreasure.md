@@ -1,5 +1,7 @@
 # API: MMAPI::Item::Hooks::BeforeGetTreasure
 
+Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+
 Registers a callback that runs before the game's `get_treasure_from_distribution` script. The wrapper resolves the originating object from the script's Self (preferred) or Other, both null-guarded and checked for an `object_id` struct member, so callbacks can identify the chest/container without dealing with Self/Other plumbing themselves.
 
 ## Syntax

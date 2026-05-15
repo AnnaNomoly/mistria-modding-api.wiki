@@ -1,5 +1,7 @@
 # API: MMAPI::Damage::Enable
 
+Namespace: [[MMAPI::Damage|API-MMAPI-Damage]]
+
 Activates Damage utility functions. Eagerly installs the damage script hook shared by Hooks::BeforeDamage and Hooks::AfterDamage.
 
 ## Syntax

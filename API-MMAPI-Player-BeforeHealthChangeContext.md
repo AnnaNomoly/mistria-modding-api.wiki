@@ -1,5 +1,7 @@
 # API: MMAPI::Player::BeforeHealthChangeContext
 
+Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+
 Context passed to [[MMAPI::Player::Hooks::BeforeHealthChange|API-MMAPI-Player-Hooks-BeforeHealthChange]].
 
 ## Header

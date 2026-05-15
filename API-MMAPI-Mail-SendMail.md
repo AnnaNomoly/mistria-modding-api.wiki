@@ -1,5 +1,7 @@
 # API: MMAPI::Mail::SendMail
 
+Namespace: [[MMAPI::Mail|API-MMAPI-Mail]]
+
 Adds mail to Ari's inbox.
 
 ## Syntax

@@ -1,5 +1,7 @@
 # API: MMAPI::Item::Hooks::AfterGetDisplayName
 
+Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+
 Registers a callback that runs after the game resolves a live item's display name.
 
 ## Syntax

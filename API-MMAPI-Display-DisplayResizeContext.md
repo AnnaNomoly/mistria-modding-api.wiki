@@ -1,5 +1,7 @@
 # API: MMAPI::Display::DisplayResizeContext
 
+Namespace: [[MMAPI::Display|API-MMAPI-Display]]
+
 Context passed to [[MMAPI::Display::Hooks::AfterDisplayResize|API-MMAPI-Display-Hooks-AfterDisplayResize]].
 
 ## Header

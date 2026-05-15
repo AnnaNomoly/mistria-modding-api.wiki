@@ -1,5 +1,7 @@
 # API: MMAPI::Location::Enable
 
+Namespace: [[MMAPI::Location|API-MMAPI-Location]]
+
 Activates Location utility functions and installs the game hooks they depend on:
 
 - A setup-time handler that builds GM-room <-> location-id lookup maps from `__location_id__` (skipping `dungeon`, whose `location_id_to_gm_room` conversion is procedural and unsafe to call).

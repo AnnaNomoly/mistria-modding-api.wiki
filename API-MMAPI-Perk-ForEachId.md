@@ -1,5 +1,7 @@
 # API: MMAPI::Perk::ForEachId
 
+Namespace: [[MMAPI::Perk|API-MMAPI-Perk]]
+
 Invokes a callable with every `MMAPI::Perk::Ids` value, in ascending order.
 
 ## Syntax

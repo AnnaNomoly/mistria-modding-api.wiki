@@ -1,5 +1,7 @@
 # API: MMAPI::Item::Hooks::BeforeUseItem
 
+Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+
 Registers a callback that runs before the game processes an item use.
 
 ## Syntax

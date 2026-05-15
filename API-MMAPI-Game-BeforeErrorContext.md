@@ -1,5 +1,7 @@
 # API: MMAPI::Game::BeforeErrorContext
 
+Namespace: [[MMAPI::Game|API-MMAPI-Game]]
+
 Context passed to [[MMAPI::Game::Hooks::BeforeError|API-MMAPI-Game-Hooks-BeforeError]].
 
 ## Header

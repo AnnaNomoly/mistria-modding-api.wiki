@@ -1,5 +1,7 @@
 # API: MMAPI::Player::SetMaxHealth
 
+Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+
 Sets Ari's maximum health by writing directly to `__ari.base_health`.
 
 ## Syntax

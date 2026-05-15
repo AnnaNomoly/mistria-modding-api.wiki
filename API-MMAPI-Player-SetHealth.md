@@ -1,5 +1,7 @@
 # API: MMAPI::Player::SetHealth
 
+Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+
 Sets Ari's current health to the given value.
 
 ## Syntax

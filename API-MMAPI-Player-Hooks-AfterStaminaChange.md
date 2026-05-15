@@ -1,5 +1,7 @@
 # API: MMAPI::Player::Hooks::AfterStaminaChange
 
+Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+
 Registers a callback that runs after the game's modify_stamina script. Read `ctx.GetAmount()` for the amount actually applied (post any BeforeStaminaChange mutations), useful as a "stamina was really consumed this fire" signal for mods that bookkeep per-action costs.
 
 ## Syntax

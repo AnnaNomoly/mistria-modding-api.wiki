@@ -1,5 +1,7 @@
 # API: MMAPI::Inventory::CountItem
 
+Namespace: [[MMAPI::Inventory|API-MMAPI-Inventory]]
+
 Counts how many of an item Ari currently has in inventory.
 
 ## Syntax

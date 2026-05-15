@@ -1,5 +1,7 @@
 # API: MMAPI::Dungeon::GetFloorNumber
 
+Namespace: [[MMAPI::Dungeon|API-MMAPI-Dungeon]]
+
 Returns the player's current dungeon floor number, 1-indexed (1 = first floor). Returns 0 when the player is not in a dungeon-related room (overworld, indoor buildings, etc.).
 
 Includes seal rooms, `rm_water_seal` returns 20, `rm_earth_seal` returns 40, `rm_fire_seal` returns 60, `rm_ruins_seal`/`rm_void_seal` return 80. For the stricter "in an active mines floor" check, use [[IsCurrentRoomDungeonFloor|API-MMAPI-Dungeon-IsCurrentRoomDungeonFloor]].

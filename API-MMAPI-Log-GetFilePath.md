@@ -1,5 +1,7 @@
 # API: MMAPI::Log::GetFilePath
 
+Namespace: [[MMAPI::Log|API-MMAPI-Log]]
+
 Returns the active MMAPI file log path.
 
 ## Syntax

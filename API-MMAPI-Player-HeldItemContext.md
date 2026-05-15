@@ -1,5 +1,7 @@
 # API: MMAPI::Player::HeldItemContext
 
+Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+
 Context passed to [[MMAPI::Player::Hooks::AfterHeldItem|API-MMAPI-Player-Hooks-AfterHeldItem]].
 
 ## Header

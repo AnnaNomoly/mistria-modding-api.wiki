@@ -1,5 +1,7 @@
 # API: MMAPI::Location::AfterGoToRoomContext
 
+Namespace: [[MMAPI::Location|API-MMAPI-Location]]
+
 Context passed to [[MMAPI::Location::Hooks::AfterGoToRoom|API-MMAPI-Location-Hooks-AfterGoToRoom]].
 
 ## Header

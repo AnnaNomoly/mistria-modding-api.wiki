@@ -1,5 +1,7 @@
 # API: MMAPI::Object::Hooks::AfterObjectErased
 
+Namespace: [[MMAPI::Object|API-MMAPI-Object]]
+
 Registers a callback that runs after the game erases an object renderer (e.g., the player picks up placed furniture and the game removes its on-screen renderer). Use `ctx.GetObjectId()` to filter by object type and `ctx.GetTopLeftPosition()` to read where it was. Pairs with AfterFurniturePlaced for furniture-lifecycle tracking.
 
 ## Syntax

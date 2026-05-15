@@ -1,5 +1,7 @@
 # API: MMAPI::Log::DumpDependencyGraphFlat
 
+Namespace: [[MMAPI::Log|API-MMAPI-Log]]
+
 Writes MMAPI's recorded dependency graph to the file log in a flat format.
 
 ## Syntax

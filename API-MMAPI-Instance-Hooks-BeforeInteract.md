@@ -1,5 +1,7 @@
 # API: MMAPI::Instance::Hooks::BeforeInteract
 
+Namespace: [[MMAPI::Instance|API-MMAPI-Instance]]
+
 Registers a callback that runs before the game's `interact` script, fires exactly once per interact-button press, on the object the player pressed against. Read `ctx.GetTarget()` for the instance, `ctx.GetObjectId()` / `ctx.GetObjectName()` for type filtering. Call `ctx.Cancel()` to fully override the game's interact handling (e.g. show a confirmation dialog or teleport instead of the default behavior). This is the right hook for "react to the player using my custom object". The sibling `BeforeAttemptInteract` fires every frame the player is near an interactable, which would auto-trigger any action-style logic on a per-frame basis.
 
 ## Syntax

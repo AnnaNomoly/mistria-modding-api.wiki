@@ -1,5 +1,7 @@
 # API: MMAPI::Item::HasBeenAcquired
 
+Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+
 Returns true if Ari has acquired the item before.
 
 ## Syntax

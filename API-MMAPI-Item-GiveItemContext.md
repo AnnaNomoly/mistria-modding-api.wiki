@@ -1,5 +1,7 @@
 # API: MMAPI::Item::GiveItemContext
 
+Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+
 Context passed to [[MMAPI::Item::Hooks::BeforeGiveItem|API-MMAPI-Item-Hooks-BeforeGiveItem]].
 
 ## Header

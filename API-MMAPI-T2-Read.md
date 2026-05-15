@@ -1,5 +1,7 @@
 # API: MMAPI::T2::Read
 
+Namespace: [[MMAPI::T2|API-MMAPI-T2]]
+
 Reads a value from the game's T2 database by key.
 
 ## Syntax

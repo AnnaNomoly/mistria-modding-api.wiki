@@ -1,5 +1,7 @@
 # API: MMAPI::Engine::StopSoundEffect
 
+Namespace: [[MMAPI::Engine|API-MMAPI-Engine]]
+
 Stops a currently playing game sound effect by asset name.
 
 ## Syntax

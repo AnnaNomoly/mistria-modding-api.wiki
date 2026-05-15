@@ -1,5 +1,7 @@
 # API: MMAPI::Input::Hooks::BeforeCheckValue
 
+Namespace: [[MMAPI::Input|API-MMAPI-Input]]
+
 Registers a callback that runs before the game's `check_value` script. The callback can remap the input ID before the game evaluates it, useful for implementing confusion effects, dynamic input rebinds, or accessibility remappings.
 
 ## Syntax

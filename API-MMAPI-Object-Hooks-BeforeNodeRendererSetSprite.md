@@ -1,5 +1,7 @@
 # API: MMAPI::Object::Hooks::BeforeNodeRendererSetSprite
 
+Namespace: [[MMAPI::Object|API-MMAPI-Object]]
+
 Registers a callback that runs before an `obj_node_renderer` instance changes its sprite, fires every time a crop/forage/flower node (and similar node-rendered objects) wants to transition to a new sprite (e.g. growth stage advance, harvest, day rollover). Use `ctx.GetSelf()` for the renderer instance (read `MMAPI::Object::GetNode(self)` for the underlying node data, prototype, day_count, regrow_cycle, etc.), `ctx.GetSpriteAsset()` for the sprite the game is about to switch to, `ctx.SetSpriteAsset(...)` to substitute a different sprite (e.g. an overlay variant), and `ctx.Cancel()` to keep the previous sprite.
 
 ## Syntax

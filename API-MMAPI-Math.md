@@ -16,5 +16,5 @@ This namespace does not expose `Enable()`. Use it after `MMAPI::Initialize` when
 
 ### Functions
 
-- `MMAPI::Math::GetDistance`
+- [[MMAPI::Math::GetDistance|API-MMAPI-Math-GetDistance]]
 

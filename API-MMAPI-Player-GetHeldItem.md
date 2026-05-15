@@ -1,5 +1,7 @@
 # API: MMAPI::Player::GetHeldItem
 
+Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+
 Returns Ari's currently held item.
 
 ## Syntax

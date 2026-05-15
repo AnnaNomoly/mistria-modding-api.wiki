@@ -1,5 +1,7 @@
 # API: MMAPI::Dungeon::Enable
 
+Namespace: [[MMAPI::Dungeon|API-MMAPI-Dungeon]]
+
 Activates Dungeon utility functions that directly call game scripts. Installs the `on_room_start` hook so MMAPI can resolve the live DungeonRunner for dungeon helpers, and tracks the game's dungeon-room check for [[IsDungeonRoom|API-MMAPI-Dungeon-IsDungeonRoom]]. Cached Dungeon state is cleared when the game returns to the title screen.
 
 ## Syntax

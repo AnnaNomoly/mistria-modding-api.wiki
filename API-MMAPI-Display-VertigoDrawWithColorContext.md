@@ -1,5 +1,7 @@
 # API: MMAPI::Display::VertigoDrawWithColorContext
 
+Namespace: [[MMAPI::Display|API-MMAPI-Display]]
+
 Context passed to [[MMAPI::Display::Hooks::BeforeVertigoDrawWithColor|API-MMAPI-Display-Hooks-BeforeVertigoDrawWithColor]].
 
 ## Header

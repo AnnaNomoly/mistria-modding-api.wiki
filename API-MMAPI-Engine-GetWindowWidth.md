@@ -1,5 +1,7 @@
 # API: MMAPI::Engine::GetWindowWidth
 
+Namespace: [[MMAPI::Engine|API-MMAPI-Engine]]
+
 Returns the current width of the game window in pixels.
 
 ## Syntax

@@ -1,5 +1,7 @@
 # API: MMAPI::Log::Trace
 
+Namespace: [[MMAPI::Log|API-MMAPI-Log]]
+
 Writes a Trace-level message.
 
 ## Syntax

@@ -1,5 +1,7 @@
 # API: MMAPI::Player::Hooks::BeforeStaminaChange
 
+Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+
 Registers a callback that runs before the game applies a stamina delta to Ari.
 
 ## Syntax

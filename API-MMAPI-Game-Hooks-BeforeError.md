@@ -1,5 +1,7 @@
 # API: MMAPI::Game::Hooks::BeforeError
 
+Namespace: [[MMAPI::Game|API-MMAPI-Game]]
+
 Registers a callback that runs before the game's `error` script. Read `ctx.GetMessage()` to inspect the error message; call `ctx.Cancel()` to swallow it (the original error script won't run for this fire). Use sparingly, silencing legitimate game errors masks bugs.
 
 ## Syntax

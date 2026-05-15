@@ -1,5 +1,7 @@
 # API: MMAPI::Player::Hooks::AfterHeldItem
 
+Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+
 Registers a callback that runs after the game's `held_item@Ari@Ari` script, fired whenever the game queries Ari's currently held item. Push-style counterpart to the pull-style `MMAPI::Player::GetHeldItem`; useful for caching the held item id at firing time.
 
 ## Syntax

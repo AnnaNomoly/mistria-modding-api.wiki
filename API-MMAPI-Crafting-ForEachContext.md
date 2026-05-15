@@ -1,5 +1,7 @@
 # API: MMAPI::Crafting::ForEachContext
 
+Namespace: [[MMAPI::Crafting|API-MMAPI-Crafting]]
+
 Iterates every value in `MMAPI::Crafting::Context`.
 
 ## Syntax

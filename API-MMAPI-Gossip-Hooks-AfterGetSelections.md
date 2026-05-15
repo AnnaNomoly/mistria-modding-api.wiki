@@ -1,5 +1,7 @@
 # API: MMAPI::Gossip::Hooks::AfterGetSelections
 
+Namespace: [[MMAPI::Gossip|API-MMAPI-Gossip]]
+
 Registers a callback that runs after the game's `get_gossip_selections` script. Read `ctx.GetSelections()` to inspect the selections array, `ctx.Count()` for its size, and call `ctx.Clear()` to suppress gossip for this fire (the game falls through to play the "no_gossip" conversation, which mods can intercept via `Text::Hooks::BeforePlayConversation`).
 
 ## Syntax

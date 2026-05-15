@@ -1,5 +1,7 @@
 # API: MMAPI::Bug::BugSpawnContext
 
+Namespace: [[MMAPI::Bug|API-MMAPI-Bug]]
+
 Context passed to [[MMAPI::Bug::Hooks::AfterBugSpawn|API-MMAPI-Bug-Hooks-AfterBugSpawn]].
 
 ## Header

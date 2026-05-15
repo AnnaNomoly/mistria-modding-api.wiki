@@ -1,5 +1,7 @@
 # API: MMAPI::Bark::Emit
 
+Namespace: [[MMAPI::Bark|API-MMAPI-Bark]]
+
 Emits a bark (voiced dialogue bubble) over Ari with the given icon. MMAPI resolves the BarkEmitter Self and the `obj_ari` instance, so callers do not need to pass Self/Other.
 
 ## Syntax

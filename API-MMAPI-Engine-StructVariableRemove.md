@@ -1,5 +1,7 @@
 # API: MMAPI::Engine::StructVariableRemove
 
+Namespace: [[MMAPI::Engine|API-MMAPI-Engine]]
+
 Removes a named member from a GML struct.
 
 ## Syntax

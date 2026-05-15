@@ -1,5 +1,7 @@
 # API: MMAPI::Player::FaceDirContext
 
+Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+
 Context passed to [[MMAPI::Player::Hooks::BeforeFaceDir|API-MMAPI-Player-Hooks-BeforeFaceDir]].
 
 ## Header

@@ -1,5 +1,7 @@
 # API: MMAPI::NPC::GetLovedGifts
 
+Namespace: [[MMAPI::NPC|API-MMAPI-NPC]]
+
 Gets the item IDs this NPC loves as gifts.
 
 ## Syntax

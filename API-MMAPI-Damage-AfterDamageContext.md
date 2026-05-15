@@ -1,5 +1,7 @@
 # API: MMAPI::Damage::AfterDamageContext
 
+Namespace: [[MMAPI::Damage|API-MMAPI-Damage]]
+
 Context passed to [[MMAPI::Damage::Hooks::AfterDamage|API-MMAPI-Damage-Hooks-AfterDamage]].
 
 ## Header

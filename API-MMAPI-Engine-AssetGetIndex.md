@@ -1,5 +1,7 @@
 # API: MMAPI::Engine::AssetGetIndex
 
+Namespace: [[MMAPI::Engine|API-MMAPI-Engine]]
+
 Gets a GML asset index by asset name.
 
 ## Syntax

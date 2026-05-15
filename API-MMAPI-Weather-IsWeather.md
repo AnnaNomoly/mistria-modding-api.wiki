@@ -1,5 +1,7 @@
 # API: MMAPI::Weather::IsWeather
 
+Namespace: [[MMAPI::Weather|API-MMAPI-Weather]]
+
 Returns whether the current weather matches the requested weather type.
 
 ## Syntax

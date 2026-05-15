@@ -1,5 +1,7 @@
 # API: MMAPI::Player::ModifyMaxHealth
 
+Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+
 Adjusts Ari's maximum health by the given signed amount.
 
 ## Syntax

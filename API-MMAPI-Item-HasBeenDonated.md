@@ -1,5 +1,7 @@
 # API: MMAPI::Item::HasBeenDonated
 
+Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+
 Checks whether an item has been donated to the museum.
 
 ## Syntax

@@ -1,5 +1,7 @@
 # API: MMAPI::Player::ModifyMana
 
+Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+
 Adjusts Ari's current mana.
 
 ## Syntax

@@ -1,5 +1,7 @@
 # API: MMAPI::Item::SetBinValue
 
+Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+
 Sets an item's shipping bin gold value.
 
 ## Syntax

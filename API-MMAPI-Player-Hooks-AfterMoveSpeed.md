@@ -1,5 +1,7 @@
 # API: MMAPI::Player::Hooks::AfterMoveSpeed
 
+Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+
 Registers a callback that runs after the game calculates Ari's movement speed and lets your mod adjust the result.
 
 ## Syntax

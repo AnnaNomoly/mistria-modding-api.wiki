@@ -1,5 +1,7 @@
 # API: MMAPI::Text::AfterLocalizedStringContext
 
+Namespace: [[MMAPI::Text|API-MMAPI-Text]]
+
 Context passed to [[MMAPI::Text::Hooks::AfterLocalizedString|API-MMAPI-Text-Hooks-AfterLocalizedString]].
 
 ## Header

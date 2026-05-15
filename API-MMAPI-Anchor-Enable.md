@@ -1,5 +1,7 @@
 # API: MMAPI::Anchor::Enable
 
+Namespace: [[MMAPI::Anchor|API-MMAPI-Anchor]]
+
 Activates Anchor hooks. Installs the Anchor `on_begin_step` script hook so registered callbacks run before the game's per-frame physics tick.
 
 ## Syntax

@@ -1,5 +1,7 @@
 # API: MMAPI::Crafting::TryContextFromInternalName
 
+Namespace: [[MMAPI::Crafting|API-MMAPI-Crafting]]
+
 Resolves a crafting context from the game's internal recipe context name.
 
 ## Syntax

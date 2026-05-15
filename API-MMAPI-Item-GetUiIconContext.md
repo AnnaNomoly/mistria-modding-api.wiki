@@ -1,5 +1,7 @@
 # API: MMAPI::Item::GetUiIconContext
 
+Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+
 Context passed to [[MMAPI::Item::Hooks::AfterGetUiIcon|API-MMAPI-Item-Hooks-AfterGetUiIcon]].
 
 ## Header

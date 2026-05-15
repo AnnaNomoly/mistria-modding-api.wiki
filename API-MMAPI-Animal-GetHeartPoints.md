@@ -1,5 +1,7 @@
 # API: MMAPI::Animal::GetHeartPoints
 
+Namespace: [[MMAPI::Animal|API-MMAPI-Animal]]
+
 Returns an animal's current heart points.
 
 ## Syntax

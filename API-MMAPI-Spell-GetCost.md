@@ -1,5 +1,7 @@
 # API: MMAPI::Spell::GetCost
 
+Namespace: [[MMAPI::Spell|API-MMAPI-Spell]]
+
 Gets the mana cost for a spell.
 
 ## Syntax

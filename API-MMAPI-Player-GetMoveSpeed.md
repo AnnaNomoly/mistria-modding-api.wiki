@@ -1,5 +1,7 @@
 # API: MMAPI::Player::GetMoveSpeed
 
+Namespace: [[MMAPI::Player|API-MMAPI-Player]]
+
 Returns Ari's current movement speed.
 
 ## Syntax

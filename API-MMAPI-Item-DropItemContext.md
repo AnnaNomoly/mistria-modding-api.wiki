@@ -1,5 +1,7 @@
 # API: MMAPI::Item::DropItemContext
 
+Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+
 Context passed to [[MMAPI::Item::Hooks::BeforeDropItem|API-MMAPI-Item-Hooks-BeforeDropItem]].
 
 ## Header

@@ -1,5 +1,7 @@
 # API: MMAPI::Game::CreateNotification
 
+Namespace: [[MMAPI::Game|API-MMAPI-Game]]
+
 Displays a localized notification popup.
 
 ## Syntax

@@ -1,5 +1,7 @@
 # API: MMAPI::Item::HasTag
 
+Namespace: [[MMAPI::Item|API-MMAPI-Item]]
+
 Returns true if an item has the given tag.
 
 ## Syntax

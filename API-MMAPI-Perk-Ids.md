@@ -1,5 +1,7 @@
 # API: MMAPI::Perk::Ids
 
+Namespace: [[MMAPI::Perk|API-MMAPI-Perk]]
+
 Represents the known Fields of Mistria perks that can be passed to MMAPI perk APIs.
 
 The enum values match the ordered `__perk__` array in the game data.

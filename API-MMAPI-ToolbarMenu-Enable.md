@@ -1,5 +1,7 @@
 # API: MMAPI::ToolbarMenu::Enable
 
+Namespace: [[MMAPI::ToolbarMenu|API-MMAPI-ToolbarMenu]]
+
 Activates ToolbarMenu utility functions. Installs the `update@ToolbarMenu@ToolbarMenu` hook so MMAPI can resolve the live ToolbarMenu while the HUD is active, then clears that cached menu when the game returns to the title screen.
 
 ## Syntax

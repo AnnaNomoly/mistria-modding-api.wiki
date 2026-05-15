@@ -1,5 +1,7 @@
 # API: MMAPI::StatusEffect::Hooks::BeforeRegisterStatusEffect
 
+Namespace: [[MMAPI::StatusEffect|API-MMAPI-StatusEffect]]
+
 Registers a callback that runs before the game registers a status effect on Ari.
 
 ## Syntax

@@ -1,5 +1,7 @@
 # API: MMAPI::Location::Hooks::BeforeGoToRoom
 
+Namespace: [[MMAPI::Location|API-MMAPI-Location]]
+
 Registers a callback that runs before the game's `goto_gm_room` script. Use this to inspect the originally-intended destination and optionally redirect the transition to a different GM room.
 
 ## Syntax

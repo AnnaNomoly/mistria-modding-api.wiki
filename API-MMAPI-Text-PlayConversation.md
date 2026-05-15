@@ -1,5 +1,7 @@
 # API: MMAPI::Text::PlayConversation
 
+Namespace: [[MMAPI::Text|API-MMAPI-Text]]
+
 Plays a conversation by localization key. MMAPI uses Ari's live game context, so callers do not need to pass Self/Other.
 
 ## Syntax

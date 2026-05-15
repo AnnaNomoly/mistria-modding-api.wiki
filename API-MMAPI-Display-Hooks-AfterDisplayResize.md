@@ -1,5 +1,7 @@
 # API: MMAPI::Display::Hooks::AfterDisplayResize
 
+Namespace: [[MMAPI::Display|API-MMAPI-Display]]
+
 Registers a callback that runs after the game's `resize_amount@Display@Display` script. Use this to refresh any cached UI layout that depends on the window dimensions.
 
 ## Syntax

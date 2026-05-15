@@ -1,5 +1,7 @@
 # API: MMAPI::Animal::SetHasEaten
 
+Namespace: [[MMAPI::Animal|API-MMAPI-Animal]]
+
 Sets whether an animal has eaten today.
 
 ## Syntax

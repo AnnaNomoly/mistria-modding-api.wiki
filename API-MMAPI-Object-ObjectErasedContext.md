@@ -1,5 +1,7 @@
 # API: MMAPI::Object::ObjectErasedContext
 
+Namespace: [[MMAPI::Object|API-MMAPI-Object]]
+
 Context passed to [[MMAPI::Object::Hooks::AfterObjectErased|API-MMAPI-Object-Hooks-AfterObjectErased]].
 
 ## Header

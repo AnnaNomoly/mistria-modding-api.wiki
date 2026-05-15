@@ -1,5 +1,7 @@
 # API: MMAPI::Game::Hooks::BeforeNewDay
 
+Namespace: [[MMAPI::Game|API-MMAPI-Game]]
+
 Registers a callback that runs before the game's on_new_day script.
 
 ## Syntax

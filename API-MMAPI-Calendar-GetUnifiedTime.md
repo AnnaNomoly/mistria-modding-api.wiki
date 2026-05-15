@@ -1,5 +1,7 @@
 # API: MMAPI::Calendar::GetUnifiedTime
 
+Namespace: [[MMAPI::Calendar|API-MMAPI-Calendar]]
+
 Gets the current unified game time from the Calendar script context.
 
 Unified time is the game timestamp used by systems such as status effect start and finish values.

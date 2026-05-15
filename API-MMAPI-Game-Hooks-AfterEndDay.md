@@ -1,5 +1,7 @@
 # API: MMAPI::Game::Hooks::AfterEndDay
 
+Namespace: [[MMAPI::Game|API-MMAPI-Game]]
+
 Registers a callback that runs after the game's end_day script.
 
 ## Syntax

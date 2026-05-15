@@ -1,5 +1,7 @@
 # API: MMAPI::Animal::Hooks::AfterPutDown
 
+Namespace: [[MMAPI::Animal|API-MMAPI-Animal]]
+
 Registers a callback that runs after the player puts an animal down.
 
 ## Syntax

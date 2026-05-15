@@ -1,5 +1,7 @@
 # API: MMAPI::VitalsMenu::SetHealth
 
+Namespace: [[MMAPI::VitalsMenu|API-MMAPI-VitalsMenu]]
+
 Updates the HUD health bar's displayed current-value fill. **Does not modify Ari's actual health.** Only the rendered bar changes.
 
 MMAPI uses the live VitalsMenu observed by [[MMAPI::VitalsMenu::Enable|API-MMAPI-VitalsMenu-Enable]], so callers do not need to pass Self/Other.

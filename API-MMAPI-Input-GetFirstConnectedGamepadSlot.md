@@ -1,5 +1,7 @@
 # API: MMAPI::Input::GetFirstConnectedGamepadSlot
 
+Namespace: [[MMAPI::Input|API-MMAPI-Input]]
+
 Returns the first connected gamepad slot.
 
 ## Syntax
