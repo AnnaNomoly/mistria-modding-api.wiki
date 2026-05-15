@@ -51,6 +51,8 @@ enum class Ids : int
 
 ## Usage
 
+> Enum: [[MMAPI::Monster::Ids|API-MMAPI-Monster-Ids]]
+
 ```cpp
 MMAPI::Monster::SpawnMonster(Self, Other, 200, 160, MMAPI::Monster::Ids::BatBlue);
 ```

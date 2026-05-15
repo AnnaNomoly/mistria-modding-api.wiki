@@ -6,6 +6,8 @@ Sets an NPC's heart points.
 
 ## Syntax
 
+> Enum: [[MMAPI::NPC::Ids|API-MMAPI-NPC-Ids]]
+
 ```cpp
 void SetHeartPoints(
     MMAPI::NPC::Ids npc,
@@ -24,6 +26,8 @@ The NPC to modify.
 The heart point value to assign.
 
 ## Usage
+
+> Enum: [[MMAPI::NPC::Ids|API-MMAPI-NPC-Ids]]
 
 ```cpp
 MMAPI::NPC::SetHeartPoints(MMAPI::NPC::Ids::Celine, 250);

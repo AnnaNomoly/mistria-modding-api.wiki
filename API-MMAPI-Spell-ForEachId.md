@@ -18,6 +18,8 @@ void ForEachId(Fn fn);
 
 ## Usage
 
+> Enum: [[MMAPI::Spell::Ids|API-MMAPI-Spell-Ids]]
+
 ```cpp
 MMAPI::Spell::ForEachId([](MMAPI::Spell::Ids spell)
 {

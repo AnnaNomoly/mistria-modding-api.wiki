@@ -29,6 +29,8 @@ constexpr bool HasSink(Sinks all, Sinks one) noexcept;
 
 ## Usage
 
+> Enum: [[MMAPI::Log::Sinks|API-MMAPI-Log-Sinks]]
+
 ```cpp
 MMAPI::Log::SetSinks(MMAPI::Log::Sinks::Console | MMAPI::Log::Sinks::File);
 

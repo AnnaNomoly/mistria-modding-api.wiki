@@ -35,6 +35,8 @@ Reading from the context does not rewrite the game's original arguments. Only va
 
 ## Usage
 
+> Enum: [[MMAPI::StatusEffect::Ids|API-MMAPI-StatusEffect-Ids]]
+
 ```cpp
 void HandleRegisterStatusEffect(MMAPI::StatusEffect::RegisterStatusEffectContext& ctx)
 {

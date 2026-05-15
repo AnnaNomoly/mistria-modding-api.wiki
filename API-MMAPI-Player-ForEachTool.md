@@ -19,6 +19,8 @@ A callable invoked as `fn(tool)` for each `Tool` value.
 
 ## Usage
 
+> Enum: [[MMAPI::Player::Tool|API-MMAPI-Player-Tool]]
+
 ```cpp
 MMAPI::Player::ForEachTool([](MMAPI::Player::Tool tool)
 {

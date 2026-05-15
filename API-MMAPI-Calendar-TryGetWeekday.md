@@ -6,6 +6,8 @@ Gets the current weekday.
 
 ## Syntax
 
+> Enum: [[MMAPI::Calendar::Weekdays|API-MMAPI-Calendar-Weekdays]]
+
 ```cpp
 bool TryGetWeekday(MMAPI::Calendar::Weekdays& weekday);
 ```
@@ -17,6 +19,8 @@ bool TryGetWeekday(MMAPI::Calendar::Weekdays& weekday);
 Receives the current weekday when the call succeeds.
 
 ## Usage
+
+> Enum: [[MMAPI::Calendar::Weekdays|API-MMAPI-Calendar-Weekdays]]
 
 ```cpp
 MMAPI::Calendar::Weekdays weekday;

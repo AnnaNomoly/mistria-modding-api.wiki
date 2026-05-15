@@ -6,6 +6,8 @@ Returns whether an NPC can currently receive a gift today.
 
 ## Syntax
 
+> Enum: [[MMAPI::NPC::Ids|API-MMAPI-NPC-Ids]]
+
 ```cpp
 bool IsGiftable(MMAPI::NPC::Ids npc);
 ```
@@ -17,6 +19,8 @@ bool IsGiftable(MMAPI::NPC::Ids npc);
 The NPC to check.
 
 ## Usage
+
+> Enum: [[MMAPI::NPC::Ids|API-MMAPI-NPC-Ids]]
 
 ```cpp
 if (MMAPI::NPC::IsGiftable(MMAPI::NPC::Ids::Adeline))

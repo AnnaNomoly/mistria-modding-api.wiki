@@ -14,6 +14,8 @@ void DumpDependencyGraphFlat();
 
 Use this when you want to see each caller and the MMAPI namespaces it enabled directly.
 
+> Enums: [[MMAPI::Log::Level|API-MMAPI-Log-Level]], [[MMAPI::Log::Sinks|API-MMAPI-Log-Sinks]]
+
 ```cpp
 MMAPI::Log::SetLevel(MMAPI::Log::Level::Trace);
 MMAPI::Log::SetSinks(MMAPI::Log::Sinks::Console | MMAPI::Log::Sinks::File);

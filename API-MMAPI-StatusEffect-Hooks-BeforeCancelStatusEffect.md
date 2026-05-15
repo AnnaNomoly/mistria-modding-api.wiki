@@ -28,6 +28,8 @@ The callback receives [[MMAPI::StatusEffect::CancelStatusEffectContext|API-MMAPI
 
 ## Usage
 
+> Enum: [[MMAPI::StatusEffect::Ids|API-MMAPI-StatusEffect-Ids]]
+
 ```cpp
 void HandleCancelStatusEffect(MMAPI::StatusEffect::CancelStatusEffectContext& ctx)
 {

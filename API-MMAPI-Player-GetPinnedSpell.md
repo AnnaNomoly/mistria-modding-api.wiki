@@ -6,6 +6,8 @@ Gets Ari's currently pinned spell.
 
 ## Syntax
 
+> Enum: [[MMAPI::Spell::Ids|API-MMAPI-Spell-Ids]]
+
 ```cpp
 std::optional<MMAPI::Spell::Ids> GetPinnedSpell();
 ```

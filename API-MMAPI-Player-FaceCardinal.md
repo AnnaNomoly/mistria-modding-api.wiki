@@ -6,6 +6,8 @@ Sets both Ari's cardinal direction and visual facing direction.
 
 ## Syntax
 
+> Enum: [[MMAPI::Player::Cardinal|API-MMAPI-Player-Cardinal]]
+
 ```cpp
 void FaceCardinal(MMAPI::Player::Cardinal cardinal);
 ```
@@ -17,6 +19,8 @@ void FaceCardinal(MMAPI::Player::Cardinal cardinal);
 The cardinal direction Ari should face.
 
 ## Usage
+
+> Enum: [[MMAPI::Player::Cardinal|API-MMAPI-Player-Cardinal]]
 
 ```cpp
 MMAPI::Player::FaceCardinal(MMAPI::Player::Cardinal::North);

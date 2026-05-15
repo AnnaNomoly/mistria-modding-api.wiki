@@ -23,6 +23,8 @@ enum class Cat : int
 
 ## Usage
 
+> Enum: [[MMAPI::Monster::States::Cat|API-MMAPI-Monster-States-Cat]]
+
 ```cpp
 if (MMAPI::Monster::IsInState(monster, MMAPI::Monster::States::Cat::Petrified))
 {

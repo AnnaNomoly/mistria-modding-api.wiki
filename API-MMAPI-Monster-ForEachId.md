@@ -18,6 +18,8 @@ void ForEachId(Fn fn);
 
 ## Usage
 
+> Enum: [[MMAPI::Monster::Ids|API-MMAPI-Monster-Ids]]
+
 ```cpp
 MMAPI::Monster::ForEachId([](MMAPI::Monster::Ids monster)
 {

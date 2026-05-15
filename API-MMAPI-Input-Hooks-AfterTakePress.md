@@ -29,6 +29,8 @@ The callback receives [[MMAPI::Input::TakePressContext|API-MMAPI-Input-TakePress
 
 ## Usage
 
+> Enum: [[MMAPI::Input::Actions|API-MMAPI-Input-Actions]]
+
 ```cpp
 void HandleTakePress(MMAPI::Input::TakePressContext& ctx)
 {

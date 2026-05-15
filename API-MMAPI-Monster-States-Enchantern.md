@@ -22,6 +22,8 @@ enum class Enchantern : int
 
 ## Usage
 
+> Enum: [[MMAPI::Monster::States::Enchantern|API-MMAPI-Monster-States-Enchantern]]
+
 ```cpp
 if (MMAPI::Monster::IsInState(monster, MMAPI::Monster::States::Enchantern::Charge))
 {

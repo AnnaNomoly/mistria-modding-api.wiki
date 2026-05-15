@@ -6,6 +6,8 @@ Checks whether Ari has a perk active.
 
 ## Syntax
 
+> Enum: [[MMAPI::Perk::Ids|API-MMAPI-Perk-Ids]]
+
 ```cpp
 bool IsActive(MMAPI::Perk::Ids perk);
 ```
@@ -19,6 +21,8 @@ The perk to check. Use one of the values from `MMAPI::Perk::Ids`.
 ## Usage
 
 Use the `MMAPI::Perk::Ids` enum instead of passing a raw perk ID.
+
+> Enum: [[MMAPI::Perk::Ids|API-MMAPI-Perk-Ids]]
 
 ```cpp
 if (MMAPI::Perk::IsActive(MMAPI::Perk::Ids::Refreshing))

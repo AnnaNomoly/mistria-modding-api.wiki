@@ -18,6 +18,8 @@ void ForEachId(Fn fn);
 
 ## Usage
 
+> Enum: [[MMAPI::StatusEffect::Ids|API-MMAPI-StatusEffect-Ids]]
+
 ```cpp
 MMAPI::StatusEffect::ForEachId([](MMAPI::StatusEffect::Ids status)
 {

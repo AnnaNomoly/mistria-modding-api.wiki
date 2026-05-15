@@ -18,6 +18,8 @@ void ForEachState(Fn fn);
 
 ## Usage
 
+> Enum: [[MMAPI::Player::States|API-MMAPI-Player-States]]
+
 ```cpp
 MMAPI::Player::ForEachState([](MMAPI::Player::States state)
 {

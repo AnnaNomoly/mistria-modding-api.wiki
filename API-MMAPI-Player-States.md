@@ -40,6 +40,8 @@ enum class States : int
 
 ## Usage
 
+> Enum: [[MMAPI::Player::States|API-MMAPI-Player-States]]
+
 ```cpp
 bool using_item = MMAPI::Player::IsInState(MMAPI::Player::States::HoldToUse);
 ```

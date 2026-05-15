@@ -6,6 +6,8 @@ Gets Ari's current player state.
 
 ## Syntax
 
+> Enum: [[MMAPI::Player::States|API-MMAPI-Player-States]]
+
 ```cpp
 bool TryGetState(MMAPI::Player::States& state);
 ```
@@ -16,6 +18,8 @@ bool TryGetState(MMAPI::Player::States& state);
 : Receives Ari's current player state when the function returns `true`.
 
 ## Usage
+
+> Enum: [[MMAPI::Player::States|API-MMAPI-Player-States]]
 
 ```cpp
 MMAPI::Player::States state;

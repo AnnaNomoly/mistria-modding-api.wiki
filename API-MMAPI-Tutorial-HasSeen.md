@@ -6,6 +6,8 @@ Returns whether Ari has already seen a tutorial.
 
 ## Syntax
 
+> Enum: [[MMAPI::Tutorial::Ids|API-MMAPI-Tutorial-Ids]]
+
 ```cpp
 bool HasSeen(MMAPI::Tutorial::Ids tutorial);
 ```
@@ -17,6 +19,8 @@ bool HasSeen(MMAPI::Tutorial::Ids tutorial);
 The tutorial to check.
 
 ## Usage
+
+> Enum: [[MMAPI::Tutorial::Ids|API-MMAPI-Tutorial-Ids]]
 
 ```cpp
 if (!MMAPI::Tutorial::HasSeen(MMAPI::Tutorial::Ids::Fishing))

@@ -181,6 +181,8 @@ enum class Ids : int
 
 Pass an `Ids` value to perk APIs instead of using the internal numeric ID directly.
 
+> Enum: [[MMAPI::Perk::Ids|API-MMAPI-Perk-Ids]]
+
 ```cpp
 bool active = MMAPI::Perk::IsActive(MMAPI::Perk::Ids::GuardiansShield);
 ```

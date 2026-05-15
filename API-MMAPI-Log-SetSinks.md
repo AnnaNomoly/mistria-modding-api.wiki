@@ -6,6 +6,8 @@ Sets the active log destinations.
 
 ## Syntax
 
+> Enum: [[MMAPI::Log::Sinks|API-MMAPI-Log-Sinks]]
+
 ```cpp
 void SetSinks(MMAPI::Log::Sinks sinks) noexcept;
 ```
@@ -16,6 +18,8 @@ void SetSinks(MMAPI::Log::Sinks sinks) noexcept;
 : The sink bitmask to use for future log messages.
 
 ## Usage
+
+> Enum: [[MMAPI::Log::Sinks|API-MMAPI-Log-Sinks]]
 
 ```cpp
 MMAPI::Log::SetSinks(MMAPI::Log::Sinks::Console | MMAPI::Log::Sinks::File);

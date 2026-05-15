@@ -22,6 +22,8 @@ enum class Bat : int
 
 ## Usage
 
+> Enum: [[MMAPI::Monster::States::Bat|API-MMAPI-Monster-States-Bat]]
+
 ```cpp
 if (MMAPI::Monster::IsInState(monster, MMAPI::Monster::States::Bat::Attack))
 {

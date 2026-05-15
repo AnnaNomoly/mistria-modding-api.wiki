@@ -18,6 +18,8 @@ void ForEachContext(Fn fn);
 
 ## Usage
 
+> Enum: [[MMAPI::Crafting::Context|API-MMAPI-Crafting-Context]]
+
 ```cpp
 MMAPI::Crafting::ForEachContext([](MMAPI::Crafting::Context context) {
     // Build a config entry, lookup table, or UI option for each recipe context.

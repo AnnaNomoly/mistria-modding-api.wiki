@@ -33,6 +33,8 @@ void Initialize(
 
 ## Usage
 
+> Enums: [[MMAPI::Log::Sinks|API-MMAPI-Log-Sinks]], [[MMAPI::Log::Level|API-MMAPI-Log-Level]]
+
 ```cpp
 static YYTK::YYTKInterface* g_ModuleInterface = nullptr;
 

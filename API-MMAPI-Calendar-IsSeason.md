@@ -6,6 +6,8 @@ Returns whether the current season matches a specific season.
 
 ## Syntax
 
+> Enum: [[MMAPI::Calendar::Seasons|API-MMAPI-Calendar-Seasons]]
+
 ```cpp
 bool IsSeason(MMAPI::Calendar::Seasons season);
 ```
@@ -17,6 +19,8 @@ bool IsSeason(MMAPI::Calendar::Seasons season);
 The season to compare against.
 
 ## Usage
+
+> Enum: [[MMAPI::Calendar::Seasons|API-MMAPI-Calendar-Seasons]]
 
 ```cpp
 if (MMAPI::Calendar::IsSeason(MMAPI::Calendar::Seasons::Fall))

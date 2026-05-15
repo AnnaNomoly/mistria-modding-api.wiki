@@ -17,6 +17,8 @@ void SetFilePath(std::filesystem::path path);
 
 ## Usage
 
+> Enum: [[MMAPI::Log::Sinks|API-MMAPI-Log-Sinks]]
+
 ```cpp
 MMAPI::Log::SetFilePath(ModulePath.parent_path() / "logs" / "MyMod-MMAPI.log");
 MMAPI::Log::SetSinks(MMAPI::Log::Sinks::Console | MMAPI::Log::Sinks::File);

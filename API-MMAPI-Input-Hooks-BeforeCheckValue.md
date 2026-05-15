@@ -28,6 +28,8 @@ The callback receives [[MMAPI::Input::CheckValueContext|API-MMAPI-Input-CheckVal
 
 ## Usage
 
+> Enum: [[MMAPI::Input::Actions|API-MMAPI-Input-Actions]]
+
 ```cpp
 void HandleCheckValue(MMAPI::Input::CheckValueContext& ctx)
 {

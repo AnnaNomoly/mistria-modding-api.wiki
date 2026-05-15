@@ -6,11 +6,15 @@ Returns the current log sink bitmask.
 
 ## Syntax
 
+> Enum: [[MMAPI::Log::Sinks|API-MMAPI-Log-Sinks]]
+
 ```cpp
 MMAPI::Log::Sinks GetSinks() noexcept;
 ```
 
 ## Usage
+
+> Enum: [[MMAPI::Log::Sinks|API-MMAPI-Log-Sinks]]
 
 ```cpp
 if (MMAPI::Log::HasSink(MMAPI::Log::GetSinks(), MMAPI::Log::Sinks::File))

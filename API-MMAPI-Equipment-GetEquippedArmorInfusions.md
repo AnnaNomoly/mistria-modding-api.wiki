@@ -6,11 +6,15 @@ Counts infusions found on Ari's equipped armor.
 
 ## Syntax
 
+> Enum: [[MMAPI::Infusion::Ids|API-MMAPI-Infusion-Ids]]
+
 ```cpp
 std::map<MMAPI::Infusion::Ids, int> GetEquippedArmorInfusions();
 ```
 
 ## Usage
+
+> Enum: [[MMAPI::Infusion::Ids|API-MMAPI-Infusion-Ids]]
 
 ```cpp
 auto infusions = MMAPI::Equipment::GetEquippedArmorInfusions();

@@ -6,6 +6,8 @@ Checks whether Ari can cast a spell.
 
 ## Syntax
 
+> Enum: [[MMAPI::Spell::Ids|API-MMAPI-Spell-Ids]]
+
 ```cpp
 bool CanCast(MMAPI::Spell::Ids spell);
 ```
@@ -17,6 +19,8 @@ bool CanCast(MMAPI::Spell::Ids spell);
 The spell to check. Use one of the values from `MMAPI::Spell::Ids`.
 
 ## Usage
+
+> Enum: [[MMAPI::Spell::Ids|API-MMAPI-Spell-Ids]]
 
 ```cpp
 if (MMAPI::Spell::CanCast(MMAPI::Spell::Ids::FireBreath))

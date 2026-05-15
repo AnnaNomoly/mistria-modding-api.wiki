@@ -6,6 +6,8 @@ Adds experience to one of Ari's player skills.
 
 ## Syntax
 
+> Enum: [[MMAPI::Skill::Ids|API-MMAPI-Skill-Ids]]
+
 ```cpp
 void GainExperience(
     MMAPI::Skill::Ids skill,
@@ -26,6 +28,8 @@ The amount of experience to add.
 ## Usage
 
 Use the `MMAPI::Skill::Ids` enum instead of passing a raw skill ID.
+> Enum: [[MMAPI::Skill::Ids|API-MMAPI-Skill-Ids]]
+
 ```cpp
 MMAPI::Skill::GainExperience(
     MMAPI::Skill::Ids::Ranching,

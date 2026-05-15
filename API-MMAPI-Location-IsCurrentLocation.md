@@ -6,6 +6,8 @@ Returns whether Ari's current location matches a specific location.
 
 ## Syntax
 
+> Enum: [[MMAPI::Location::Ids|API-MMAPI-Location-Ids]]
+
 ```cpp
 bool IsCurrentLocation(MMAPI::Location::Ids location);
 ```
@@ -17,6 +19,8 @@ bool IsCurrentLocation(MMAPI::Location::Ids location);
 The location to compare against.
 
 ## Usage
+
+> Enum: [[MMAPI::Location::Ids|API-MMAPI-Location-Ids]]
 
 ```cpp
 if (MMAPI::Location::IsCurrentLocation(MMAPI::Location::Ids::Town))

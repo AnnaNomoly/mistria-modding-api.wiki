@@ -23,6 +23,8 @@ enum class Sap : int
 
 ## Usage
 
+> Enum: [[MMAPI::Monster::States::Sap|API-MMAPI-Monster-States-Sap]]
+
 ```cpp
 if (MMAPI::Monster::IsInState(monster, MMAPI::Monster::States::Sap::Splitting))
 {

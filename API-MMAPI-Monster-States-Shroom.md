@@ -26,6 +26,8 @@ enum class Shroom : int
 
 ## Usage
 
+> Enum: [[MMAPI::Monster::States::Shroom|API-MMAPI-Monster-States-Shroom]]
+
 ```cpp
 if (MMAPI::Monster::IsInState(monster, MMAPI::Monster::States::Shroom::Attack))
 {

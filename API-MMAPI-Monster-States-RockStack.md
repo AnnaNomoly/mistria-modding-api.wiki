@@ -23,6 +23,8 @@ enum class RockStack : int
 
 ## Usage
 
+> Enum: [[MMAPI::Monster::States::RockStack|API-MMAPI-Monster-States-RockStack]]
+
 ```cpp
 if (MMAPI::Monster::IsInState(monster, MMAPI::Monster::States::RockStack::Launching))
 {

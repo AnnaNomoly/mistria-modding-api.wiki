@@ -6,6 +6,8 @@ Returns the active crafting menu context while a crafting menu is open.
 
 ## Syntax
 
+> Enum: [[MMAPI::Crafting::Context|API-MMAPI-Crafting-Context]]
+
 ```cpp
 std::optional<MMAPI::Crafting::Context> TryGetCurrentContext();
 ```
@@ -15,6 +17,8 @@ std::optional<MMAPI::Crafting::Context> TryGetCurrentContext();
 The active `MMAPI::Crafting::Context`, or `std::nullopt` if no crafting menu context is currently latched.
 
 ## Usage
+
+> Enum: [[MMAPI::Crafting::Context|API-MMAPI-Crafting-Context]]
 
 ```cpp
 auto context = MMAPI::Crafting::TryGetCurrentContext();

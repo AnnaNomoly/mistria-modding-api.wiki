@@ -23,6 +23,8 @@ enum class Ids : int
 
 Pass a `Types` value to spell APIs instead of using the internal numeric ID directly.
 
+> Enum: [[MMAPI::Spell::Ids|API-MMAPI-Spell-Ids]]
+
 ```cpp
 bool can_cast = MMAPI::Spell::CanCast(MMAPI::Spell::Ids::SummonRain);
 ```

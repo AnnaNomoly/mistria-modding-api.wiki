@@ -6,6 +6,8 @@ Gets a location's internal name.
 
 ## Syntax
 
+> Enum: [[MMAPI::Location::Ids|API-MMAPI-Location-Ids]]
+
 ```cpp
 YYTK::RValue GetInternalName(MMAPI::Location::Ids location);
 ```
@@ -17,6 +19,8 @@ YYTK::RValue GetInternalName(MMAPI::Location::Ids location);
 The location to resolve.
 
 ## Usage
+
+> Enum: [[MMAPI::Location::Ids|API-MMAPI-Location-Ids]]
 
 ```cpp
 YYTK::RValue name = MMAPI::Location::GetInternalName(MMAPI::Location::Ids::Beach);

@@ -22,6 +22,8 @@ enum class Mite : int
 
 ## Usage
 
+> Enum: [[MMAPI::Monster::States::Mite|API-MMAPI-Monster-States-Mite]]
+
 ```cpp
 if (MMAPI::Monster::IsInState(monster, MMAPI::Monster::States::Mite::Flee))
 {

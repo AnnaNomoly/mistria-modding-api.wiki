@@ -29,6 +29,8 @@ The callback receives [[MMAPI::Spell::CanCastSpellContext|API-MMAPI-Spell-CanCas
 
 ## Usage
 
+> Enum: [[MMAPI::Spell::Ids|API-MMAPI-Spell-Ids]]
+
 ```cpp
 void HandleCanCastSpell(MMAPI::Spell::CanCastSpellContext& ctx)
 {

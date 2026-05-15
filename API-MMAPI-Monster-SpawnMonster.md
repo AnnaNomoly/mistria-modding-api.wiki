@@ -6,6 +6,8 @@ Spawns a monster at the given room coordinates on a dungeon floor. MMAPI uses th
 
 ## Syntax
 
+> Enum: [[MMAPI::Monster::Ids|API-MMAPI-Monster-Ids]]
+
 ```cpp
 bool SpawnMonster(int room_x, int room_y, MMAPI::Monster::Ids monster);
 ```
@@ -22,6 +24,8 @@ bool SpawnMonster(int room_x, int room_y, MMAPI::Monster::Ids monster);
 : The monster type to spawn. Use one of the values from [[MMAPI::Monster::Ids|API-MMAPI-Monster-Ids]].
 
 ## Usage
+
+> Enum: [[MMAPI::Monster::Ids|API-MMAPI-Monster-Ids]]
 
 ```cpp
 MMAPI::Monster::SpawnMonster(200, 160, MMAPI::Monster::Ids::RockclodBlue);

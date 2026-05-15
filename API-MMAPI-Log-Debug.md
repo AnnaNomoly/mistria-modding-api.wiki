@@ -21,6 +21,8 @@ void Debug(const char* format, Args... args);
 
 ## Usage
 
+> Enum: [[MMAPI::Log::Level|API-MMAPI-Log-Level]]
+
 ```cpp
 MMAPI::Log::SetLevel(MMAPI::Log::Level::Debug);
 MMAPI::Log::Debug("Loaded %d config entries", entry_count);

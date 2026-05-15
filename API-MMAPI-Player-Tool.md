@@ -25,6 +25,8 @@ inline constexpr int ToolCount = 7;
 
 Use `Tool` values with tool action contexts.
 
+> Enum: [[MMAPI::Player::Tool|API-MMAPI-Player-Tool]]
+
 ```cpp
 if (ctx.GetTool() == MMAPI::Player::Tool::PickAxe)
 {

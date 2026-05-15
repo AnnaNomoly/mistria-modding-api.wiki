@@ -28,6 +28,8 @@ The callback receives [[MMAPI::Instance::AttemptInteractContext|API-MMAPI-Instan
 
 ## Usage
 
+> Enum: [[MMAPI::Location::Ids|API-MMAPI-Location-Ids]]
+
 ```cpp
 void HandleAttemptInteract(MMAPI::Instance::AttemptInteractContext& ctx)
 {

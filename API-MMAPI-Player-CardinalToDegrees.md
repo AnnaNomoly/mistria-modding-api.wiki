@@ -6,6 +6,8 @@ Converts a cardinal direction to a GameMaker direction angle.
 
 ## Syntax
 
+> Enum: [[MMAPI::Player::Cardinal|API-MMAPI-Player-Cardinal]]
+
 ```cpp
 constexpr double CardinalToDegrees(MMAPI::Player::Cardinal cardinal);
 ```
@@ -17,6 +19,8 @@ constexpr double CardinalToDegrees(MMAPI::Player::Cardinal cardinal);
 The cardinal direction to convert.
 
 ## Usage
+
+> Enum: [[MMAPI::Player::Cardinal|API-MMAPI-Player-Cardinal]]
 
 ```cpp
 double degrees = MMAPI::Player::CardinalToDegrees(MMAPI::Player::Cardinal::West);

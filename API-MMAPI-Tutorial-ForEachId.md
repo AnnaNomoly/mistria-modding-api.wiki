@@ -18,6 +18,8 @@ void ForEachId(Fn fn);
 
 ## Usage
 
+> Enum: [[MMAPI::Tutorial::Ids|API-MMAPI-Tutorial-Ids]]
+
 ```cpp
 MMAPI::Tutorial::ForEachId([](MMAPI::Tutorial::Ids tutorial)
 {

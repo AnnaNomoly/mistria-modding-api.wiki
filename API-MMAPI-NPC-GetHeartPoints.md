@@ -6,6 +6,8 @@ Gets an NPC's heart points.
 
 ## Syntax
 
+> Enum: [[MMAPI::NPC::Ids|API-MMAPI-NPC-Ids]]
+
 ```cpp
 int GetHeartPoints(MMAPI::NPC::Ids npc);
 ```
@@ -17,6 +19,8 @@ int GetHeartPoints(MMAPI::NPC::Ids npc);
 The NPC to read.
 
 ## Usage
+
+> Enum: [[MMAPI::NPC::Ids|API-MMAPI-NPC-Ids]]
 
 ```cpp
 int hearts = MMAPI::NPC::GetHeartPoints(MMAPI::NPC::Ids::Celine);

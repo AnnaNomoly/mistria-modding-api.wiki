@@ -6,6 +6,8 @@ Resolves a monster ID from its game-internal name.
 
 ## Syntax
 
+> Enum: [[MMAPI::Monster::Ids|API-MMAPI-Monster-Ids]]
+
 ```cpp
 std::optional<MMAPI::Monster::Ids> TryFromInternalName(
     const std::string& internal_name

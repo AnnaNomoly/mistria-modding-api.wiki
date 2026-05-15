@@ -6,6 +6,8 @@ Teleports Ari to the given location at the specified coordinates.
 
 ## Syntax
 
+> Enum: [[MMAPI::Location::Ids|API-MMAPI-Location-Ids]]
+
 ```cpp
 void TeleportAri(
     MMAPI::Location::Ids location,
@@ -31,6 +33,8 @@ The Y coordinate within the target room where Ari should be placed.
 ## Usage
 
 Use the `MMAPI::Location::Ids` enum instead of passing a raw location ID.
+> Enum: [[MMAPI::Location::Ids|API-MMAPI-Location-Ids]]
+
 ```cpp
 MMAPI::Location::TeleportAri(
     MMAPI::Location::Ids::Town,

@@ -6,6 +6,8 @@ Gets the current location by looking up the player's current GM room in pre-comp
 
 ## Syntax
 
+> Enum: [[MMAPI::Location::Ids|API-MMAPI-Location-Ids]]
+
 ```cpp
 bool TryGetCurrentLocation(MMAPI::Location::Ids& location);
 ```
@@ -16,6 +18,8 @@ bool TryGetCurrentLocation(MMAPI::Location::Ids& location);
 : Receives the current location when the function returns `true`.
 
 ## Usage
+
+> Enum: [[MMAPI::Location::Ids|API-MMAPI-Location-Ids]]
 
 ```cpp
 MMAPI::Location::Ids location;

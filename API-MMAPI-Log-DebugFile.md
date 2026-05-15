@@ -21,6 +21,8 @@ void DebugFile(const char* format, Args... args);
 
 ## Usage
 
+> Enums: [[MMAPI::Log::Level|API-MMAPI-Log-Level]], [[MMAPI::Log::Sinks|API-MMAPI-Log-Sinks]]
+
 ```cpp
 MMAPI::Log::SetLevel(MMAPI::Log::Level::Debug);
 MMAPI::Log::SetSinks(MMAPI::Log::Sinks::Console | MMAPI::Log::Sinks::File);

@@ -6,6 +6,8 @@ Registers a persistent status effect on Ari.
 
 ## Syntax
 
+> Enum: [[MMAPI::StatusEffect::Ids|API-MMAPI-StatusEffect-Ids]]
+
 ```cpp
 bool RegisterPersistent(MMAPI::StatusEffect::Ids status_effect);
 ```
@@ -19,6 +21,8 @@ The status effect to register. Use one of the values from `MMAPI::StatusEffect::
 ## Usage
 
 Use this for effects that remain active until the game or mod cancels them.
+
+> Enum: [[MMAPI::StatusEffect::Ids|API-MMAPI-StatusEffect-Ids]]
 
 ```cpp
 MMAPI::StatusEffect::RegisterPersistent(MMAPI::StatusEffect::Ids::Fairy);

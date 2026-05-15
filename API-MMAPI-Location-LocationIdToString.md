@@ -6,6 +6,8 @@ Resolves a `MMAPI::Location::Ids` value to its game-internal name string by wrap
 
 ## Syntax
 
+> Enum: [[MMAPI::Location::Ids|API-MMAPI-Location-Ids]]
+
 ```cpp
 std::string LocationIdToString(MMAPI::Location::Ids location);
 ```
@@ -16,6 +18,8 @@ std::string LocationIdToString(MMAPI::Location::Ids location);
 : The location to resolve.
 
 ## Usage
+
+> Enum: [[MMAPI::Location::Ids|API-MMAPI-Location-Ids]]
 
 ```cpp
 std::string name = MMAPI::Location::LocationIdToString(MMAPI::Location::Ids::Bathhouse);

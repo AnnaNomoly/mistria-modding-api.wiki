@@ -44,6 +44,8 @@ inline constexpr int IdCount = 26;
 
 Pass an `Ids` value to tutorial APIs instead of using the internal numeric ID directly.
 
+> Enum: [[MMAPI::Tutorial::Ids|API-MMAPI-Tutorial-Ids]]
+
 ```cpp
 MMAPI::Tutorial::Spawn(MMAPI::Tutorial::Ids::Fishing);
 ```

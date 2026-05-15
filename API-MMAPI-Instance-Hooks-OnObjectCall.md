@@ -6,6 +6,8 @@ Registers a callback that fires once per active-game tick for instances of the g
 
 ## Syntax
 
+> Enum: [[MMAPI::Instance::Objects|API-MMAPI-Instance-Objects]]
+
 ```cpp
 MMAPI::Status OnObjectCall(
     MMAPI::Instance::Objects object,
@@ -27,6 +29,8 @@ MMAPI::Status OnObjectCall(
 : A function called with the live instance on each active-game tick. MMAPI skips paused-game ticks automatically. The callback starts after [[MMAPI::Game::Hooks::AfterGameActive|API-MMAPI-Game-Hooks-AfterGameActive]] has fired for the current session.
 
 ## Usage
+
+> Enum: [[MMAPI::Instance::Objects|API-MMAPI-Instance-Objects]]
 
 ```cpp
 void HandleAri(YYTK::CInstance* self)

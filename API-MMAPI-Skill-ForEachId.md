@@ -18,6 +18,8 @@ void ForEachId(Fn fn);
 
 ## Usage
 
+> Enum: [[MMAPI::Skill::Ids|API-MMAPI-Skill-Ids]]
+
 ```cpp
 MMAPI::Skill::ForEachId([](MMAPI::Skill::Ids skill)
 {

@@ -18,6 +18,8 @@ void ForEachWeekday(Fn fn);
 
 ## Usage
 
+> Enum: [[MMAPI::Calendar::Weekdays|API-MMAPI-Calendar-Weekdays]]
+
 ```cpp
 MMAPI::Calendar::ForEachWeekday([](MMAPI::Calendar::Weekdays day)
 {

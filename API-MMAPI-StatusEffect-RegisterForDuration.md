@@ -6,6 +6,8 @@ Registers a status effect on Ari for a fixed duration.
 
 ## Syntax
 
+> Enum: [[MMAPI::StatusEffect::Ids|API-MMAPI-StatusEffect-Ids]]
+
 ```cpp
 bool RegisterForDuration(
     MMAPI::StatusEffect::Ids status_effect,
@@ -26,6 +28,8 @@ The duration of the status effect in unified game-time seconds.
 ## Usage
 
 Use this for effects that expire after a known amount of game time.
+
+> Enum: [[MMAPI::StatusEffect::Ids|API-MMAPI-StatusEffect-Ids]]
 
 ```cpp
 MMAPI::StatusEffect::RegisterForDuration(MMAPI::StatusEffect::Ids::MineTime, 900);

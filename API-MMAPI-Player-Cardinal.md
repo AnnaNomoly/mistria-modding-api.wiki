@@ -27,6 +27,8 @@ enum class Cardinal : int
 
 ## Usage
 
+> Enum: [[MMAPI::Player::Cardinal|API-MMAPI-Player-Cardinal]]
+
 ```cpp
 MMAPI::Player::FaceCardinal(MMAPI::Player::Cardinal::North);
 ```

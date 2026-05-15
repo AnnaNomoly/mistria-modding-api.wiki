@@ -6,6 +6,8 @@ Gets the item IDs this NPC loves as gifts.
 
 ## Syntax
 
+> Enum: [[MMAPI::NPC::Ids|API-MMAPI-NPC-Ids]]
+
 ```cpp
 YYTK::RValue GetLovedGifts(MMAPI::NPC::Ids npc);
 ```
@@ -17,6 +19,8 @@ YYTK::RValue GetLovedGifts(MMAPI::NPC::Ids npc);
 The NPC to read.
 
 ## Usage
+
+> Enum: [[MMAPI::NPC::Ids|API-MMAPI-NPC-Ids]]
 
 ```cpp
 YYTK::RValue loved_gifts = MMAPI::NPC::GetLovedGifts(MMAPI::NPC::Ids::Reina);

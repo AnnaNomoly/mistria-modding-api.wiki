@@ -18,6 +18,8 @@ void ForEachXpValue(Fn fn);
 
 ## Usage
 
+> Enum: [[MMAPI::Animal::XpValues|API-MMAPI-Animal-XpValues]]
+
 ```cpp
 MMAPI::Animal::ForEachXpValue([](MMAPI::Animal::XpValues key)
 {

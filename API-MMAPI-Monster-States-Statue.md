@@ -19,6 +19,8 @@ enum class Statue : int
 
 ## Usage
 
+> Enum: [[MMAPI::Monster::States::Statue|API-MMAPI-Monster-States-Statue]]
+
 ```cpp
 if (MMAPI::Monster::IsInState(monster, MMAPI::Monster::States::Statue::Chase))
 {

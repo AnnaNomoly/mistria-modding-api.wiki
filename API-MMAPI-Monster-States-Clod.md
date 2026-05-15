@@ -23,6 +23,8 @@ enum class Clod : int
 
 ## Usage
 
+> Enum: [[MMAPI::Monster::States::Clod|API-MMAPI-Monster-States-Clod]]
+
 ```cpp
 if (MMAPI::Monster::IsInState(monster, MMAPI::Monster::States::Clod::Hurt))
 {

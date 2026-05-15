@@ -18,6 +18,8 @@ void ForEachSeason(Fn fn);
 
 ## Usage
 
+> Enum: [[MMAPI::Calendar::Seasons|API-MMAPI-Calendar-Seasons]]
+
 ```cpp
 MMAPI::Calendar::ForEachSeason([](MMAPI::Calendar::Seasons season)
 {

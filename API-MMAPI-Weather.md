@@ -28,6 +28,8 @@ enum class Ids : int
 
 Compare against `Ids` values instead of using the game's internal numeric ID directly.
 
+> Enum: [[MMAPI::Weather::Ids|API-MMAPI-Weather-Ids]]
+
 ```cpp
 MMAPI::Weather::Ids weather;
 if (MMAPI::Weather::TryGetWeather(weather) &&

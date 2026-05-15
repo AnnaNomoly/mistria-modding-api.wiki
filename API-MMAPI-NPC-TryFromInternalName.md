@@ -6,6 +6,8 @@ Resolves an NPC ID from its game-internal name.
 
 ## Syntax
 
+> Enum: [[MMAPI::NPC::Ids|API-MMAPI-NPC-Ids]]
+
 ```cpp
 std::optional<MMAPI::NPC::Ids> TryFromInternalName(const std::string& internal_name);
 ```

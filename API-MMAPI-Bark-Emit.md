@@ -6,6 +6,8 @@ Emits a bark (voiced dialogue bubble) over Ari with the given icon. MMAPI resolv
 
 ## Syntax
 
+> Enum: [[MMAPI::Bark::Icons|API-MMAPI-Bark-Icons]]
+
 ```cpp
 bool Emit(MMAPI::Bark::Icons icon, int bark_type = 0);
 ```
@@ -19,6 +21,8 @@ bool Emit(MMAPI::Bark::Icons icon, int bark_type = 0);
 : An engine-specific bark type code. Defaults to 0; most callers can leave this alone.
 
 ## Usage
+
+> Enum: [[MMAPI::Bark::Icons|API-MMAPI-Bark-Icons]]
 
 ```cpp
 // React to a trap trigger.

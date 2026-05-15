@@ -6,6 +6,8 @@ Gets Ari's active status effect data for a status effect.
 
 ## Syntax
 
+> Enum: [[MMAPI::StatusEffect::Ids|API-MMAPI-StatusEffect-Ids]]
+
 ```cpp
 YYTK::RValue GetActive(MMAPI::StatusEffect::Ids status_effect);
 ```
@@ -17,6 +19,8 @@ YYTK::RValue GetActive(MMAPI::StatusEffect::Ids status_effect);
 The status effect to retrieve.
 
 ## Usage
+
+> Enum: [[MMAPI::StatusEffect::Ids|API-MMAPI-StatusEffect-Ids]]
 
 ```cpp
 YYTK::RValue effect = MMAPI::StatusEffect::GetActive(MMAPI::StatusEffect::Ids::Speedy);

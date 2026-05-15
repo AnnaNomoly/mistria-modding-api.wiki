@@ -6,6 +6,8 @@ Resolves a location ID from its game-internal name.
 
 ## Syntax
 
+> Enum: [[MMAPI::Location::Ids|API-MMAPI-Location-Ids]]
+
 ```cpp
 std::optional<MMAPI::Location::Ids> TryFromInternalName(
     const std::string& internal_name

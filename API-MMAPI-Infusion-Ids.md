@@ -37,6 +37,8 @@ inline constexpr int IdCount = 19;
 
 Pass an `Ids` value to infusion and equipment APIs instead of using the internal numeric ID directly.
 
+> Enum: [[MMAPI::Infusion::Ids|API-MMAPI-Infusion-Ids]]
+
 ```cpp
 const char* name = MMAPI::Infusion::GetInternalName(MMAPI::Infusion::Ids::Leeching);
 ```

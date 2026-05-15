@@ -27,6 +27,8 @@ The callback receives [[MMAPI::Spell::AfterSpellCastContext|API-MMAPI-Spell-Afte
 
 ## Usage
 
+> Enum: [[MMAPI::Spell::Ids|API-MMAPI-Spell-Ids]]
+
 ```cpp
 static int spells_cast_this_floor = 0;
 

@@ -118,6 +118,8 @@ enum class Icons : int
 ## Usage
 
 Pass an `Icons` value to bark APIs instead of using the internal numeric ID directly.
+> Enum: [[MMAPI::Bark::Icons|API-MMAPI-Bark-Icons]]
+
 ```cpp
 MMAPI::Player::EmitBark(
     MMAPI::Bark::Icons::ExclamationMark,

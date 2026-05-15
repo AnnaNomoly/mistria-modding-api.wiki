@@ -23,6 +23,8 @@ Enum identifying well-known game objects, used by [[Instance::Hooks::OnObjectCal
 
 ## Usage
 
+> Enum: [[MMAPI::Instance::Objects|API-MMAPI-Instance-Objects]]
+
 ```cpp
 MMAPI::Instance::Hooks::OnObjectCall(MMAPI::Instance::Objects::Ari, HandleAri);
 MMAPI::Instance::Hooks::OnObjectCall(MMAPI::Instance::Objects::FarmBell, HandleFarmBell);

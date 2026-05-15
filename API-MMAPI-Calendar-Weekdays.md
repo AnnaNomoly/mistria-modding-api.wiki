@@ -25,6 +25,8 @@ inline constexpr int WeekdayCount = 7;
 
 Pass a `Weekdays` value to weekday APIs instead of using the internal numeric ID directly.
 
+> Enum: [[MMAPI::Calendar::Weekdays|API-MMAPI-Calendar-Weekdays]]
+
 ```cpp
 if (MMAPI::Calendar::IsWeekday(MMAPI::Calendar::Weekdays::Friday))
 {

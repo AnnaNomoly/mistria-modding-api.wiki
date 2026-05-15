@@ -14,6 +14,8 @@ This namespace does not expose `Enable()`. Use it directly after including the h
 
 Log configuration functions can be called before `MMAPI::Initialize`. Do that when you want the startup banner and early setup logs to be captured in the file log.
 
+> Enums: [[MMAPI::Log::Sinks|API-MMAPI-Log-Sinks]], [[MMAPI::Log::Level|API-MMAPI-Log-Level]]
+
 ```cpp
 MMAPI::Log::SetSinks(MMAPI::Log::Sinks::Console | MMAPI::Log::Sinks::File);
 MMAPI::Log::SetLevel(MMAPI::Log::Level::Debug);

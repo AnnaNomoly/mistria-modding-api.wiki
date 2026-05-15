@@ -29,6 +29,8 @@ The callback receives [[MMAPI::Monster::SpawnMonsterContext|API-MMAPI-Monster-Sp
 
 ## Usage
 
+> Enum: [[MMAPI::Monster::Ids|API-MMAPI-Monster-Ids]]
+
 ```cpp
 void HandleMonsterSpawn(MMAPI::Monster::SpawnMonsterContext& ctx)
 {

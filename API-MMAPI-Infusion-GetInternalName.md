@@ -6,6 +6,8 @@ Gets the game-internal string key for an infusion.
 
 ## Syntax
 
+> Enum: [[MMAPI::Infusion::Ids|API-MMAPI-Infusion-Ids]]
+
 ```cpp
 constexpr const char* GetInternalName(MMAPI::Infusion::Ids infusion);
 ```
@@ -17,6 +19,8 @@ constexpr const char* GetInternalName(MMAPI::Infusion::Ids infusion);
 The infusion ID to resolve.
 
 ## Usage
+
+> Enum: [[MMAPI::Infusion::Ids|API-MMAPI-Infusion-Ids]]
 
 ```cpp
 const char* key = MMAPI::Infusion::GetInternalName(MMAPI::Infusion::Ids::FireSword);

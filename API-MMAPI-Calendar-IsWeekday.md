@@ -6,6 +6,8 @@ Returns whether the current weekday matches a specific weekday.
 
 ## Syntax
 
+> Enum: [[MMAPI::Calendar::Weekdays|API-MMAPI-Calendar-Weekdays]]
+
 ```cpp
 bool IsWeekday(MMAPI::Calendar::Weekdays weekday);
 ```
@@ -17,6 +19,8 @@ bool IsWeekday(MMAPI::Calendar::Weekdays weekday);
 The weekday to compare against.
 
 ## Usage
+
+> Enum: [[MMAPI::Calendar::Weekdays|API-MMAPI-Calendar-Weekdays]]
 
 ```cpp
 if (MMAPI::Calendar::IsWeekday(MMAPI::Calendar::Weekdays::Monday))

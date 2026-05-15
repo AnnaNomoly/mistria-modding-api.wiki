@@ -26,6 +26,8 @@ enum class Ids : int
 ## Usage
 
 Pass an `Ids` value to skill APIs instead of using the internal numeric ID directly.
+> Enum: [[MMAPI::Skill::Ids|API-MMAPI-Skill-Ids]]
+
 ```cpp
 MMAPI::Skill::GainExperience(
     MMAPI::Skill::Ids::Ranching,

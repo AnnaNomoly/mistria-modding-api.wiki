@@ -6,6 +6,8 @@ Resolves a season from its game-internal name.
 
 ## Syntax
 
+> Enum: [[MMAPI::Calendar::Seasons|API-MMAPI-Calendar-Seasons]]
+
 ```cpp
 std::optional<MMAPI::Calendar::Seasons> TrySeasonFromInternalName(
     const std::string& internal_name

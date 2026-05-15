@@ -28,6 +28,8 @@ The callback receives [[MMAPI::Location::BeforeGoToRoomContext|API-MMAPI-Locatio
 
 ## Usage
 
+> Enum: [[MMAPI::Location::Ids|API-MMAPI-Location-Ids]]
+
 ```cpp
 void HandleBeforeGoToRoom(MMAPI::Location::BeforeGoToRoomContext& ctx)
 {

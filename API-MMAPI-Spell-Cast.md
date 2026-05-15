@@ -6,6 +6,8 @@ Casts the given spell as Ari.
 
 ## Syntax
 
+> Enum: [[MMAPI::Spell::Ids|API-MMAPI-Spell-Ids]]
+
 ```cpp
 void Cast(MMAPI::Spell::Ids spell);
 ```
@@ -16,6 +18,8 @@ void Cast(MMAPI::Spell::Ids spell);
 : The spell to cast. See [[MMAPI::Spell::Ids|API-MMAPI-Spell-Ids]].
 
 ## Usage
+
+> Enum: [[MMAPI::Spell::Ids|API-MMAPI-Spell-Ids]]
 
 ```cpp
 MMAPI::Spell::Cast(MMAPI::Spell::Ids::FireBreath);

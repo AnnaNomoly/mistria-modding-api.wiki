@@ -6,6 +6,8 @@ Resolves a weekday from its game-internal name.
 
 ## Syntax
 
+> Enum: [[MMAPI::Calendar::Weekdays|API-MMAPI-Calendar-Weekdays]]
+
 ```cpp
 std::optional<MMAPI::Calendar::Weekdays> TryWeekdayFromInternalName(
     const std::string& internal_name

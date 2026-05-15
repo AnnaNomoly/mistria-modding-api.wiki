@@ -18,6 +18,8 @@ void ForEachXpValue(Fn fn);
 
 ## Usage
 
+> Enum: [[MMAPI::Game::XpValues|API-MMAPI-Game-XpValues]]
+
 ```cpp
 MMAPI::Game::ForEachXpValue([](MMAPI::Game::XpValues key)
 {

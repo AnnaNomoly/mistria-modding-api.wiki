@@ -23,6 +23,8 @@ enum class Spirit : int
 
 ## Usage
 
+> Enum: [[MMAPI::Monster::States::Spirit|API-MMAPI-Monster-States-Spirit]]
+
 ```cpp
 if (MMAPI::Monster::IsInState(monster, MMAPI::Monster::States::Spirit::Teleport))
 {

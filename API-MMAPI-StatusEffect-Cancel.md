@@ -6,6 +6,8 @@ Cancels an active status effect on Ari.
 
 ## Syntax
 
+> Enum: [[MMAPI::StatusEffect::Ids|API-MMAPI-StatusEffect-Ids]]
+
 ```cpp
 void Cancel(MMAPI::StatusEffect::Ids status_effect);
 ```
@@ -17,6 +19,8 @@ void Cancel(MMAPI::StatusEffect::Ids status_effect);
 The status effect to cancel. Use one of the values from `MMAPI::StatusEffect::Ids`.
 
 ## Usage
+
+> Enum: [[MMAPI::StatusEffect::Ids|API-MMAPI-StatusEffect-Ids]]
 
 ```cpp
 MMAPI::StatusEffect::Cancel(MMAPI::StatusEffect::Ids::Fairy);

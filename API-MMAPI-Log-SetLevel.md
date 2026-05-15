@@ -6,6 +6,8 @@ Sets the minimum log level.
 
 ## Syntax
 
+> Enum: [[MMAPI::Log::Level|API-MMAPI-Log-Level]]
+
 ```cpp
 void SetLevel(MMAPI::Log::Level level) noexcept;
 ```
@@ -16,6 +18,8 @@ void SetLevel(MMAPI::Log::Level level) noexcept;
 : The lowest severity that should be written.
 
 ## Usage
+
+> Enum: [[MMAPI::Log::Level|API-MMAPI-Log-Level]]
 
 ```cpp
 MMAPI::Log::SetLevel(MMAPI::Log::Level::Debug);

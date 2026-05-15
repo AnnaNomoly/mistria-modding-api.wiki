@@ -27,6 +27,8 @@ inline constexpr int IdCount = 3;
 
 ## Usage
 
+> Enum: [[MMAPI::Weather::Ids|API-MMAPI-Weather-Ids]]
+
 ```cpp
 if (MMAPI::Weather::IsWeather(MMAPI::Weather::Ids::HeavyInclement))
 {

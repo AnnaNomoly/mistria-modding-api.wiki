@@ -93,6 +93,8 @@ enum class Ids : int
 ## Usage
 
 Pass an `Ids` value to location APIs instead of using the internal numeric ID directly.
+> Enum: [[MMAPI::Location::Ids|API-MMAPI-Location-Ids]]
+
 ```cpp
 MMAPI::Location::TeleportAri(
     MMAPI::Location::Ids::Beach,

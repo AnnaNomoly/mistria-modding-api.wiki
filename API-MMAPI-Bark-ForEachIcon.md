@@ -18,6 +18,8 @@ void ForEachIcon(Fn fn);
 
 ## Usage
 
+> Enum: [[MMAPI::Bark::Icons|API-MMAPI-Bark-Icons]]
+
 ```cpp
 MMAPI::Bark::ForEachIcon([](MMAPI::Bark::Icons icon)
 {

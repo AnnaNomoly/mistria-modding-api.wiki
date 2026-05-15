@@ -29,6 +29,8 @@ The callback receives [[MMAPI::Equipment::EquipmentBonusContext|API-MMAPI-Equipm
 
 ## Usage
 
+> Enum: [[MMAPI::Infusion::Ids|API-MMAPI-Infusion-Ids]]
+
 ```cpp
 void HandleEquipmentBonus(MMAPI::Equipment::EquipmentBonusContext& ctx)
 {

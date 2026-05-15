@@ -6,6 +6,8 @@ Gets the mana cost for a spell.
 
 ## Syntax
 
+> Enum: [[MMAPI::Spell::Ids|API-MMAPI-Spell-Ids]]
+
 ```cpp
 YYTK::RValue GetCost(MMAPI::Spell::Ids spell);
 ```
@@ -17,6 +19,8 @@ YYTK::RValue GetCost(MMAPI::Spell::Ids spell);
 The spell ID to look up.
 
 ## Usage
+
+> Enum: [[MMAPI::Spell::Ids|API-MMAPI-Spell-Ids]]
 
 ```cpp
 YYTK::RValue fire_breath_cost = MMAPI::Spell::GetCost(MMAPI::Spell::Ids::FireBreath);

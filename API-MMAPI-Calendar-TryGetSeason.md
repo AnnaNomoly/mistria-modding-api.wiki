@@ -6,6 +6,8 @@ Gets the current season.
 
 ## Syntax
 
+> Enum: [[MMAPI::Calendar::Seasons|API-MMAPI-Calendar-Seasons]]
+
 ```cpp
 bool TryGetSeason(MMAPI::Calendar::Seasons& season);
 ```
@@ -17,6 +19,8 @@ bool TryGetSeason(MMAPI::Calendar::Seasons& season);
 Receives the current season when the call succeeds.
 
 ## Usage
+
+> Enum: [[MMAPI::Calendar::Seasons|API-MMAPI-Calendar-Seasons]]
 
 ```cpp
 MMAPI::Calendar::Seasons season;

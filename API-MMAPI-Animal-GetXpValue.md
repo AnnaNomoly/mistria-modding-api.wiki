@@ -6,6 +6,8 @@ Gets an animal XP value from `global_instance.__animal_xp`.
 
 ## Syntax
 
+> Enum: [[MMAPI::Animal::XpValues|API-MMAPI-Animal-XpValues]]
+
 ```cpp
 YYTK::RValue GetXpValue(MMAPI::Animal::XpValues xp_value);
 ```
@@ -17,6 +19,8 @@ YYTK::RValue GetXpValue(MMAPI::Animal::XpValues xp_value);
 The animal XP value to read.
 
 ## Usage
+
+> Enums: [[MMAPI::Animal::XpValues|API-MMAPI-Animal-XpValues]], [[MMAPI::Skill::Ids|API-MMAPI-Skill-Ids]]
 
 ```cpp
 YYTK::RValue feed_xp = MMAPI::Animal::GetXpValue(MMAPI::Animal::XpValues::Feed);

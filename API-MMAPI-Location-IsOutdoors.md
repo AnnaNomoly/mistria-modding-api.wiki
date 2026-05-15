@@ -6,6 +6,8 @@ Returns whether a location is marked as outdoors.
 
 ## Syntax
 
+> Enum: [[MMAPI::Location::Ids|API-MMAPI-Location-Ids]]
+
 ```cpp
 bool IsOutdoors(MMAPI::Location::Ids location);
 ```
@@ -17,6 +19,8 @@ bool IsOutdoors(MMAPI::Location::Ids location);
 The location to check.
 
 ## Usage
+
+> Enum: [[MMAPI::Location::Ids|API-MMAPI-Location-Ids]]
 
 ```cpp
 if (MMAPI::Location::IsOutdoors(MMAPI::Location::Ids::Farm))

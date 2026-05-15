@@ -6,6 +6,8 @@ Returns whether Ari currently has a status effect active.
 
 ## Syntax
 
+> Enum: [[MMAPI::StatusEffect::Ids|API-MMAPI-StatusEffect-Ids]]
+
 ```cpp
 bool IsActive(MMAPI::StatusEffect::Ids status_effect);
 ```
@@ -17,6 +19,8 @@ bool IsActive(MMAPI::StatusEffect::Ids status_effect);
 The status effect to check.
 
 ## Usage
+
+> Enum: [[MMAPI::StatusEffect::Ids|API-MMAPI-StatusEffect-Ids]]
 
 ```cpp
 if (MMAPI::StatusEffect::IsActive(MMAPI::StatusEffect::Ids::Speedy))

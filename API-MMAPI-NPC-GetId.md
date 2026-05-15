@@ -6,6 +6,8 @@ Gets the internal numeric ID for an NPC.
 
 ## Syntax
 
+> Enum: [[MMAPI::NPC::Ids|API-MMAPI-NPC-Ids]]
+
 ```cpp
 int GetId(MMAPI::NPC::Ids npc);
 ```
@@ -17,6 +19,8 @@ int GetId(MMAPI::NPC::Ids npc);
 The NPC to convert.
 
 ## Usage
+
+> Enum: [[MMAPI::NPC::Ids|API-MMAPI-NPC-Ids]]
 
 ```cpp
 int reina_id = MMAPI::NPC::GetId(MMAPI::NPC::Ids::Reina);

@@ -60,6 +60,8 @@ enum class Actions : int
 
 Use `Actions` with input hook contexts.
 
+> Enum: [[MMAPI::Input::Actions|API-MMAPI-Input-Actions]]
+
 ```cpp
 if (ctx.GetAction() == MMAPI::Input::Actions::Interact)
 {

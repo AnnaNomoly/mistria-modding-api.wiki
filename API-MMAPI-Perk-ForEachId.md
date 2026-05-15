@@ -18,6 +18,8 @@ void ForEachId(Fn fn);
 
 ## Usage
 
+> Enum: [[MMAPI::Perk::Ids|API-MMAPI-Perk-Ids]]
+
 ```cpp
 int active = 0;
 MMAPI::Perk::ForEachId([&](MMAPI::Perk::Ids perk)

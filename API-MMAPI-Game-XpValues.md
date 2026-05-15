@@ -29,6 +29,8 @@ enum class XpValues : int
 
 Pass an `XpValues` value to `MMAPI::Game::GetXpValue`.
 
+> Enum: [[MMAPI::Game::XpValues|API-MMAPI-Game-XpValues]]
+
 ```cpp
 YYTK::RValue xp = MMAPI::Game::GetXpValue(MMAPI::Game::XpValues::BreakDigSpot);
 ```

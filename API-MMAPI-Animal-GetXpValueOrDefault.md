@@ -6,6 +6,8 @@ Gets an animal XP value from `global_instance.__animal_xp`, falling back to a ca
 
 ## Syntax
 
+> Enum: [[MMAPI::Animal::XpValues|API-MMAPI-Animal-XpValues]]
+
 ```cpp
 int GetXpValueOrDefault(MMAPI::Animal::XpValues xp_value, int default_value);
 ```
@@ -21,6 +23,8 @@ The animal XP value to read.
 The value to return if the game data cannot be read.
 
 ## Usage
+
+> Enums: [[MMAPI::Animal::XpValues|API-MMAPI-Animal-XpValues]], [[MMAPI::Skill::Ids|API-MMAPI-Skill-Ids]]
 
 ```cpp
 int pet_xp = MMAPI::Animal::GetXpValueOrDefault(MMAPI::Animal::XpValues::Pet, 2);

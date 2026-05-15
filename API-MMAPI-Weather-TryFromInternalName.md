@@ -6,6 +6,8 @@ Resolves a weather ID from its game-internal name.
 
 ## Syntax
 
+> Enum: [[MMAPI::Weather::Ids|API-MMAPI-Weather-Ids]]
+
 ```cpp
 std::optional<MMAPI::Weather::Ids> TryFromInternalName(
     const std::string& internal_name

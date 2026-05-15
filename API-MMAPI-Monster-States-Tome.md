@@ -23,6 +23,8 @@ enum class Tome : int
 
 ## Usage
 
+> Enum: [[MMAPI::Monster::States::Tome|API-MMAPI-Monster-States-Tome]]
+
 ```cpp
 if (MMAPI::Monster::IsInState(monster, MMAPI::Monster::States::Tome::Stunned))
 {

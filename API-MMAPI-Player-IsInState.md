@@ -6,6 +6,8 @@ Returns true if Ari is currently in the given player state.
 
 ## Syntax
 
+> Enum: [[MMAPI::Player::States|API-MMAPI-Player-States]]
+
 ```cpp
 bool IsInState(MMAPI::Player::States state);
 ```
@@ -16,6 +18,8 @@ bool IsInState(MMAPI::Player::States state);
 : The player state to check.
 
 ## Usage
+
+> Enum: [[MMAPI::Player::States|API-MMAPI-Player-States]]
 
 ```cpp
 if (MMAPI::Player::IsInState(MMAPI::Player::States::HoldToUse))

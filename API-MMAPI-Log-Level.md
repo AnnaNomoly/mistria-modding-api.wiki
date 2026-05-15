@@ -29,6 +29,8 @@ enum class Level : int
 
 ## Usage
 
+> Enum: [[MMAPI::Log::Level|API-MMAPI-Log-Level]]
+
 ```cpp
 MMAPI::Log::SetLevel(MMAPI::Log::Level::Debug);
 ```

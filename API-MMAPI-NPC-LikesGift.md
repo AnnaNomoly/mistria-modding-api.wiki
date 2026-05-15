@@ -6,6 +6,8 @@ Returns true if the NPC likes the given item as a gift.
 
 ## Syntax
 
+> Enum: [[MMAPI::NPC::Ids|API-MMAPI-NPC-Ids]]
+
 ```cpp
 bool LikesGift(
     MMAPI::NPC::Ids npc,
@@ -24,6 +26,8 @@ The NPC to check.
 The item ID to check.
 
 ## Usage
+
+> Enum: [[MMAPI::NPC::Ids|API-MMAPI-NPC-Ids]]
 
 ```cpp
 YYTK::RValue item_id = MMAPI::Item::GetIdFromInternalName("coffee");

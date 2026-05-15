@@ -52,6 +52,8 @@ enum class Ids : int
 
 Pass an `Ids` value to NPC APIs instead of using internal NPC IDs or internal names directly.
 
+> Enum: [[MMAPI::NPC::Ids|API-MMAPI-NPC-Ids]]
+
 ```cpp
 int hearts = MMAPI::NPC::GetHeartPoints(MMAPI::NPC::Ids::Celine);
 ```

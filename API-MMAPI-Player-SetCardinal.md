@@ -6,6 +6,8 @@ Sets Ari's cardinal direction.
 
 ## Syntax
 
+> Enum: [[MMAPI::Player::Cardinal|API-MMAPI-Player-Cardinal]]
+
 ```cpp
 void SetCardinal(MMAPI::Player::Cardinal cardinal);
 ```
@@ -17,6 +19,8 @@ void SetCardinal(MMAPI::Player::Cardinal cardinal);
 The cardinal direction to set.
 
 ## Usage
+
+> Enum: [[MMAPI::Player::Cardinal|API-MMAPI-Player-Cardinal]]
 
 ```cpp
 MMAPI::Player::SetCardinal(MMAPI::Player::Cardinal::South);

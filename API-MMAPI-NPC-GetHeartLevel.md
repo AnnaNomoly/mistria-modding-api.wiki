@@ -6,6 +6,8 @@ Gets an NPC's current heart level.
 
 ## Syntax
 
+> Enum: [[MMAPI::NPC::Ids|API-MMAPI-NPC-Ids]]
+
 ```cpp
 int GetHeartLevel(MMAPI::NPC::Ids npc);
 ```
@@ -17,6 +19,8 @@ int GetHeartLevel(MMAPI::NPC::Ids npc);
 The NPC to read.
 
 ## Usage
+
+> Enum: [[MMAPI::NPC::Ids|API-MMAPI-NPC-Ids]]
 
 ```cpp
 int level = MMAPI::NPC::GetHeartLevel(MMAPI::NPC::Ids::Adeline);

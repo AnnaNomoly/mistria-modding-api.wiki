@@ -18,6 +18,8 @@ void ForEachId(Fn fn);
 
 ## Usage
 
+> Enum: [[MMAPI::Infusion::Ids|API-MMAPI-Infusion-Ids]]
+
 ```cpp
 MMAPI::Infusion::ForEachId([](MMAPI::Infusion::Ids infusion)
 {

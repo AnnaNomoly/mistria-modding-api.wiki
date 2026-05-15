@@ -54,6 +54,8 @@ enum class Ids : int
 ## Usage
 
 Pass an `Ids` value to status effect functions instead of using the internal numeric ID directly.
+> Enum: [[MMAPI::StatusEffect::Ids|API-MMAPI-StatusEffect-Ids]]
+
 ```cpp
 MMAPI::StatusEffect::RegisterPersistent(
     MMAPI::StatusEffect::Ids::FireSword,

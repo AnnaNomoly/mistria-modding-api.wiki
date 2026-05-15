@@ -18,6 +18,8 @@ void ForEachId(Fn fn);
 
 ## Usage
 
+> Enum: [[MMAPI::Weather::Ids|API-MMAPI-Weather-Ids]]
+
 ```cpp
 MMAPI::Weather::ForEachId([](MMAPI::Weather::Ids weather)
 {

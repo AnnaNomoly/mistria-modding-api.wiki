@@ -6,6 +6,8 @@ Gets an NPC's game-internal name.
 
 ## Syntax
 
+> Enum: [[MMAPI::NPC::Ids|API-MMAPI-NPC-Ids]]
+
 ```cpp
 std::string GetInternalName(MMAPI::NPC::Ids npc);
 ```
@@ -17,6 +19,8 @@ std::string GetInternalName(MMAPI::NPC::Ids npc);
 The NPC to resolve.
 
 ## Usage
+
+> Enum: [[MMAPI::NPC::Ids|API-MMAPI-NPC-Ids]]
 
 ```cpp
 std::string name = MMAPI::NPC::GetInternalName(MMAPI::NPC::Ids::Adeline);

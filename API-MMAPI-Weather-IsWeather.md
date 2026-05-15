@@ -6,6 +6,8 @@ Returns whether the current weather matches the requested weather type.
 
 ## Syntax
 
+> Enum: [[MMAPI::Weather::Ids|API-MMAPI-Weather-Ids]]
+
 ```cpp
 bool IsWeather(
     MMAPI::Weather::Ids weather
@@ -19,6 +21,8 @@ bool IsWeather(
 The weather type to compare against the current weather.
 
 ## Usage
+
+> Enum: [[MMAPI::Weather::Ids|API-MMAPI-Weather-Ids]]
 
 ```cpp
 if (MMAPI::Weather::IsWeather(MMAPI::Weather::Ids::HeavyInclement))

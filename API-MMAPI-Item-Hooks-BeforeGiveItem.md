@@ -32,6 +32,8 @@ The callback receives [[MMAPI::Item::GiveItemContext|API-MMAPI-Item-GiveItemCont
 
 ## Usage
 
+> Enum: [[MMAPI::Infusion::Ids|API-MMAPI-Infusion-Ids]]
+
 ```cpp
 static const std::unordered_map<int, int> bulk_quantity_overrides = {
     // populated from a custom item-quantity table at startup

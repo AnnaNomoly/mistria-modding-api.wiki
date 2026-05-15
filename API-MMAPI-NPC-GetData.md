@@ -6,6 +6,8 @@ Gets the NPC database entry for an NPC.
 
 ## Syntax
 
+> Enum: [[MMAPI::NPC::Ids|API-MMAPI-NPC-Ids]]
+
 ```cpp
 YYTK::RValue GetData(MMAPI::NPC::Ids npc);
 ```
@@ -17,6 +19,8 @@ YYTK::RValue GetData(MMAPI::NPC::Ids npc);
 The NPC to read.
 
 ## Usage
+
+> Enum: [[MMAPI::NPC::Ids|API-MMAPI-NPC-Ids]]
 
 ```cpp
 YYTK::RValue npc = MMAPI::NPC::GetData(MMAPI::NPC::Ids::Celine);

@@ -6,6 +6,8 @@ Gets the current weather from the game's WeatherManager.
 
 ## Syntax
 
+> Enum: [[MMAPI::Weather::Ids|API-MMAPI-Weather-Ids]]
+
 ```cpp
 bool TryGetWeather(MMAPI::Weather::Ids& weather);
 ```
@@ -17,6 +19,8 @@ bool TryGetWeather(MMAPI::Weather::Ids& weather);
 Receives the current weather when the call succeeds.
 
 ## Usage
+
+> Enum: [[MMAPI::Weather::Ids|API-MMAPI-Weather-Ids]]
 
 ```cpp
 MMAPI::Weather::Ids weather;

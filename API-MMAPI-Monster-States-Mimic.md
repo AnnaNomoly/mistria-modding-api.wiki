@@ -20,6 +20,8 @@ enum class Mimic : int
 
 ## Usage
 
+> Enum: [[MMAPI::Monster::States::Mimic|API-MMAPI-Monster-States-Mimic]]
+
 ```cpp
 if (MMAPI::Monster::IsInState(monster, MMAPI::Monster::States::Mimic::Gobble))
 {

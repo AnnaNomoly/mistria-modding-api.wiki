@@ -6,6 +6,8 @@ Spawns a tutorial popup.
 
 ## Syntax
 
+> Enum: [[MMAPI::Tutorial::Ids|API-MMAPI-Tutorial-Ids]]
+
 ```cpp
 void Spawn(MMAPI::Tutorial::Ids tutorial);
 ```
@@ -17,6 +19,8 @@ void Spawn(MMAPI::Tutorial::Ids tutorial);
 The tutorial to show.
 
 ## Usage
+
+> Enum: [[MMAPI::Tutorial::Ids|API-MMAPI-Tutorial-Ids]]
 
 ```cpp
 MMAPI::Tutorial::Spawn(MMAPI::Tutorial::Ids::Fishing);

@@ -17,6 +17,8 @@ enum class Barrel : int
 
 ## Usage
 
+> Enum: [[MMAPI::Monster::States::Barrel|API-MMAPI-Monster-States-Barrel]]
+
 ```cpp
 if (MMAPI::Monster::IsInState(monster, MMAPI::Monster::States::Barrel::Priming))
 {

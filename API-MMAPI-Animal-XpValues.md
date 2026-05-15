@@ -23,6 +23,8 @@ enum class XpValues : int
 
 Pass an `XpValues` value to `MMAPI::Animal::GetXpValue`.
 
+> Enum: [[MMAPI::Animal::XpValues|API-MMAPI-Animal-XpValues]]
+
 ```cpp
 YYTK::RValue xp = MMAPI::Animal::GetXpValue(MMAPI::Animal::XpValues::Feed);
 ```

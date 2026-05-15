@@ -22,6 +22,8 @@ inline constexpr int SeasonCount = 4;
 
 Pass a `Seasons` value to season APIs instead of using the internal numeric ID directly.
 
+> Enum: [[MMAPI::Calendar::Seasons|API-MMAPI-Calendar-Seasons]]
+
 ```cpp
 if (MMAPI::Calendar::IsSeason(MMAPI::Calendar::Seasons::Winter))
 {
