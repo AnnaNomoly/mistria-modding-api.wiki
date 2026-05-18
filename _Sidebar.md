@@ -111,6 +111,35 @@
 > </details>
 
 > <details>
+> <summary>MMAPI::Dates</summary>
+>
+> - [[Overview|API-MMAPI-Dates]]
+> - [[AfterRunDateContext|API-MMAPI-Dates-AfterRunDateContext]]
+> - [[BeforeRunDateContext|API-MMAPI-Dates-BeforeRunDateContext]]
+> - [[ClearAriEligibilityOverride|API-MMAPI-Dates-ClearAriEligibilityOverride]]
+> - [[ClearCanGoOnDatesOverride|API-MMAPI-Dates-ClearCanGoOnDatesOverride]]
+> - [[ClearNpcEligibilityOverride|API-MMAPI-Dates-ClearNpcEligibilityOverride]]
+> - [[ClearOutfitOverride|API-MMAPI-Dates-ClearOutfitOverride]]
+> - [[Enable|API-MMAPI-Dates-Enable]]
+> - [[ForEachId|API-MMAPI-Dates-ForEachId]]
+> - [[GetCutsceneName|API-MMAPI-Dates-GetCutsceneName]]
+> - [[GetDescription|API-MMAPI-Dates-GetDescription]]
+> - [[GetName|API-MMAPI-Dates-GetName]]
+> - [[GetOutfitForDate|API-MMAPI-Dates-GetOutfitForDate]]
+> - [[Hooks::AfterRunDate|API-MMAPI-Dates-Hooks-AfterRunDate]]
+> - [[Hooks::BeforeRunDate|API-MMAPI-Dates-Hooks-BeforeRunDate]]
+> - [[Ids|API-MMAPI-Dates-Ids]]
+> - [[IsAriEligibleForDate|API-MMAPI-Dates-IsAriEligibleForDate]]
+> - [[IsNpcEligibleForDate|API-MMAPI-Dates-IsNpcEligibleForDate]]
+> - [[SetAriEligibilityOverride|API-MMAPI-Dates-SetAriEligibilityOverride]]
+> - [[SetCanGoOnDatesOverride|API-MMAPI-Dates-SetCanGoOnDatesOverride]]
+> - [[SetNpcEligibilityOverride|API-MMAPI-Dates-SetNpcEligibilityOverride]]
+> - [[SetOutfitOverride|API-MMAPI-Dates-SetOutfitOverride]]
+> - [[Start|API-MMAPI-Dates-Start]]
+>
+> </details>
+
+> <details>
 > <summary>MMAPI::Dungeon</summary>
 >
 > - [[Overview|API-MMAPI-Dungeon]]
@@ -228,6 +257,23 @@
 > - [[Hooks::AfterAcceptRequest|API-MMAPI-RequestBoard-Hooks-AfterAcceptRequest]]
 > - [[Hooks::BeforeAcceptRequest|API-MMAPI-RequestBoard-Hooks-BeforeAcceptRequest]]
 > - [[IsRequestRead|API-MMAPI-RequestBoard-IsRequestRead]]
+>
+> </details>
+
+> <details>
+> <summary>MMAPI::Schedule</summary>
+>
+> - [[Overview|API-MMAPI-Schedule]]
+> - [[AfterScheduleEndContext|API-MMAPI-Schedule-AfterScheduleEndContext]]
+> - [[BeforeScheduleStartContext|API-MMAPI-Schedule-BeforeScheduleStartContext]]
+> - [[Enable|API-MMAPI-Schedule-Enable]]
+> - [[GetCurrentAction|API-MMAPI-Schedule-GetCurrentAction]]
+> - [[GetCurrentDestination|API-MMAPI-Schedule-GetCurrentDestination]]
+> - [[GetCurrentSchedule|API-MMAPI-Schedule-GetCurrentSchedule]]
+> - [[HasArrivedAtDestination|API-MMAPI-Schedule-HasArrivedAtDestination]]
+> - [[Hooks::AfterScheduleEnd|API-MMAPI-Schedule-Hooks-AfterScheduleEnd]]
+> - [[Hooks::BeforeScheduleStart|API-MMAPI-Schedule-Hooks-BeforeScheduleStart]]
+> - [[ListScheduleNames|API-MMAPI-Schedule-ListScheduleNames]]
 >
 > </details>
 
@@ -970,7 +1016,10 @@
 >
 > - [[Overview|API-MMAPI-T2]]
 > - [[Enable|API-MMAPI-T2-Enable]]
+> - [[HasWorldFact|API-MMAPI-T2-HasWorldFact]]
 > - [[Read|API-MMAPI-T2-Read]]
+> - [[ReadAllWorldFacts|API-MMAPI-T2-ReadAllWorldFacts]]
+> - [[ReadWorldFact|API-MMAPI-T2-ReadWorldFact]]
 >
 > </details>
 

@@ -1,6 +1,6 @@
 # API: MMAPI::T2
 
-Contains helpers for reading T2 keys.
+Contains helpers for reading T2 keys and world facts.
 
 ## Header
 
@@ -21,4 +21,7 @@ Call `MMAPI::T2::Enable()` before using helpers that depend on live game state. 
 ### Functions
 
 - [[MMAPI::T2::Read|API-MMAPI-T2-Read]]
+- [[MMAPI::T2::ReadAllWorldFacts|API-MMAPI-T2-ReadAllWorldFacts]]
+- [[MMAPI::T2::ReadWorldFact|API-MMAPI-T2-ReadWorldFact]]
+- [[MMAPI::T2::HasWorldFact|API-MMAPI-T2-HasWorldFact]]
 

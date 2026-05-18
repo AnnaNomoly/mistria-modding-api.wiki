@@ -36,3 +36,5 @@ Requires [[MMAPI::NPC::Enable|API-MMAPI-NPC-Enable]] so the activity hook is ins
 Activity names are members of `globalInstance.__activity__`. Names are resolved when the hook fires; invalid names are ignored by the substitution path.
 
 Activity and NPC compatibility matters. If an NPC does not have the animations or routine support for an activity, the game may visually fall back or repeatedly retry activity selection.
+
+Known compatibility note: Reina can be pinned to `"reading"`; this path was confirmed in-game as a numeric activity request (`Self.request = int64(81)`). Treat other arbitrary activity assignments as compatibility-sensitive until tested.

@@ -47,4 +47,6 @@ MMAPI::NPC::Hooks::BeforeActivityChange(BeforeNpcActivity);
 
 ## Notes
 
-Use [[SetActivityOverride|API-MMAPI-NPC-SetActivityOverride]] for the common "always pin this NPC to this activity" case. Use this hook for conditional logic, logging, denial, or coordination across multiple NPCs.
+Use [[SetActivityOverride|API-MMAPI-NPC-SetActivityOverride]] for the common "always pin this NPC to this activity" case. Use this hook for conditional logic, logging, denial, substitution, or coordination across multiple NPCs.
+
+The hook operates per NPC. Override-map decisions are applied before your callback, and your callback can allow, deny, or substitute the final request.

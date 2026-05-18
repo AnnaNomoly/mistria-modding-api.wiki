@@ -17,6 +17,7 @@ Use this page to find the MMAPI namespace that matches the game system you want 
 | --------- | ------- |
 | [MMAPI::Anchor](API-MMAPI-Anchor) | Per-frame world update callbacks from the game's Anchor begin-step. |
 | [MMAPI::Calendar](API-MMAPI-Calendar) | Calendar, season, weekday, and clock state helpers. |
+| [MMAPI::Dates](API-MMAPI-Dates) | Date metadata, eligibility overrides, date starting, and date run hooks. |
 | [MMAPI::Dungeon](API-MMAPI-Dungeon) | Dungeon rooms, floor state, ladder spawning, and dungeon flow hooks. |
 | [MMAPI::Game](API-MMAPI-Game) | Game lifecycle, saves, rooms, audio, stores, notifications, and XP values. |
 | [MMAPI::Grid](API-MMAPI-Grid) | Location grid daily progression helpers. |
@@ -24,6 +25,7 @@ Use this page to find the MMAPI namespace that matches the game system you want 
 | [MMAPI::Quest](API-MMAPI-Quest) | Quest log state, active quest helpers, and quest start/complete hooks. |
 | [MMAPI::RequestBoard](API-MMAPI-RequestBoard) | Request board entries, posted requests, read state, and request accept hooks. |
 | [MMAPI::Room](API-MMAPI-Room) | Active-room object and instance iteration helpers. |
+| [MMAPI::Schedule](API-MMAPI-Schedule) | NPC schedule names, current schedule state, and schedule hooks. |
 | [MMAPI::Weather](API-MMAPI-Weather) | Weather identifiers, current weather state, and weather hooks. |
 
 ## Player, Actors, And Progression
@@ -85,4 +87,4 @@ Use this page to find the MMAPI namespace that matches the game system you want 
 | [MMAPI::Engine](API-MMAPI-Engine) | Low-level GameMaker and YYTK helper functions. |
 | [MMAPI::Input](API-MMAPI-Input) | Typed keybind helpers and game input hooks. |
 | [MMAPI::Math](API-MMAPI-Math) | GameMaker-backed math helpers. |
-| [MMAPI::T2](API-MMAPI-T2) | T2 key read helpers. |
+| [MMAPI::T2](API-MMAPI-T2) | T2 key and world-fact read helpers. |
