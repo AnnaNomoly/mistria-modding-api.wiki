@@ -71,3 +71,7 @@ if (ctx.GetAction() == MMAPI::Input::Actions::Interact)
 
 > [!IMPORTANT]
 > The enum is the public API. MMAPI converts each enum value to the corresponding game input action ID.
+
+## Notes
+
+`Actions` values are passed to both `take_press@Input@Input` and `check_value@Input@Input`. `check_value` is mainly useful for movement actions (`MoveUp`, `MoveDown`, `MoveLeft`, `MoveRight`); other actions generally return `0`.

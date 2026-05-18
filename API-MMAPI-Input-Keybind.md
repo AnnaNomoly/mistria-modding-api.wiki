@@ -12,7 +12,12 @@ struct Keybind
     int  code = -1;
     bool is_gamepad = false;
 
+    constexpr Keybind() = default;
+    constexpr Keybind(MMAPI::Input::KeyboardKeys key);
+    constexpr Keybind(MMAPI::Input::GamepadButtons button);
+
     bool IsValid() const;
+    std::optional<std::string> TryToString() const;
 };
 ```
 
@@ -36,6 +41,13 @@ if (keybind && MMAPI::Input::IsKeybindPressed(*keybind))
 }
 ```
 
+```cpp
+MMAPI::Input::Keybind key(MMAPI::Input::KeyboardKeys::F10);
+MMAPI::Input::Keybind button(MMAPI::Input::GamepadButtons::GAMEPAD_A);
+```
+
 ## Methods
 
 `IsValid()` returns `true` if the keybind was resolved to a known key or button.
+
+[[TryToString|API-MMAPI-Input-Keybind-TryToString]] returns the canonical config name for a known key or button, such as `"F10"` or `"GAMEPAD_A"`.

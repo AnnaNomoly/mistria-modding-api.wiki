@@ -79,6 +79,6 @@ Use this page to find the MMAPI namespace that matches the game system you want 
 | Namespace | Summary |
 | --------- | ------- |
 | [MMAPI::Engine](API-MMAPI-Engine) | Low-level GameMaker and YYTK helper functions. |
-| [MMAPI::Input](API-MMAPI-Input) | Keyboard, gamepad, and game input helpers. |
+| [MMAPI::Input](API-MMAPI-Input) | Typed keybind helpers and game input hooks. |
 | [MMAPI::Math](API-MMAPI-Math) | GameMaker-backed math helpers. |
 | [MMAPI::T2](API-MMAPI-T2) | T2 key read helpers. |

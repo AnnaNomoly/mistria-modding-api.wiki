@@ -1,6 +1,6 @@
 # API: MMAPI::Input
 
-Contains input polling helpers and hooks.
+Contains typed keybind helpers and input hooks.
 
 ## Header
 
@@ -10,7 +10,9 @@ Contains input polling helpers and hooks.
 
 ## Setup
 
-Call `MMAPI::Input::Enable()` before using helpers that depend on live game state. Hook registration enables the namespace automatically.
+Call `MMAPI::Input::Enable()` before registering or using hooks. Hook registration enables the namespace automatically.
+
+The pull-style keybind helpers (`TryParseKeybind`, `IsKeybindPressed`, and `IsKeybindDown`) do not require `Enable()`.
 
 ## Pages
 
@@ -22,7 +24,9 @@ Call `MMAPI::Input::Enable()` before using helpers that depend on live game stat
 
 - [[MMAPI::Input::Actions|API-MMAPI-Input-Actions]]
 - [[MMAPI::Input::CheckValueContext|API-MMAPI-Input-CheckValueContext]]
+- [[MMAPI::Input::GamepadButtons|API-MMAPI-Input-GamepadButtons]]
 - [[MMAPI::Input::Keybind|API-MMAPI-Input-Keybind]]
+- [[MMAPI::Input::KeyboardKeys|API-MMAPI-Input-KeyboardKeys]]
 - [[MMAPI::Input::TakePressContext|API-MMAPI-Input-TakePressContext]]
 
 ### Hooks
@@ -32,13 +36,8 @@ Call `MMAPI::Input::Enable()` before using helpers that depend on live game stat
 
 ### Functions
 
-- [[MMAPI::Input::GamepadButtonCheck|API-MMAPI-Input-GamepadButtonCheck]]
-- [[MMAPI::Input::GamepadButtonCheckPressed|API-MMAPI-Input-GamepadButtonCheckPressed]]
-- [[MMAPI::Input::GamepadIsConnected|API-MMAPI-Input-GamepadIsConnected]]
-- [[MMAPI::Input::GetFirstConnectedGamepadSlot|API-MMAPI-Input-GetFirstConnectedGamepadSlot]]
 - [[MMAPI::Input::IsKeybindDown|API-MMAPI-Input-IsKeybindDown]]
 - [[MMAPI::Input::IsKeybindPressed|API-MMAPI-Input-IsKeybindPressed]]
-- [[MMAPI::Input::KeyboardCheck|API-MMAPI-Input-KeyboardCheck]]
-- [[MMAPI::Input::KeyboardCheckPressed|API-MMAPI-Input-KeyboardCheckPressed]]
+- [[MMAPI::Input::Keybind::TryToString|API-MMAPI-Input-Keybind-TryToString]]
 - [[MMAPI::Input::TryParseKeybind|API-MMAPI-Input-TryParseKeybind]]
 

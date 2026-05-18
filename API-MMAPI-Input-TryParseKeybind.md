@@ -33,3 +33,5 @@ A `Keybind` when the name matches a known keyboard key or gamepad button; otherw
 ## Notes
 
 Keyboard examples include `"F1"`, `"A"`, `"NUMPAD_0"`, `"INSERT"`, `"PAGE_UP"`, and `"CAPS_LOCK"`. Gamepad examples include `"GAMEPAD_A"`, `"GAMEPAD_START"`, and `"GAMEPAD_DPAD_UP"`.
+
+For compile-time-known bindings, construct [[Keybind|API-MMAPI-Input-Keybind]] directly from [[KeyboardKeys|API-MMAPI-Input-KeyboardKeys]] or [[GamepadButtons|API-MMAPI-Input-GamepadButtons]].
