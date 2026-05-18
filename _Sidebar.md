@@ -352,6 +352,46 @@
 > </details>
 
 > <details>
+> <summary>MMAPI::Pet</summary>
+>
+> - [[Overview|API-MMAPI-Pet]]
+> - [[Enable|API-MMAPI-Pet-Enable]]
+> - [[GetData|API-MMAPI-Pet-GetData]]
+> - [[GetHeartPoints|API-MMAPI-Pet-GetHeartPoints]]
+> - [[GetJob|API-MMAPI-Pet-GetJob]]
+> - [[GetKind|API-MMAPI-Pet-GetKind]]
+> - [[GetLocation|API-MMAPI-Pet-GetLocation]]
+> - [[GetManagement|API-MMAPI-Pet-GetManagement]]
+> - [[GetName|API-MMAPI-Pet-GetName]]
+> - [[GetVariant|API-MMAPI-Pet-GetVariant]]
+> - [[HasBeenPatToday|API-MMAPI-Pet-HasBeenPatToday]]
+> - [[HasEatenToday|API-MMAPI-Pet-HasEatenToday]]
+> - [[HeartPointsChangedContext|API-MMAPI-Pet-HeartPointsChangedContext]]
+> - [[Hooks::AfterFeed|API-MMAPI-Pet-Hooks-AfterFeed]]
+> - [[Hooks::AfterPet|API-MMAPI-Pet-Hooks-AfterPet]]
+> - [[Hooks::AfterRoomStart|API-MMAPI-Pet-Hooks-AfterRoomStart]]
+> - [[Hooks::BeforeHeartPointsChange|API-MMAPI-Pet-Hooks-BeforeHeartPointsChange]]
+> - [[Hooks::OnTimeUpdate|API-MMAPI-Pet-Hooks-OnTimeUpdate]]
+> - [[Initializations|API-MMAPI-Pet-Initializations]]
+> - [[IsAcquired|API-MMAPI-Pet-IsAcquired]]
+> - [[IsBaby|API-MMAPI-Pet-IsBaby]]
+> - [[IsHome|API-MMAPI-Pet-IsHome]]
+> - [[IsJobActive|API-MMAPI-Pet-IsJobActive]]
+> - [[IsKindUnlocked|API-MMAPI-Pet-IsKindUnlocked]]
+> - [[Jobs|API-MMAPI-Pet-Jobs]]
+> - [[Kinds|API-MMAPI-Pet-Kinds]]
+> - [[Managements|API-MMAPI-Pet-Managements]]
+> - [[ModifyHeartPoints|API-MMAPI-Pet-ModifyHeartPoints]]
+> - [[PettingKinds|API-MMAPI-Pet-PettingKinds]]
+> - [[SetHasBeenPatToday|API-MMAPI-Pet-SetHasBeenPatToday]]
+> - [[SetHasEatenToday|API-MMAPI-Pet-SetHasEatenToday]]
+> - [[SetHeartPoints|API-MMAPI-Pet-SetHeartPoints]]
+> - [[SetJob|API-MMAPI-Pet-SetJob]]
+> - [[SetManagement|API-MMAPI-Pet-SetManagement]]
+>
+> </details>
+
+> <details>
 > <summary>MMAPI::Player</summary>
 >
 > - [[Overview|API-MMAPI-Player]]

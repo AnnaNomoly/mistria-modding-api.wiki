@@ -32,6 +32,7 @@ Use this page to find the MMAPI namespace that matches the game system you want 
 | [MMAPI::Monster](API-MMAPI-Monster) | Monster identifiers, spawning, drawing, and spawn hooks. |
 | [MMAPI::NPC](API-MMAPI-NPC) | NPC identifiers, gift preferences, friendship, location, activity, and NPC hooks. |
 | [MMAPI::Perk](API-MMAPI-Perk) | Perk identifiers and active-perk checks. |
+| [MMAPI::Pet](API-MMAPI-Pet) | Pet singleton state, jobs, care flags, location, and pet hooks. |
 | [MMAPI::Player](API-MMAPI-Player) | Player vitals, resources, held item, movement, state, and action hooks. |
 | [MMAPI::Skill](API-MMAPI-Skill) | Skill identifiers and experience helpers. |
 | [MMAPI::Spell](API-MMAPI-Spell) | Spell identifiers, spell costs, casting, and spell hooks. |
