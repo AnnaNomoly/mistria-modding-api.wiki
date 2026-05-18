@@ -200,6 +200,38 @@
 > </details>
 
 > <details>
+> <summary>MMAPI::Quest</summary>
+>
+> - [[Overview|API-MMAPI-Quest]]
+> - [[AfterQuestCompleteContext|API-MMAPI-Quest-AfterQuestCompleteContext]]
+> - [[BeforeQuestStartContext|API-MMAPI-Quest-BeforeQuestStartContext]]
+> - [[Enable|API-MMAPI-Quest-Enable]]
+> - [[GetActiveQuests|API-MMAPI-Quest-GetActiveQuests]]
+> - [[GetCurrentStage|API-MMAPI-Quest-GetCurrentStage]]
+> - [[Hooks::AfterQuestComplete|API-MMAPI-Quest-Hooks-AfterQuestComplete]]
+> - [[Hooks::BeforeQuestStart|API-MMAPI-Quest-Hooks-BeforeQuestStart]]
+> - [[IsActive|API-MMAPI-Quest-IsActive]]
+> - [[State|API-MMAPI-Quest-State]]
+>
+> </details>
+
+> <details>
+> <summary>MMAPI::RequestBoard</summary>
+>
+> - [[Overview|API-MMAPI-RequestBoard]]
+> - [[AfterAcceptRequestContext|API-MMAPI-RequestBoard-AfterAcceptRequestContext]]
+> - [[BeforeAcceptRequestContext|API-MMAPI-RequestBoard-BeforeAcceptRequestContext]]
+> - [[Enable|API-MMAPI-RequestBoard-Enable]]
+> - [[GetActiveRequestIds|API-MMAPI-RequestBoard-GetActiveRequestIds]]
+> - [[HasActiveRequests|API-MMAPI-RequestBoard-HasActiveRequests]]
+> - [[HasEntry|API-MMAPI-RequestBoard-HasEntry]]
+> - [[Hooks::AfterAcceptRequest|API-MMAPI-RequestBoard-Hooks-AfterAcceptRequest]]
+> - [[Hooks::BeforeAcceptRequest|API-MMAPI-RequestBoard-Hooks-BeforeAcceptRequest]]
+> - [[IsRequestRead|API-MMAPI-RequestBoard-IsRequestRead]]
+>
+> </details>
+
+> <details>
 > <summary>MMAPI::Room</summary>
 >
 > - [[Overview|API-MMAPI-Room]]

@@ -21,6 +21,8 @@ Use this page to find the MMAPI namespace that matches the game system you want 
 | [MMAPI::Game](API-MMAPI-Game) | Game lifecycle, saves, rooms, audio, stores, notifications, and XP values. |
 | [MMAPI::Grid](API-MMAPI-Grid) | Location grid daily progression helpers. |
 | [MMAPI::Location](API-MMAPI-Location) | Location identifiers, current location state, teleporting, and room transitions. |
+| [MMAPI::Quest](API-MMAPI-Quest) | Quest log state, active quest helpers, and quest start/complete hooks. |
+| [MMAPI::RequestBoard](API-MMAPI-RequestBoard) | Request board entries, posted requests, read state, and request accept hooks. |
 | [MMAPI::Room](API-MMAPI-Room) | Active-room object and instance iteration helpers. |
 | [MMAPI::Weather](API-MMAPI-Weather) | Weather identifiers, current weather state, and weather hooks. |
 
