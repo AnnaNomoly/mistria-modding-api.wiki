@@ -167,6 +167,14 @@
 > </details>
 
 > <details>
+> <summary>MMAPI::Grid</summary>
+>
+> - [[Overview|API-MMAPI-Grid]]
+> - [[AdvanceDay|API-MMAPI-Grid-AdvanceDay]]
+>
+> </details>
+
+> <details>
 > <summary>MMAPI::Location</summary>
 >
 > - [[Overview|API-MMAPI-Location]]
