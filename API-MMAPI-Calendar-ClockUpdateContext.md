@@ -14,7 +14,7 @@ Context passed to [[MMAPI::Calendar::Hooks::AfterClockUpdate|API-MMAPI-Calendar-
 
 | Function | Description |
 | -------- | ----------- |
-| `int64_t GetOldTime() const` | Returns the clock time (in seconds) captured before the game's update@Clock@Clock script ran. Pair with MMAPI::Game::GetCurrentTimeInSeconds() inside an AfterClockUpdate callback to compute the per-tick delta (e.g. how much the clock advanced this frame). |
+| `int64_t GetOldTime() const` | Returns the clock time (in seconds) captured before the game's update@Clock@Clock script ran. Pair with `MMAPI::Calendar::GetCurrentTimeInSeconds()` inside an AfterClockUpdate callback to compute the per-tick delta (e.g. how much the clock advanced this frame). |
 
 ## Notes
 

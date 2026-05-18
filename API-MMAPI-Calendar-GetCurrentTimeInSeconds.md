@@ -1,6 +1,6 @@
-# API: MMAPI::Game::GetCurrentTimeInSeconds
+# API: MMAPI::Calendar::GetCurrentTimeInSeconds
 
-> [[API Reference|API-Reference]] / [[MMAPI::Game|API-MMAPI-Game]]
+> [[API Reference|API-Reference]] / [[MMAPI::Calendar|API-MMAPI-Calendar]]
 
 Returns the current game clock time in seconds.
 
@@ -15,8 +15,9 @@ int GetCurrentTimeInSeconds();
 ## Usage
 
 Use this for in-world elapsed clock logic, such as checking whether enough game-clock seconds have passed.
+
 ```cpp
-int current_time = MMAPI::Game::GetCurrentTimeInSeconds();
+int current_time = MMAPI::Calendar::GetCurrentTimeInSeconds();
 
 if (current_time >= start_time + 120)
 {
@@ -30,3 +31,7 @@ if (current_time >= start_time + 120)
 ## Return Value
 
 Returns `global_instance.__clock.time` as an `int`.
+
+## Notes
+
+This helper is safe to call without `MMAPI::Calendar::Enable()` because it reads the clock global directly.

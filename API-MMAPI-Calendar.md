@@ -33,6 +33,7 @@ Call `MMAPI::Calendar::Enable()` before using helpers that depend on live game s
 
 - [[MMAPI::Calendar::ForEachSeason|API-MMAPI-Calendar-ForEachSeason]]
 - [[MMAPI::Calendar::ForEachWeekday|API-MMAPI-Calendar-ForEachWeekday]]
+- [[MMAPI::Calendar::GetCurrentTimeInSeconds|API-MMAPI-Calendar-GetCurrentTimeInSeconds]]
 - [[MMAPI::Calendar::GetDay|API-MMAPI-Calendar-GetDay]]
 - [[MMAPI::Calendar::GetUnifiedTime|API-MMAPI-Calendar-GetUnifiedTime]]
 - [[MMAPI::Calendar::GetYear|API-MMAPI-Calendar-GetYear]]

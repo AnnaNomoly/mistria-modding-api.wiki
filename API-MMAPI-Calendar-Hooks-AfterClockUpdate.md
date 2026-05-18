@@ -23,7 +23,7 @@ The callback receives [[MMAPI::Calendar::ClockUpdateContext|API-MMAPI-Calendar-C
 ## Parameters
 
 `callback`
-: A function called with a [[MMAPI::Calendar::ClockUpdateContext|API-MMAPI-Calendar-ClockUpdateContext]]. Use `ctx.GetOldTime()` to read the pre-update clock time; pair with `MMAPI::Game::GetCurrentTimeInSeconds()` for the new value.
+: A function called with a [[MMAPI::Calendar::ClockUpdateContext|API-MMAPI-Calendar-ClockUpdateContext]]. Use `ctx.GetOldTime()` to read the pre-update clock time; pair with `MMAPI::Calendar::GetCurrentTimeInSeconds()` for the new value.
 
 ## Usage
 
@@ -31,7 +31,7 @@ The callback receives [[MMAPI::Calendar::ClockUpdateContext|API-MMAPI-Calendar-C
 void HandleAfterClockUpdate(MMAPI::Calendar::ClockUpdateContext& ctx)
 {
     int64_t old_time   = ctx.GetOldTime();
-    int     current    = MMAPI::Game::GetCurrentTimeInSeconds();
+    int     current    = MMAPI::Calendar::GetCurrentTimeInSeconds();
     int64_t tick_delta = current - old_time;
 
     // React to the elapsed delta (drive periodic effects, status timers, etc.).

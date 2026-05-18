@@ -13,7 +13,7 @@ MMAPI::Status BeforeClockUpdate(void(*callback)());
 ## Parameters
 
 `callback`
-: A parameterless function called before each clock update. To read the pre-original time, call `MMAPI::Game::GetCurrentTimeInSeconds()` from inside the callback (or read `globalInstance.__clock.time` directly).
+: A parameterless function called before each clock update. To read the pre-original time, call `MMAPI::Calendar::GetCurrentTimeInSeconds()` from inside the callback (or read `globalInstance.__clock.time` directly).
 
 ## Usage
 
