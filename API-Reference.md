@@ -30,7 +30,7 @@ Use this page to find the MMAPI namespace that matches the game system you want 
 | [MMAPI::Animal](API-MMAPI-Animal) | Farm animal state, ranch actions, animal XP, and animal hooks. |
 | [MMAPI::Damage](API-MMAPI-Damage) | Damage packet and damage result hooks. |
 | [MMAPI::Monster](API-MMAPI-Monster) | Monster identifiers, spawning, drawing, and spawn hooks. |
-| [MMAPI::NPC](API-MMAPI-NPC) | NPC identifiers, gift preferences, friendship, and NPC hooks. |
+| [MMAPI::NPC](API-MMAPI-NPC) | NPC identifiers, gift preferences, friendship, location, activity, and NPC hooks. |
 | [MMAPI::Perk](API-MMAPI-Perk) | Perk identifiers and active-perk checks. |
 | [MMAPI::Player](API-MMAPI-Player) | Player vitals, resources, held item, movement, state, and action hooks. |
 | [MMAPI::Skill](API-MMAPI-Skill) | Skill identifiers and experience helpers. |

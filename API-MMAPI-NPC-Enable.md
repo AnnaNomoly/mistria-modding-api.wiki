@@ -2,7 +2,7 @@
 
 > [[API Reference|API-Reference]] / [[MMAPI::NPC|API-MMAPI-NPC]]
 
-Activates NPC utility functions. Eagerly installs every NPC script hook used by Hooks::* registrars (add_heart_points, receive_gift, find_npc_blip_noise).
+Activates NPC utility functions. Eagerly installs every NPC script hook used by Hooks::* registrars (`add_heart_points`, `receive_gift`, `find_npc_blip_noise`, and `request_activity`).
 
 ## Syntax
 
@@ -16,6 +16,8 @@ MMAPI::Status Enable();
 MMAPI::Initialize(g_ModuleInterface, global_instance, Module, "MyMod", "1.0.0");
 MMAPI::NPC::Enable();
 ```
+
+Registering an NPC hook enables the namespace automatically. `SetActivityOverride` also requires `NPC::Enable()` because it depends on the activity hook being installed.
 
 ## Return Value
 
