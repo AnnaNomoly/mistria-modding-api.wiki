@@ -153,6 +153,7 @@
 > - [[Hooks::BeforeSaveGame|API-MMAPI-Game-Hooks-BeforeSaveGame]]
 > - [[Hooks::BeforeSetupMainScreen|API-MMAPI-Game-Hooks-BeforeSetupMainScreen]]
 > - [[IsCurrentRoom|API-MMAPI-Game-IsCurrentRoom]]
+> - [[IsLoadingSave|API-MMAPI-Game-IsLoadingSave]]
 > - [[IsPaused|API-MMAPI-Game-IsPaused]]
 > - [[IsRoomReady|API-MMAPI-Game-IsRoomReady]]
 > - [[LoadGameContext|API-MMAPI-Game-LoadGameContext]]

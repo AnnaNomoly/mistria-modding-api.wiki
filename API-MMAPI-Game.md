@@ -51,6 +51,7 @@ Call `MMAPI::Game::Enable()` before using helpers that depend on live game state
 - [[MMAPI::Game::GetCurrentRoomName|API-MMAPI-Game-GetCurrentRoomName]]
 - [[MMAPI::Game::GetXpValue|API-MMAPI-Game-GetXpValue]]
 - [[MMAPI::Game::IsCurrentRoom|API-MMAPI-Game-IsCurrentRoom]]
+- [[MMAPI::Game::IsLoadingSave|API-MMAPI-Game-IsLoadingSave]]
 - [[MMAPI::Game::IsPaused|API-MMAPI-Game-IsPaused]]
 - [[MMAPI::Game::IsRoomReady|API-MMAPI-Game-IsRoomReady]]
 - [[MMAPI::Game::SellShippingBinItems|API-MMAPI-Game-SellShippingBinItems]]
