@@ -54,3 +54,5 @@ MMAPI::Instance::Hooks::OnObjectCall(MMAPI::Instance::Objects::FarmBell, HandleF
 ## Notes
 
 `OnObjectCall` does not run public callbacks during the save-load transition before the game becomes active.
+
+This gating exists because object instances can tick while the world is still unsettled during load. Calling room-context GML helpers in that transition can crash the runner, including failures like `asset_has_tags(undefined, ...)`.

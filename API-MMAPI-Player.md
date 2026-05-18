@@ -12,6 +12,9 @@ Contains player vitals, currency, state helpers, and player hooks.
 
 Call `MMAPI::Player::Enable()` before using helpers that depend on live game state. Hook registration enables the namespace automatically.
 
+> [!WARNING]
+> Player getters that call through the game's GML scripts should be used from normal gameplay timing, such as Player hooks, room hooks, object callbacks, or other domain hooks that fire after the load transition has settled. Do not pull Player state synchronously from [[MMAPI::Game::Hooks::AfterGameActive|API-MMAPI-Game-Hooks-AfterGameActive]]; that hook fires at the first post-load weather resolution boundary, where room and asset state can still be unsettled.
+
 ## Pages
 
 ### Setup

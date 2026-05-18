@@ -26,3 +26,7 @@ if (stamina.m_Kind != YYTK::VALUE_UNDEFINED)
 ## Return Value
 
 Ari's current stamina as a `YYTK::RValue`, or an undefined `YYTK::RValue` if the required context is unavailable.
+
+## Notes
+
+Use this from normal gameplay timing, such as Player hooks, room hooks, object callbacks, or other hooks that fire after the load transition has settled. Avoid calling it synchronously inside [[MMAPI::Game::Hooks::AfterGameActive|API-MMAPI-Game-Hooks-AfterGameActive]], because that boundary can still be too early for GML scripts that touch room or asset state.

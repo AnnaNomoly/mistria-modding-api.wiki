@@ -31,3 +31,5 @@ Returns `true` when the `room` builtin contains a valid room reference; otherwis
 ## Notes
 
 Some game scripts expect `room` to be valid. During startup, save loading, or room transitions, `room` may not be ready yet. Use this as a guard when calling helpers that depend on current-room game state.
+
+When `room` is not ready, room-context GML scripts can fail inside engine helpers such as `asset_has_tags(room, ...)`.

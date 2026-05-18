@@ -38,3 +38,5 @@ Otherwise returns the first failing status from `MMAPI::Weather::Enable()`.
 ## Notes
 
 The callback type is defined in `<MMAPI/Weather.hpp>`.
+
+`MMAPI::Game::Hooks::AfterGameActive` is also driven by the first post-load `get_weather` call. That makes Weather callbacks a poor place to synchronously pull broad Player or room-context state during save-load activation. Prefer later gameplay hooks for GML-backed helpers that may touch room or asset state.
