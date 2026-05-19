@@ -1,6 +1,6 @@
 # API: MMAPI::Monster
 
-Contains monster identifiers, spawn helpers, and monster hooks.
+Contains monster identifiers, spawn helpers, live monster instance helpers, and monster hooks.
 
 ## Header
 
@@ -47,7 +47,15 @@ Call `MMAPI::Monster::Enable()` before using helpers that depend on live game st
 - [[MMAPI::Monster::ForEachId|API-MMAPI-Monster-ForEachId]]
 - [[MMAPI::Monster::GetInternalName|API-MMAPI-Monster-GetInternalName]]
 - [[MMAPI::Monster::GetStateId|API-MMAPI-Monster-GetStateId]]
+- [[MMAPI::Monster::HasConfig|API-MMAPI-Monster-HasConfig]]
+- [[MMAPI::Monster::HasHitPoints|API-MMAPI-Monster-HasHitPoints]]
+- [[MMAPI::Monster::HasMonsterId|API-MMAPI-Monster-HasMonsterId]]
 - [[MMAPI::Monster::IsInState|API-MMAPI-Monster-IsInState]]
+- [[MMAPI::Monster::SetDamage|API-MMAPI-Monster-SetDamage]]
+- [[MMAPI::Monster::SetHitPoints|API-MMAPI-Monster-SetHitPoints]]
 - [[MMAPI::Monster::SpawnMonster|API-MMAPI-Monster-SpawnMonster]]
+- [[MMAPI::Monster::TryGetDamage|API-MMAPI-Monster-TryGetDamage]]
+- [[MMAPI::Monster::TryGetHitPoints|API-MMAPI-Monster-TryGetHitPoints]]
+- [[MMAPI::Monster::TryGetMonsterId|API-MMAPI-Monster-TryGetMonsterId]]
 - [[MMAPI::Monster::TryFromInternalName|API-MMAPI-Monster-TryFromInternalName]]
-
+- [[MMAPI::Monster::TryMarkProcessed|API-MMAPI-Monster-TryMarkProcessed]]

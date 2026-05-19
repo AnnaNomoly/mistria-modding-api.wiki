@@ -12,8 +12,12 @@ Enum identifying well-known game objects, used by [[Instance::Hooks::OnObjectCal
 **World**
 - `AssetObject`, `Bug`, `Door`, `FarmBell`, `Fish`, `WorldFountain`
 
+`Fish` targets the game's fish object used by active fishing encounters.
+
 **Monsters**
-- `Monster`, `MonsterMimic`
+- `MonsterBarrel`, `MonsterBat`, `MonsterBatSonicAttack`, `MonsterBatSonicBoom`, `MonsterCat`, `MonsterClod`, `MonsterClodBomb`, `MonsterClodProjectile`, `MonsterEnchantern`, `MonsterEnchanternProjectile`, `MonsterMimic`, `MonsterMite`, `MonsterMiteSecondary`, `MonsterRockStack`, `MonsterSap`, `MonsterShroom`, `MonsterSpirit`, `MonsterSpiritProjectile`, `MonsterStars`, `MonsterStatue`, `MonsterTome`
+
+Monster entries target the concrete `obj_monster_*` objects. There is no generic `Monster` enum value; register for the specific monster object you need, or use the string overload for objects not listed here.
 
 **Dungeon**
 - `Dragonshrine`, `DungeonElevator`, `DungeonLadderDown`, `DungeonRitualAltar`
@@ -28,6 +32,7 @@ Enum identifying well-known game objects, used by [[Instance::Hooks::OnObjectCal
 ```cpp
 MMAPI::Instance::Hooks::OnObjectCall(MMAPI::Instance::Objects::Ari, HandleAri);
 MMAPI::Instance::Hooks::OnObjectCall(MMAPI::Instance::Objects::FarmBell, HandleFarmBell);
+MMAPI::Instance::Hooks::OnObjectCall(MMAPI::Instance::Objects::MonsterBat, HandleBat);
 ```
 
 For game objects not in the enum, use the string-based overload of `OnObjectCall`:

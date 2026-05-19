@@ -1,6 +1,6 @@
 # API: MMAPI::Fish
 
-Contains hooks for fishing and diving reward celebrations.
+Contains hooks for fishing and diving reward celebrations, plus helpers for inspecting live fish instances.
 
 ## Header
 
@@ -23,3 +23,9 @@ Call `MMAPI::Fish::Enable()` before using helpers that depend on live game state
 - [[MMAPI::Fish::Hooks::AfterDiveCelebration|API-MMAPI-Fish-Hooks-AfterDiveCelebration]]
 - [[MMAPI::Fish::Hooks::AfterFishCelebration|API-MMAPI-Fish-Hooks-AfterFishCelebration]]
 
+### Functions
+
+- [[MMAPI::Fish::HasLoot|API-MMAPI-Fish-HasLoot]]
+- [[MMAPI::Fish::TryGetItemId|API-MMAPI-Fish-TryGetItemId]]
+- [[MMAPI::Fish::TryGetLoot|API-MMAPI-Fish-TryGetLoot]]
+- [[MMAPI::Fish::TryMarkProcessed|API-MMAPI-Fish-TryMarkProcessed]]

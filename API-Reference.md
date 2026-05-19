@@ -34,7 +34,7 @@ Use this page to find the MMAPI namespace that matches the game system you want 
 | --------- | ------- |
 | [MMAPI::Animal](API-MMAPI-Animal) | Farm animal state, ranch actions, animal XP, and animal hooks. |
 | [MMAPI::Damage](API-MMAPI-Damage) | Damage packet and damage result hooks. |
-| [MMAPI::Monster](API-MMAPI-Monster) | Monster identifiers, spawning, drawing, and spawn hooks. |
+| [MMAPI::Monster](API-MMAPI-Monster) | Monster identifiers, spawning, drawing, live instance helpers, and monster hooks. |
 | [MMAPI::NPC](API-MMAPI-NPC) | NPC identifiers, gift preferences, friendship, location, activity, and NPC hooks. |
 | [MMAPI::Perk](API-MMAPI-Perk) | Perk identifiers and active-perk checks. |
 | [MMAPI::Pet](API-MMAPI-Pet) | Pet singleton state, jobs, care flags, location, and pet hooks. |
@@ -77,7 +77,7 @@ Use this page to find the MMAPI namespace that matches the game system you want 
 | Namespace | Summary |
 | --------- | ------- |
 | [MMAPI::Bug](API-MMAPI-Bug) | Bug spawning helpers and bug spawn hooks. |
-| [MMAPI::Fish](API-MMAPI-Fish) | Fishing and diving reward flow hooks. |
+| [MMAPI::Fish](API-MMAPI-Fish) | Fishing and diving reward flow hooks, plus live fish instance helpers. |
 | [MMAPI::Instance](API-MMAPI-Instance) | Game object instance helpers, interaction hooks, and object-call hooks. |
 
 ## Input And Low-Level Helpers

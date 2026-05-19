@@ -363,10 +363,15 @@
 > - [[ForEachId|API-MMAPI-Monster-ForEachId]]
 > - [[GetInternalName|API-MMAPI-Monster-GetInternalName]]
 > - [[GetStateId|API-MMAPI-Monster-GetStateId]]
+> - [[HasConfig|API-MMAPI-Monster-HasConfig]]
+> - [[HasHitPoints|API-MMAPI-Monster-HasHitPoints]]
+> - [[HasMonsterId|API-MMAPI-Monster-HasMonsterId]]
 > - [[Hooks::AfterDrawMonster|API-MMAPI-Monster-Hooks-AfterDrawMonster]]
 > - [[Hooks::BeforeMonsterSpawn|API-MMAPI-Monster-Hooks-BeforeMonsterSpawn]]
 > - [[Ids|API-MMAPI-Monster-Ids]]
 > - [[IsInState|API-MMAPI-Monster-IsInState]]
+> - [[SetDamage|API-MMAPI-Monster-SetDamage]]
+> - [[SetHitPoints|API-MMAPI-Monster-SetHitPoints]]
 > - [[SpawnMonster|API-MMAPI-Monster-SpawnMonster]]
 > - [[SpawnMonsterContext|API-MMAPI-Monster-SpawnMonsterContext]]
 > - [[States::Barrel|API-MMAPI-Monster-States-Barrel]]
@@ -382,7 +387,11 @@
 > - [[States::Spirit|API-MMAPI-Monster-States-Spirit]]
 > - [[States::Statue|API-MMAPI-Monster-States-Statue]]
 > - [[States::Tome|API-MMAPI-Monster-States-Tome]]
+> - [[TryGetDamage|API-MMAPI-Monster-TryGetDamage]]
+> - [[TryGetHitPoints|API-MMAPI-Monster-TryGetHitPoints]]
+> - [[TryGetMonsterId|API-MMAPI-Monster-TryGetMonsterId]]
 > - [[TryFromInternalName|API-MMAPI-Monster-TryFromInternalName]]
+> - [[TryMarkProcessed|API-MMAPI-Monster-TryMarkProcessed]]
 >
 > </details>
 
@@ -925,8 +934,12 @@
 >
 > - [[Overview|API-MMAPI-Fish]]
 > - [[Enable|API-MMAPI-Fish-Enable]]
+> - [[HasLoot|API-MMAPI-Fish-HasLoot]]
 > - [[Hooks::AfterDiveCelebration|API-MMAPI-Fish-Hooks-AfterDiveCelebration]]
 > - [[Hooks::AfterFishCelebration|API-MMAPI-Fish-Hooks-AfterFishCelebration]]
+> - [[TryGetItemId|API-MMAPI-Fish-TryGetItemId]]
+> - [[TryGetLoot|API-MMAPI-Fish-TryGetLoot]]
+> - [[TryMarkProcessed|API-MMAPI-Fish-TryMarkProcessed]]
 >
 > </details>
 
