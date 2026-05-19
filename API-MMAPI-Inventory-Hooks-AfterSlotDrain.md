@@ -39,4 +39,4 @@ Otherwise returns the first failing status from `MMAPI::Inventory::Enable()`.
 
 ## Notes
 
-The callback type is defined in `<MMAPI/Inventory.hpp>`.
+This hook uses a context struct. The callback receives a mutable [[MMAPI::Inventory::AfterSlotDrainContext|API-MMAPI-Inventory-AfterSlotDrainContext]] reference.

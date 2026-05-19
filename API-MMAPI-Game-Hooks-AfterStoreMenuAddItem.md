@@ -37,4 +37,4 @@ Otherwise returns the first failing status from `MMAPI::Game::Enable()`.
 
 ## Notes
 
-The callback type is defined in `<MMAPI/Game.hpp>`.
+This hook uses a context struct. The callback receives a mutable [[MMAPI::Game::AfterStoreMenuAddItemContext|API-MMAPI-Game-AfterStoreMenuAddItemContext]] reference.

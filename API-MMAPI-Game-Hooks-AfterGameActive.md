@@ -28,7 +28,7 @@ Otherwise returns the first failing status from `MMAPI::Game::Enable()`.
 
 ## Notes
 
-The callback type is defined in `<MMAPI/Game.hpp>`.
+This hook does not use a context struct. The callback is parameterless: `void OnCallback()`.
 
 [[MMAPI::Instance::Hooks::OnObjectCall|API-MMAPI-Instance-Hooks-OnObjectCall]] callbacks start after this hook has fired for the current session.
 

@@ -37,4 +37,4 @@ Otherwise returns the first failing status from `MMAPI::Display::Enable()`.
 
 ## Notes
 
-The callback type is defined in `<MMAPI/Display.hpp>`.
+This hook uses a context struct. The callback receives a mutable [[MMAPI::Display::HudShouldShowContext|API-MMAPI-Display-HudShouldShowContext]] reference.

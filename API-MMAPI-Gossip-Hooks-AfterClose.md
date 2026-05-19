@@ -26,4 +26,4 @@ Otherwise returns the first failing status from `MMAPI::Gossip::Enable()`.
 
 ## Notes
 
-The callback type is defined in `<MMAPI/Gossip.hpp>`.
+This hook does not use a context struct. The callback is parameterless: `void OnCallback()`.

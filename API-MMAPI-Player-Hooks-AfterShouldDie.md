@@ -36,4 +36,4 @@ Otherwise returns the first failing status from `MMAPI::Player::Enable()`.
 
 ## Notes
 
-The callback type is defined in `<MMAPI/Player.hpp>`.
+This hook uses a context struct. The callback receives a mutable [[MMAPI::Player::AfterShouldDieContext|API-MMAPI-Player-AfterShouldDieContext]] reference.

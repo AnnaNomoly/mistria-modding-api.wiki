@@ -38,4 +38,4 @@ Otherwise returns the first failing status from `MMAPI::Gossip::Enable()`.
 
 ## Notes
 
-The callback type is defined in `<MMAPI/Gossip.hpp>`.
+This hook uses a context struct. The callback receives a mutable [[MMAPI::Gossip::AfterGetSelectionsContext|API-MMAPI-Gossip-AfterGetSelectionsContext]] reference.

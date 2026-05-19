@@ -39,4 +39,4 @@ Otherwise returns the first failing status from `MMAPI::Instance::Enable()`.
 
 ## Notes
 
-The callback type is defined in `<MMAPI/Instance.hpp>`.
+This hook uses a context struct. The callback receives a mutable [[MMAPI::Instance::InteractContext|API-MMAPI-Instance-InteractContext]] reference.

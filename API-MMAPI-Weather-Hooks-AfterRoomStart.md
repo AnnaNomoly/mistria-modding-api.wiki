@@ -37,4 +37,4 @@ Otherwise returns the first failing status from `MMAPI::Weather::Enable()`.
 
 ## Notes
 
-The callback type is defined in `<MMAPI/Weather.hpp>`.
+This hook uses a context struct. The callback receives a mutable [[MMAPI::Weather::AfterRoomStartContext|API-MMAPI-Weather-AfterRoomStartContext]] reference.

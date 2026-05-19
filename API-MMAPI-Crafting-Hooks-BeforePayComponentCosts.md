@@ -36,4 +36,4 @@ Otherwise returns the first failing status from `MMAPI::Crafting::Enable()`.
 
 ## Notes
 
-The callback type is defined in `<MMAPI/Crafting.hpp>`.
+This hook uses a context struct. The callback receives a mutable [[MMAPI::Crafting::BeforePayComponentCostsContext|API-MMAPI-Crafting-BeforePayComponentCostsContext]] reference.

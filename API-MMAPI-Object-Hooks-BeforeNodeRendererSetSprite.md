@@ -40,4 +40,4 @@ Otherwise returns the first failing status from `MMAPI::Object::Enable()`.
 
 ## Notes
 
-The callback type is defined in `<MMAPI/Object.hpp>`.
+This hook uses a context struct. The callback receives a mutable [[MMAPI::Object::NodeRendererSetSpriteContext|API-MMAPI-Object-NodeRendererSetSpriteContext]] reference.
