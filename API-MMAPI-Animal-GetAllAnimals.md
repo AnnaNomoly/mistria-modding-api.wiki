@@ -19,4 +19,4 @@ YYTK::RValue buffer = animals.GetMember("__buffer");
 
 ## Return Value
 
-Returns the collection as a `YYTK::RValue`, or an undefined value if `obj_ari` has not been registered.
+Returns the collection as a `YYTK::RValue`, or an undefined value if the required Ari context is unavailable.

@@ -18,4 +18,6 @@ The dungeon floor level to enter.
 
 ## Return Value
 
-This function does not return a value. If the status effect manager context has not been registered, the function returns without entering the dungeon.
+This function does not return a value.
+
+If `MMAPI::Dungeon` is not enabled, or if MMAPI cannot resolve Ari's live instance context, the function returns without entering the dungeon.
